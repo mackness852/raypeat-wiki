@@ -1,0 +1,133 @@
+---
+title: "Pregnenolone"
+category: "substances/hormones"
+tags:
+  - ray-peat
+  - substances-hormones
+created: 2026-04-09
+status: complete
+---
+
+# Pregnenolone
+
+Pregnenolone is the mother steroid. Every protective hormone the body synthesizes, including [[progesterone]], [[dhea|DHEA]], [[testosterone]], and the [[cortisol]] the body produces under stress, begins as pregnenolone, the first molecule the mitochondrion makes when it strips the side chain from [[cholesterol]]. The ordering is not incidental. Pregnenolone sits one step upstream of progesterone, two steps upstream of the androgens, and at the origin of the entire defensive steroid cascade that Ray Peat spent sixty years cataloging. It was also his personal favorite substance. "When I was buying pregnenolone from the Syntex factory in Mexico, 1984-5, to test its safety I ate a kilogram of it during a year, 3000 to 4000 milligrams per day," he wrote in an [[pregnenolone-emails|email on pregnenolone]]. "I didn't detect any side effects at all, except that my skin, that had been sagging over my eyes and on my neck, firmed up." Few Peat recommendations were more personally field-tested than the one for this molecule.
+
+The industrial history matches the biological story. Pregnenolone was isolated as early as 1934, but the drug industry lost interest almost immediately. The first tests, Peat recounted in his [[progesterone-pregnenolone-dhea-three-youth-associated-hormones|"Progesterone, Pregnenolone & DHEA" (2006)]] newsletter, "were done on healthy young animals, and since these animals were already producing large amounts of pregnenolone (in the brain, adrenal glands, and gonads), additional pregnenolone had no effect." It looked inert. When the 1940s trials finally used sick and stressed subjects, the substance revealed a wide range of beneficial actions, but by then the pharmaceutical industry had committed to the patentable synthetic variants that would become the corticosteroid and progestin drug classes. Pregnenolone's problem, from a business standpoint, was precisely its virtue. It occurs naturally, cannot be patented, and has no single specific action that can be marketed as a cure for any condition. It just keeps the body's protective machinery supplied with substrate.
+
+## From Cholesterol to the Cascade
+
+The synthesis of pregnenolone is the rate-limiting step in all steroid production, and it takes place inside the mitochondrion. Peat described the reaction in his [[multiple-sclerosis-and-other-hormone-related-brain-syndromes|"Multiple Sclerosis and Other Hormone-Related Brain Syndromes" (1993)]] newsletter: "The rate-regulating step in steroid synthesis involves the entry of cholesterol into the mitochondria, where the heme-enzyme P-450scc then removes the side-chain of cholesterol (by introducing oxygen atoms), to produce pregnenolone." The enzyme cuts six carbons from cholesterol and installs the 21-carbon backbone that defines the steroid hormones. Being less fat-soluble than cholesterol, pregnenolone leaves the mitochondrion once formed, which means it cannot feedback-inhibit its own production. If anything, as Peat noted in [[steroids-thyroid|"Steroids & Thyroid"]], "it seems to stimulate its own synthesis."
+
+Two cofactors make the conversion possible: [[thyroid]] hormone and [[vitamin-a|vitamin A]]. Without both, the reaction stalls. "Vitamin A is the main cofactor for the thyroid to be able to turn cholesterol into those hormones," Peat explained in a [[2012-11-23-world-puja-world-puja-foundational-hormones|2012 *World Puja* interview on foundational hormones]]. "If your metabolic rate is high, your Vitamin A requirement is very high because you will be producing large amounts of pregnenolone and progesterone, which uses up Vitamin A." A deficiency in either cofactor shows up as unusually high serum cholesterol, because the cholesterol has nowhere to go. In the [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone|2019 *JodelleFit* episode on cortisol and low testosterone]], Peat stated the diagnostic plainly: "Cholesterol is converted pretty massively into pregnenolone and the other protective steroids if you have Vitamin A and thyroid hormone adequately. But if you're deficient in either of those, the cholesterol will rise in your blood."
+
+The conclusion inverts standard cardiology. High cholesterol, on Peat's reading, is not a disease to be suppressed with statins but a signal that the body is trying to make protective steroids it currently cannot synthesize. Supplementing pregnenolone directly, as Peat often recommended, bypasses the bottleneck. "If you're limited in your ability to turn cholesterol into those hormones, taking pregnenolone bypasses that bottleneck. You can sometimes see a tremendous improvement in a person's ability to cope when they take just a little bit of pregnenolone." The cholesterol problem resolves not because cholesterol has been lowered but because its intended downstream product has been supplied.
+
+Bacterial endotoxin and iron-stimulated lipid peroxidation interfere with the same conversion from the other direction. Mitochondrial respiration is required for P450scc to function, and anything that damages the respiratory chain suppresses pregnenolone synthesis at its source. This is why Peat treated the aging decline as a mitochondrial problem rather than a glandular one. The machinery of synthesis sits inside every cell that can respire.
+
+## The Brain as a Steroid Factory
+
+The highest concentration of pregnenolone in the body is not found in the adrenal glands or gonads. It is found in the brain. Glial cells called oligodendrocytes, the same cells that wrap myelin around the axons of the central nervous system, are major steroid producers in their own right. "The steroid produced by the oligodendrocytes is pregnenolone, which is known to have a profound anti-stress action, and which appears to be the main brain-protective steroid," Peat wrote in the 1993 newsletter. These cells have receptors sensitive to stress and to Valium, and when a neuron is injured or fatigued, the surrounding oligodendrocytes cluster around it. Peat proposed that this clustering "could represent an adaptive attempt to provide pregnenolone to injured nerve cells."
+
+Myelin itself, traditionally described as electrical insulation, may be a less central function of these cells than their role as local steroid factories. "If the adrenal cortex were inside the heart, it would be obvious to ask whether its hormones aren't important for the heart's function. Since the oligodendrocytes are steroid-synthesizers, it seems obvious to ask whether their production of pregnenolone in response to stress or fatigue isn't relevant to the conduction processes of the nerves they surround." The interpretation reframes multiple sclerosis: the loss of myelin is simultaneously the loss of the local pregnenolone supply, and the excitotoxic injury that follows reflects neurons starved of their steroid protection. In old age, the brain's pregnenolone concentration "falls to about 5% of their level in youth," leaving the brain exposed to the destructive action of cortisol.
+
+## Memory, Mood, and the GABA System
+
+The brain effects of supplemental pregnenolone show up quickly, often within minutes. "When aging rats are given a supplement of pregnenolone, it immediately improves their memory and general performance," Peat wrote in the 2006 newsletter. Wartime factory studies referenced in the [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances|2011 *It's Rainmaking Time* episode]] found that workers given pregnenolone "produced more and coped better with boring work." Peat added his own observation: "I've seen depressed men become happy and productive within 15 minutes of taking it."
+
+The subjective effect was consistent enough that Peat used the same phrase across venues. "People feel a mood of resilience and an ability to confront challenges." The language is deliberately modest, but the underlying claim is not. Pregnenolone, by quieting the stress response at its source, produces a state in which difficulties feel manageable. It is not euphoria. It is the absence of the background cortisol-driven anxiety that most people over 45, in Peat's estimation, have come to mistake for their baseline personality.
+
+The mechanism runs through the GABA system. In [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats|the 2011 *EastWest Healing* episode]], Peat drew the parallel to benzodiazepines: "Progesterone and pregnenolone act on the GABA receptor system. Pregnenolone is basically a stabilizer at all levels of cells in the brain. Its effect is to imitate Valium, telling your pituitary that the stress is under control and to stop producing so much cortisol." Valium potentiates GABA's inhibitory action at the GABA-A receptor. Pregnenolone and its metabolites do the same thing endogenously, producing the calming, anti-anxiety, anti-seizure effects that benzodiazepines mimic, without the dependence, tolerance, and cognitive impairment. Peat described early experiments in which "animals given a huge dose of pregnenolone were more normal after the dose than they were before, even if they had been stressed."
+
+The effect extends into dementia reversal. Peat's 1993 newsletter contains the case of "a biologist friend of mine who was about 85 [and] became very senile. His wife started giving him thyroid, progesterone, DHEA and pregnenolone, and within a few days his mental clarity had returned. He continued to be mentally active until he was 89, when his wife interfered with his access to the hormones." Peat returned to similar cases repeatedly. "I've seen demented people become normal in days with thyroid, progesterone, and pregnenolone." The brain syndromes conventional medicine treats as irreversible decline responded to a combination Peat regarded as simple substrate replacement for the protective steroids the aging body had stopped producing.
+
+## The Protective Cascade and the Cortisol Shield
+
+In the [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone|2019 *JodelleFit* episode]], Peat laid out the inventory of the cascade pregnenolone heads: "The first barrier to harm is the group of steroids: pregnenolone, progesterone, DHEA, and testosterone. All of these have broadly overlapping protective effects that protect your energy apparatus and sensory apparatus, keeping things stable and working. Injury simply doesn't happen when you have a great abundance of those things. You can run a marathon or swim in ice water and do all sorts of things that could kill a more fragile person."
+
+The implication is that "stress" is not a property of situations but of the body's capacity to absorb them. A well-supplied person does not experience most stressors as stressful. "If you're really well supplied with pregnenolone and its derivatives down to testosterone, you've got endurance, so you don't experience stress." When the supply fails, even trivial challenges provoke emergency responses. "Just walking can be a stress. Breathing harder, you will shift over to the lactic acid metabolism." The shift to lactic acid metabolism is the biochemical signature of the failure: cells that should be running on oxidative respiration fall back to fermentation because the protective hormones that maintain mitochondrial function are no longer there to support it.
+
+This is why Peat recommended pregnenolone specifically as an anti-cortisol intervention. The 2006 newsletter made the distinction between supplementation in health and in stress: "In a healthy young person or animal, taking even a large dose of pregnenolone has no hormone-like or drug-like action at all. It is unique in this way. But if the animal or person is under stress, and producing more cortisone than usual, taking pregnenolone causes the cortisone to come down to the normal level." A 30-year-old producing 30-50 mg of his own pregnenolone daily will feel nothing from an additional 30 mg supplement. A 65-year-old running chronically elevated cortisol will feel the cortisol drop.
+
+## The Pregnenolone Steal, Rebutted
+
+Functional medicine popularized a mechanical model called the "pregnenolone steal," which holds that chronic stress shunts pregnenolone toward cortisol production, leaving insufficient substrate for the other downstream hormones and explaining why stressed people have low DHEA and testosterone. Peat regarded this as a misreading of steroid synthesis. "It would be interesting to know who started that," he wrote in an email. "It's a mechanical way of thinking about physiology that ignores the things that really matter. Thyroid hormone, vitamin A, and cholesterol support the formation of pregnenolone, and the well nourished body is able to make large adjustments in these, to minimize the need for cortisol."
+
+The error is in treating pregnenolone as a fixed pool that can be "stolen" from. Each steroidogenic cell synthesizes its own pregnenolone on demand from cholesterol, and the amount produced scales with substrate and cofactor availability. The apparent "steal" is not a redistribution of existing pregnenolone but a failure of synthesis in the tissues that need it, while the adrenal cortex continues producing cortisol from its own local supply. The bottleneck is cofactor availability, not substrate theft.
+
+Peat's response to the practical question ("so what reduces cortisol?") was that pregnenolone itself does, by signaling to the pituitary that the stress demand is being met. In the [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal|2013 *Ask the Herb Doctor* episode on aging and energy reversal]], he specified the downstream consequence: "Cortisol is a major activator of aromatase. The function of pregnenolone is to lower the excess cortisol and prevent the overstimulation of [[aromatase]]." Every milligram of cortisol reduction pregnenolone produces is also a reduction in the enzyme converting testosterone to [[estrogen]] throughout the body. The chain runs pregnenolone to cortisol to aromatase to estrogen, and breaking it at the cortisol step breaks it at every subsequent step.
+
+## The Kilogram Experiment
+
+Peat's personal safety testing of pregnenolone is one of the more remarkable self-experiments in modern physiology literature. He discovered the substance's value in 1984, he told Kim Greenhouse in the *Rainmaking Time* episode, while traveling. "I had been experimenting with progesterone and DHEA in vitamin E. I got very sick on a trip where I didn't have my vitamin E mixture. I took a pinch of plain pregnenolone powder, and in 30 or 40 minutes, all my symptoms disappeared." The speed of the effect prompted him to buy a kilogram from Syntex in Mexico and use it over a year to establish its safety margin.
+
+The dose averaged 3,000 to 4,000 milligrams per day, roughly 100 times the amount he later recommended to others. "I felt great. I could eat anything I wanted, and my metabolism was ideally regulated. The only reason I didn't keep it up was that it's very expensive." The measurable effects at three grams per day were not noticeably different from the effects at 30 milligrams, which he took as evidence that the substance has a ceiling of action rather than a dose-response curve extending into toxicity. The only changes he noticed at the gram-per-day level were cosmetic: "the main side effects were that it tightened up loose skin, made me look younger, and prevented migraine-like symptoms."
+
+The practical takeaway for clinical use was that normal doses (100 to 400 mg) were effectively as safe as the gram-level doses and did not carry the risks associated with DHEA supplementation. Peat had stopped recommending DHEA after one case of liver enlargement and elevated estrogen, and pregnenolone replaced it for most indications. "Several years ago I stopped giving people DHEA because they felt so good they would keep taking more and more until one person enlarged his liver and had the estrogen level of a teenage girl. I shifted to recommending almost everyone use pregnenolone instead." The logic was precise: pregnenolone has no direct hormonal action of its own, its metabolites are downstream steroids that the body produces in titrated response to need, and the feedback through the GABA and HPA systems self-limits the response. There is, Peat maintained, no mechanism by which supplemental pregnenolone could push a healthy system out of balance.
+
+Commercial capsules sometimes contained irritating excipients. Peat's workaround was to dissolve the powder in warm [[vitamin-e|vitamin E]], let it settle, and use only the pregnenolone that went into solution. The same solubility trick he had used for progesterone worked for pregnenolone, and the combination amplified the effect because vitamin E is itself a mitochondrial protector and steroid-sparing agent.
+
+## The Emphysema Case and the Face-Lifting Effect
+
+One of Peat's most vivid clinical anecdotes involved an 82-year-old friend with emphysema. "I gave him an average of 500mg a day. Two weeks later, his skin color was normal, and he was walking around the city showing me projects, whereas before he could hardly stand up." The mechanism drew on pregnenolone's effects on connective tissue and respiratory function. In the 2006 newsletter, Peat described a "face-lifting" action, "produced by improved circulation to the skin, and by an actual contraction of some muscle-like cells in the skin. A similar effect can improve joint mobility in arthritis, tissue elasticity in the lungs, and even eyesight."
+
+The elasticity effect traces back to a general principle. Connective tissues become "waterlogged and inert" when deprived of energy and under the influence of estrogen. "Pregnenolone helps them contract and return to normal conformation," he said in the *Rainmaking Time* episode. In the lungs, the consequence is restoration of elastic recoil, which is what an emphysema patient needs and precisely what conventional bronchodilators cannot provide. The same tissue-contracting action that tightens aged facial skin loosens the fluid retention in failing lungs, improves joint mobility in arthritis, and may account for reports of improved vision in some patients. Many studies, Peat noted, "have shown it to be protective of 'fibrous tissues' in general, and in this connection it was proven to prevent the tumors that can be caused by estrogen."
+
+## Practical Use
+
+Peat's dosing was modest by the standards of his own self-experiment. A reasonable first dose was 100 mg, roughly the size of an aspirin tablet, though "some people seem to need as much as 1 g/day." One such dose "keeps acting for about a week, as absorption continues along the intestine, and as it is 'recycled' in the body. Part of this long lasting effect is because it improves the body's ability to produce its own pregnenolone."
+
+The self-sustaining quality matters clinically. Unlike cortisol, which suppresses the body's own production when supplemented, pregnenolone stimulates its own synthesis. Russian researchers, Peat noted, "found that giving isolated mitochondria pregnenolone would structurally restore damaged mitochondria and allow them to begin producing more pregnenolone. There is a positive feedback: you give it some, and it makes more." A few doses can restore endogenous production, after which the supplementation can be discontinued. This is why Peat often presented pregnenolone not as a permanent replacement but as a way to unstick a metabolism that had lost the capacity to maintain its own protective steroid supply.
+
+The need for high doses was itself a marker of dysfunction elsewhere. When "a large amount of pregnenolone above one gram daily is needed to lower the pulse and make one feel good and relaxed," the requirement reflected inflammation and thyroid insufficiency. "Reducing sources of inflammation (for me it was grains and starches mostly) as well as regulating thyroid can take the place of the pregnenolone."
+
+For women asking whether pregnenolone could substitute for progesterone in treating PMS and cycle complaints, Peat was careful to distinguish the two. "Pregnenolone doesn't have the direct hormonal effects, but it's the precursor, and by stopping exaggerated stress reactions it is likely to help." Pregnenolone will not replace progesterone for acute uterine symptoms, but it will address the underlying stress component. And unlike high-dose progesterone, which can sedate, pregnenolone has no anesthetic action at any dose. "A large dose of progesterone is an anesthetic. Pregnenolone doesn't have those anesthetic actions, so you can take it without that side effect." The two substances are complementary, and many of Peat's correspondents used them together.
+
+The practical rule Peat returned to most often was that "older people are more likely to feel an effect from pregnenolone, than are young people." This is the biological expression of the principle that pregnenolone only shows up where it is needed. A young body producing 30 mg of its own will get nothing from 30 mg supplemented. An older body producing a fraction of that will get the difference delivered to wherever cortisol is running unchecked. What feels like a gradual restoration of resilience and cognitive clarity is, mechanically, the restoration of the protective steroid shield every organ was supposed to carry into old age.
+
+## See Also
+
+- [[progesterone]] - The direct downstream product; pregnenolone's nearest metabolic partner
+- [[cholesterol]] - The raw material from which pregnenolone is made
+- [[thyroid]] - Required for the P450scc enzyme to convert cholesterol to pregnenolone
+- [[vitamin-a|Vitamin A]] - The cofactor that activates steroidogenesis
+- [[cortisol]] - The catabolic stress hormone that pregnenolone reliably lowers
+- [[dhea|DHEA]] - The downstream steroid pregnenolone replaced in Peat's recommendations
+- [[testosterone]] - Further downstream in the protective cascade
+- [[estrogen]] - Lowered indirectly via the cortisol-aromatase path
+- [[aromatase]] - The enzyme activated by cortisol and opposed by pregnenolone's cortisol-lowering action
+- [[vitamin-e|Vitamin E]] - Pregnenolone's carrier solvent and mitochondrial protective partner
+- [[aspirin]] - Complementary anti-inflammatory and anti-estrogen tool
+- [[hypothyroidism]] - The condition that most reliably blocks pregnenolone synthesis
+
+## Sources
+
+### Newsletters and Articles
+
+- [[progesterone-pregnenolone-dhea-three-youth-associated-hormones|"Progesterone, Pregnenolone & DHEA"]] (Ray Peat Newsletter, 2006) - Primary reference on pregnenolone's functions, history, and clinical use
+- [[multiple-sclerosis-and-other-hormone-related-brain-syndromes|"Multiple Sclerosis and Other Hormone-Related Brain Syndromes"]] (Ray Peat Newsletter, 1993) - Oligodendrocytes, brain steroidogenesis, P450scc, and senile plaques
+- [[brain-aging|"Brain Aging"]] (Townsend Letter, 1992) - Mitochondrial conversion and the aging decline
+- [[steroids-thyroid|"Steroids & Thyroid"]] - Biosynthesis pathway, GABA modulation, and dosing notes
+- [[solving-some-of-the-problems-of-aging|"Solving Some of the Problems of Aging"]] - Mitochondrial restoration and protective steroid cascade
+
+### Transcripts
+
+- [[2012-11-23-world-puja-world-puja-foundational-hormones|*World Puja* on foundational hormones (2012)]] - Cholesterol bypass and the kilogram experiment
+- [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances|*It's Rainmaking Time* on life-supporting substances (2011)]] - The 1984 discovery story and the emphysema case
+- [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats|*EastWest Healing* on cholesterol and saturated fats (2011)]] - GABA system, Valium analogy, mitochondrial restoration
+- [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone|*JodelleFit* on cortisol and low testosterone (2019)]] - Protective steroid cascade and the cholesterol diagnostic
+- [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal|*Ask the Herb Doctor* on aging and energy reversal (2013)]] - Pregnenolone steal rebuttal
+
+### Email Exchanges
+
+- [[pregnenolone-emails|Ray Peat email exchanges on pregnenolone]] - Dosing, impurity handling, pregnenolone steal theory rebuttal, safety
+
+## Discovered Entities
+
+Entities referenced in this article that may not yet have their own page in the vault:
+
+- [[p450scc]]
+- [[oligodendrocytes]]
+- [[syntex]]
+- [[allopregnanolone]]
+- [[lactic-acid-metabolism]]
+- [[endotoxin]]

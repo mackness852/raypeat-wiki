@@ -1,16 +1,16 @@
 # Ray Peat Knowledge Base
 
-An open archive of Dr. Ray Peat's published writings and publicly broadcast interviews, organized for research, reference, and use with the `ask-ray-peat` Claude Code plugin in this repo.
+An open archive of Dr. Ray Peat's published writings and publicly broadcast interviews, organized for research, reference, and use with the `ask-ray-peat` Claude Code skill in this repo.
 
-Dr. Raymond Peat (1936–2022) was a biologist whose framework on bioenergetic physiology, thyroid function, PUFA, estrogen, and cellular energy has influenced a generation of researchers and clinicians. His newsletters, articles, and interviews are the primary sources behind every skill in this plugin — this directory makes those sources directly browsable.
+Dr. Raymond Peat (1936–2022) was a biologist whose framework on bioenergetic physiology, thyroid function, PUFA, estrogen, and cellular energy has influenced a generation of researchers and clinicians. His newsletters, articles, and interviews are the primary sources the skill reasons over — this directory makes those sources directly browsable.
 
 ## Contents
 
 | Folder | Count | What it is |
 |--------|------:|------------|
-| `newsletters/` | 179 | Ray Peat Newsletter articles (1983–2022), markdown, sourced via `ibuybooks/bioenergetic_wiki` |
-| `articles/` | 83 | Articles from raypeat.com and related publications |
-| `newspaper-letters/` | 47 | Letters to the editor (1967–1991), originally LaTeX, via `ibuybooks/peat-collected-works` |
+| `newsletters/` | 180 | Ray Peat Newsletter articles (1983–2022), markdown, sourced via `ibuybooks/bioenergetic_wiki` |
+| `articles/` | 82 | Articles from raypeat.com and related publications |
+| `newspaper-letters/` | 48 | Letters to the editor (1967–1991), originally LaTeX, via `ibuybooks/peat-collected-works` |
 | `emails/` | 243 | Public email Q&A topics, compiled by topic |
 | `transcripts/` | 253 | Polished transcripts of public radio/podcast interviews across 14 shows |
 | `wiki/` | 231 | Wiki articles generated from the corpus (`articles/`, `concepts/`, `conditions/`, `mechanisms/`, `people/`, `practices/`, `protocols/`, `substances/`) |
@@ -34,8 +34,8 @@ Dr. Peat published his newsletter freely and encouraged wide circulation of his 
 
 This archive is provided as-is for educational and research use. Dr. Peat's writings are his own work; this repository does not claim ownership or license authority over his words. If a rights-holder objects to any specific inclusion, open an issue and the material will be removed.
 
-## Relationship to the plugin
+## Relationship to the skill
 
-The plugin at the repo root (`../`) uses this knowledge base as its reasoning substrate. Skills like `metabolic-intake`, `protocol-builder`, and `blood-panel-analyzer` cite and traverse this content; the `deep-dive` tutor pulls canonical passages from `newsletters/` and `articles/`.
+The `ask-ray-peat` skill at the repo root (`../skills/ask-ray-peat/`) uses this knowledge base as its reasoning substrate: it searches `wiki/` first, traverses `../references/indexes/by-entity.md` to find related topics, then reads `transcripts/`, `newsletters/`, and `articles/` for Peat's own words — citing the source files in its answers.
 
-If you're using Claude Code, install the plugin and the LLM will navigate this directory for you. If you're just reading, start with the newsletters — that's the most direct Peat.
+If you're using Claude Code, install the skill (see `../INSTALL.md`) and the LLM will navigate this directory for you. If you're just reading, start with the newsletters — that's the most direct Peat.

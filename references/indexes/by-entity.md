@@ -1,2291 +1,3550 @@
 # Ray Peat Wiki — Entity Graph Index
 
-**Total entities:** 631  
-**Total edges:** 4388  
-**Articles scanned:** 303
+**Total entities:** 1149  
+**Total edges:** 3978  
+**Articles scanned:** 231
 
 ---
 
+## Core Concept
+
+### oxidative-metabolism.research (out:0 in:0)
+
+## amino-acid
+
+### Tryptophan — Ray Peat Research Brief (out:0 in:0)
+
 ## concepts
 
-### endotoxin (out:33 in:70)
-- Mentions: 121
-- Links to: [[aspirin]], [[bacteria]], [[Cancer]], [[carbon dioxide]], [[Carrot Salad]], [[cascara]], [[Cascara Sagrada]], [[Coconut Oil]], [[Cortisol]], [[dementia]], [[Depression]], [[Estrogen]], [[gut health]], [[Heart Disease]], [[Inflammation]], [[Irritable bowel syndrome]], [[leaky gut]], [[Liver]], [[Migraine]], [[Milk]], [[Multiple Sclerosis]], [[Niacinamide]], [[nitric oxide]], [[Osteoporosis]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Serotonin]], [[Stress]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]]
-- Linked from: [[absorption]], [[Activated Charcoal]], [[anti-inflammatory]], [[Antibiotic]], [[Apple]], [[aspirin]], [[Bamboo Shoots]], [[Beans]], [[Berries]], [[blood sugar]], [[Carrot Salad]], [[Cascara Sagrada]], [[Chocolate]], [[circulation]], [[consciousness]], [[Dates]], [[degenerative diseases]], [[dementia]], [[Depression]], [[detoxification]], [[Digestion]], [[endotoxin absorption]], [[energy]], [[energy metabolism]], [[entropy]], [[evolution]], [[exosomes]], [[fibrosis]], [[Gelatin]], [[genetic determinism]], [[genetics]], [[glycolysis]], [[grains]], [[Honey]], [[Ice Cream]], [[Immune System]], [[Inflammation]], [[Juice]], [[lactic acid production]], [[Lipid Peroxidation]], [[longevity]], [[LSD]], [[metabolic rate]], [[Mexican Coke]], [[Mushrooms]], [[nitric oxide]], [[nutrition]], [[Oats]], [[Orange Juice]], [[Oranges]], [[oxidative metabolism]], [[oxygen consumption]], [[Potassium]], [[Potatoes]], [[precautionary principle]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[regeneration]], [[respiration]], [[Serotonin]], [[starch]], [[stem cells]], [[Thyroid]], [[thyroid function]], [[toxins]], [[Vaccine]], [[vegetables]], [[Vitamin D]], [[White Rice]], [[Whole Wheat]]
+### Free Fatty Acids (out:58 in:20)
+- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[adrenaline]], [[aging]], [[albumin]], [[aldosterone]], [[alzheimers-disease]], [[arachidonic-acid]], [[Aspirin]], [[autoimmune-diseases]], [[Butter]], [[cancer]], [[Carbon Dioxide]], [[cardiolipin]], [[Coconut Oil]], [[Cortisol]], [[cytokines]], [[DHEA]], [[diabetes]], [[endorphins]], [[Estrogen]], [[excitotoxicity]], [[Fish Oil]], [[Fructose]], [[glucagon]], [[Glucose]], [[glutamate]], [[Growth-hormone]], [[heart-failure]], [[Lactic Acid]], [[Linoleic Acid]], [[lipid-peroxidation]], [[lipolysis]], [[Mead Acid]], [[mitochondria]], [[Niacinamide]], [[phospholipase]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[prostaglandins]], [[PUFA]], [[pyruvate-dehydrogenase]], [[Randle Cycle]], [[Salt]], [[Seed Oils]], [[Serotonin]], [[shock]], [[stearic-acid]], [[stress]], [[Sugar]], [[Thyroid]], [[thyroid-function]], [[thyroxine]], [[Tryptophan]]
+- Linked from: [[Aspirin]], [[Energy Restoration]], [[Fructose]], [[Gelatin]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Iron]], [[Linoleic Acid]], [[Melatonin]], [[Olive Oil]], [[Prolactin]], [[Randle Cycle]], [[Sleep]], [[Sucrose]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]], [[TSH]], [[Vitamin E]]
 
-### Glucose (out:28 in:29)
+### Intermittent Fasting (out:62 in:2)
+- Links to: [[2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i]], [[2011-12-15-eastwest-healing-eastwest-healing-questions-and-answers-ii]], [[2013-02-15-ask-the-herb-doctor-ask-the-herb-doctor-weight-gain]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[2015-02-20-ask-the-herb-doctor-ask-the-herb-doctor-uses-of-urea]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[2019-07-19-ask-the-herb-doctor-ask-the-herb-doctor-herbalist-sophie-lamb]], [[2019-11-12-jodellefit-jodellefit-listener-q-a-calories-cortisol-cellulite-exercise-ephedra-more]], [[47-the-power-elite-vaccines-hair-loss-ufos-surviving-the-great-reset-with-ray-peat-phd]], [[85-protein-restriction-lidocaine-for-hair-loss-brain-size-intelligence-symptom-recognition]], [[adipose-tissue]], [[adrenaline]], [[Aspirin]], [[cancer]], [[Carbon Dioxide]], [[Coconut Oil]], [[Cortisol]], [[cysteine]], [[Endotoxin]], [[Estrogen]], [[estrogen-and-brain-aging-in-men-and-women-depression-energy-stress]], [[fats-functions-malfunctions]], [[Free Fatty Acids]], [[Gelatin]], [[gelatin-stress-longevity]], [[Glucose]], [[glycemia-starch-and-sugar-in-context]], [[Growth-hormone]], [[growth-hormone-hormone-of-stress-aging-death]], [[heart-and-hormones]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting — Verbatim Research Brief]], [[lactate-vs-co2-in-wounds-sickness-and-aging-the-other-approach-to-cancer]], [[Lactic Acid]], [[Melatonin]], [[metabolic-rate]], [[Milk]], [[mitochondria]], [[Niacinamide]], [[orange-juice]], [[p53]], [[Prolactin]], [[protective-co2-and-aging]], [[PUFA]], [[Randle Cycle]], [[Serotonin]], [[Sugar]], [[thymus]], [[Thyroid]], [[thyroid-function]], [[Tryptophan]], [[unsaturated-fatty-acids-nutritionally-essential-or-toxic]], [[using-sunlight-to-sustain-life]], [[Vitamin D — Research Brief]], [[weight-loss]], [[Wine]]
+- Linked from: [[Hypothyroid Recovery]], [[The Peatmaxxing Morning Routine]]
+
+### Sleep (out:53 in:7)
+- Links to: [[2008-09-11-politics-and-science-thyroid-and-regeneration]], [[2012-08-17-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2013-02-15-ask-the-herb-doctor-weight-gain]], [[2013-11-15-ask-the-herb-doctor-hashimotos]], [[2017-04-21-ask-the-herb-doctor-endocrinology-part-2]], [[2017-05-19-ask-the-herb-doctor-endocrinology-part-3]], [[2019-04-27-jodellefit-stress-and-your-health]], [[2019-07-19-ask-the-herb-doctor-herbalist-sophie-lamb]], [[2019-10-18-ask-the-herb-doctor-brain-barriers]], [[acetazolamide]], [[adrenaline]], [[aging-estrogen-and-progesterone]], [[allopregnanolone]], [[Aspirin]], [[blood-sugar]], [[Carbon Dioxide]], [[Cortisol]], [[cyproheptadine]], [[darkness-water-osteoporosis]], [[deep-sleep]], [[diphenhydramine]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[GABA]], [[Gelatin]], [[gelatin-stress-longevity]], [[Glucose]], [[Glycine]], [[glycogen]], [[Growth-hormone]], [[growth-hormone-hormone-of-stress-aging-death]], [[Histamine]], [[inflammation]], [[insomnia-and-hyperactivity]], [[Lactic Acid]], [[Melatonin]], [[Milk]], [[nitric-oxide]], [[Progesterone]], [[Prolactin]], [[Salt]], [[Serotonin]], [[sleep-apnea]], [[solving-some-of-the-problems-of-aging]], [[stress]], [[the-dark-side-of-stress-learned-helplessness]], [[Thyroid]], [[thyroid-insomnia-and-the-insanities-commonalities-in-disease]], [[torpor]], [[using-sunlight-to-sustain-life]], [[Valerian]], [[Vitamin K]]
+- Linked from: [[Aspirin]], [[Carbon Dioxide]], [[Glycine]], [[Salt]], [[Sleep Restoration]], [[The Peatmaxxing Morning Routine]], [[Vitamin D]]
+
+### Glucose (out:28 in:22)
 - Mentions: 44
-- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Adrenaline]], [[Aging]], [[alzheimers]], [[atp production]], [[Cancer]], [[carbon dioxide]], [[Cortisol]], [[Diabetes]], [[energy metabolism]], [[Estrogen]], [[fructose]], [[glycolysis]], [[lactic acid production]], [[Orange Juice]], [[Otto Warburg]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Sugar]], [[Thyroid]], [[Warburg Effect]]
-- Linked from: [[Adrenaline]], [[Banana]], [[blood sugar]], [[Coconut Oil]], [[detoxification]], [[Diabetes]], [[Free Fatty Acids]], [[Glutamate]], [[glycolysis]], [[Grapes]], [[Guava]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Juice]], [[Lactic Acid]], [[LSD]], [[Oranges]], [[Otto Warburg]], [[oxidative metabolism]], [[Randle Cycle]], [[regeneration]], [[respiration]], [[Shellfish]], [[thyroid function]], [[Vitamin B1]], [[Warburg Effect]], [[White Rice]], [[Yogurt]]
+- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[adrenaline]], [[aging]], [[alzheimers]], [[atp-production]], [[cancer]], [[Carbon Dioxide]], [[Cortisol]], [[diabetes]], [[energy-metabolism]], [[Estrogen]], [[Fructose]], [[glycolysis]], [[lactic-acid-production]], [[orange-juice]], [[Otto Warburg]], [[PUFA]], [[Randle Cycle]], [[Serotonin]], [[Sugar]], [[Thyroid]], [[warburg-effect]]
+- Linked from: [[Aspirin]], [[Banana]], [[Coffee]], [[Free Fatty Acids]], [[Fructose]], [[Grapes]], [[Guava]], [[Honey]], [[Hypothyroidism]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Lactic Acid]], [[Oranges]], [[Randle Cycle]], [[Shellfish]], [[Sleep]], [[Starch]], [[Sucrose]], [[TSH]], [[White Rice]], [[Yogurt]]
 
-### carbon dioxide (out:8 in:43)
-- Mentions: 28
-- Links to: [[altitude]], [[Bag Breathing]], [[energy]], [[lactic acid production]], [[nitric oxide]], [[respiration]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Alzheimer's Disease]], [[anti-inflammatory]], [[antioxidant]], [[atp production]], [[Bag Breathing]], [[Baking Soda]], [[Calcium]], [[circulation]], [[Edema]], [[endotoxin]], [[energy metabolism]], [[energy production]], [[Fatigue]], [[Gilbert Ling]], [[Glucose]], [[glycolysis]], [[growth]], [[hyperventilation]], [[Inflammation]], [[Lactic Acid]], [[lactic acid production]], [[Magnesium]], [[metabolic rate]], [[Metabolism]], [[Mexican Coke]], [[mitochondrial respiration]], [[nitric oxide]], [[Osteoporosis]], [[Oxidation]], [[oxidative metabolism]], [[oxidative stress]], [[oxygen consumption]], [[ph]], [[Phosphate]], [[reductive stress]], [[regeneration]], [[respiration]], [[salt]], [[Thyroid]], [[thyroid function]], [[Thyroid Supplement]], [[Vitamin K]], [[Warburg Effect]]
+### TSH (out:39 in:5)
+- Links to: [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2019-09-17-one-radio-network-one-radio-network-fascinating-insights-into-mr-thyroid]], [[achilles-reflex]], [[adrenaline]], [[albumin]], [[basal-metabolic-rate]], [[blood-tests]], [[Broda Barnes]], [[caffeine]], [[Cholesterol]], [[Cortisol]], [[Dopamine]], [[Estrogen]], [[Free Fatty Acids]], [[FSH]], [[george-washington-crile]], [[Glucose]], [[Growth-hormone]], [[hashimotos]], [[Hypothyroidism]], [[Lactic Acid]], [[parathyroid-hormone]], [[Progesterone]], [[Prolactin]], [[protein-bound-iodine]], [[Serotonin]], [[sodium]], [[somatostatin]], [[t3]], [[Thyroid]], [[thyroid-misconceptions]], [[thyroid-therapies-confusion-and-fraud]], [[thyroxine]], [[transthyretin]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]]
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Iodine]], [[Temperature and Pulse Tracking]], [[Thyroid]]
 
-### energy (out:16 in:24)
-- Mentions: 108
-- Links to: [[aspirin]], [[ATP]], [[bioenergetics]], [[carbohydrate]], [[consciousness]], [[endotoxin]], [[entropy]], [[glycolysis]], [[metabolic rate]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[vernadsky]], [[Vitamin E]]
-- Linked from: [[age pigment]], [[antioxidant]], [[bioenergetics]], [[carbon dioxide]], [[consciousness]], [[darwin]], [[entropy]], [[evolution]], [[exosomes]], [[genetic determinism]], [[Gilbert Ling]], [[lamarck]], [[Lamb]], [[learned helplessness]], [[linus pauling]], [[longevity]], [[nutrition]], [[ph]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[stem cells]], [[toxins]], [[vernadsky]], [[william blake]]
+### Xenoestrogens (out:37 in:5)
+- Links to: [[2011-07-15-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-08-17-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2013-07-19-ask-the-herb-doctor-heart-iii]], [[2017-06-16-ask-the-herb-doctor-language-and-criticism-estrogen-part-1]], [[2017-07-21-ask-the-herb-doctor-language-and-criticism-estrogen-part-2]], [[2019-05-17-ask-the-herb-doctor-pollution]], [[2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[2025-11-28-eastwest-healing-questions-and-answers-i]], [[Aromatase]], [[caffeine]], [[cancer]], [[dioxin]], [[endocrine-disruptors]], [[estriol-des-ddt-etc]], [[Estrogen]], [[fiber]], [[fibrosis]], [[gelatin-stress-longevity]], [[genistein]], [[glyphosate]], [[Hypothyroidism]], [[inflammation]], [[microplastics]], [[natural-estrogens]], [[oxidative-metabolism]], [[polycyclic-aromatic-hydrocarbons]], [[Progesterone]], [[prostaglandins]], [[protein]], [[PUFA]], [[radiation-and-growth]], [[raw-carrot]], [[Soy]], [[the-dire-effects-of-estrogen-pollution]], [[Thyroid]], [[vitamin-b1]], [[xenoestrogens.research]]
+- Linked from: [[Carbohydrate Sources Ranked]], [[Estrogen]], [[Estrogen Detox]], [[Hypothyroid Recovery]], [[Vegetables Ranked]]
 
-### age pigment (out:15 in:15)
-- Mentions: 27
-- Links to: [[2011-11-16-kmud-generative-energy]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[Aging]], [[energy]], [[Fish Oil]], [[free radicals]], [[Iron]], [[Lipid Peroxidation]], [[MDA]], [[nutrition]], [[oxidative metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Aging]], [[entropy]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[free radicals]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[longevity]], [[nutrition]], [[Oranges]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Seed Oils]], [[Seeds]], [[Unsaturated Fats]]
+### Learned Helplessness (out:28 in:2)
+- Links to: [[2013-09-20-ask-the-herb-doctor-ask-the-herb-doctor-learned-helplessness-nervous-system-and-thyroid-questionaire]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-randing-questions]], [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars]], [[58-bioenergetic-nutrition-continued-authoritarianism-intention-and-learning-with-ray-peat-phd]], [[acetylcholine]], [[Aromatase]], [[Carbon Dioxide]], [[cholinesterase]], [[DHEA]], [[Endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[intelligence-and-metabolism]], [[Lactic Acid]], [[metabolic-rate]], [[Niacinamide]], [[nitric-oxide]], [[oxidative-metabolism]], [[Phosphate]], [[Progesterone]], [[PUFA]], [[Serotonin]], [[serotonin-depression-and-aggression-the-problem-of-brain-energy]], [[the-dark-side-of-stress-learned-helplessness]], [[the-origins-of-authoritarianism-with-ray-peat-generative-energy-28]], [[Thyroid]]
+- Linked from: [[Dopamine]], [[Serotonin]]
 
-### nutrition (out:27 in:3)
-- Mentions: 38
-- Links to: [[age pigment]], [[bioenergetics]], [[Calcium]], [[carbohydrate]], [[endotoxin]], [[energy]], [[Fruit]], [[Gelatin]], [[Iron]], [[Magnesium]], [[MDA]], [[Milk]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Selenium]], [[Serotonin]], [[Sodium]], [[Stress]], [[Thyroid]], [[Tryptophan]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Vitamin-K2]]
-- Linked from: [[age pigment]], [[Potatoes]], [[Ray Peat Encyclopedia]]
+### Bag Breathing (out:14 in:2)
+- Links to: [[Baking Soda]], [[caffeine]], [[Carbon Dioxide]], [[Cortisol]], [[Estrogen]], [[hyperventilation]], [[Lactic Acid]], [[Migraine]], [[oxidative-phosphorylation]], [[Progesterone]], [[PUFA]], [[Serotonin]], [[stress]], [[Thyroid]]
+- Linked from: [[Baking Soda]], [[Carbon Dioxide]]
 
-### nitric oxide (out:13 in:13)
-- Mentions: 23
-- Links to: [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[2015-10-16-ask-the-herb-doctor-ask-the-herb-doctor-current-trends-on-nitric-oxide]], [[Bag Breathing]], [[carbon dioxide]], [[Carrot Salad]], [[endotoxin]], [[Estrogen]], [[free radicals]], [[Gelatin]], [[Inflammation]], [[respiration]], [[Sugar]], [[Thyroid]]
-- Linked from: [[anti-inflammatory]], [[aspirin]], [[carbon dioxide]], [[endotoxin]], [[glycolysis]], [[Inflammation]], [[Lipid Peroxidation]], [[oxidative metabolism]], [[Pregnenolone]], [[respiration]], [[Thyroid]], [[Warburg Effect]], [[Wine]]
+### Blood Sugar — Research Brief (out:0 in:1)
+- Linked from: [[Energy Restoration]]
 
-### antioxidant (out:17 in:6)
-- Mentions: 136
-- Links to: [[aspirin]], [[Bag Breathing]], [[carbon dioxide]], [[Coconut Oil]], [[Coffee]], [[energy]], [[free radicals]], [[Milk]], [[Orange Juice]], [[oxidative stress]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[reductive stress]], [[Saturated Fat]], [[Sugar]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Amino Acids]], [[Antioxidants]], [[free radicals]], [[linus pauling]], [[Ray Peat Encyclopedia]], [[reductive stress]]
+### Exercise — Research Brief (out:0 in:0)
 
-### entropy (out:20 in:3)
-- Mentions: 25
-- Links to: [[age pigment]], [[Aging]], [[ATP]], [[bioenergetics]], [[Cancer]], [[carbohydrate]], [[Collagen]], [[consciousness]], [[DHEA]], [[endotoxin]], [[energy]], [[Iron]], [[metabolic rate]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[Thyroid]], [[vernadsky]], [[Vitamin E]]
-- Linked from: [[bioenergetics]], [[energy]], [[vernadsky]]
+### Free Fatty Acids — Research Brief (out:0 in:0)
 
-### longevity (out:23 in:0)
-- Mentions: 29
-- Links to: [[age pigment]], [[Aging]], [[Calcium]], [[carbohydrate]], [[DHEA]], [[endotoxin]], [[energy]], [[Estrogen]], [[Fruit]], [[Gelatin]], [[Iron]], [[Magnesium]], [[MDA]], [[metabolic rate]], [[Milk]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]], [[Vitamin E]]
+### Hormesis — Research Brief (out:0 in:0)
 
-### consciousness (out:12 in:9)
-- Mentions: 89
-- Links to: [[ATP]], [[bioenergetics]], [[endotoxin]], [[energy]], [[learned helplessness]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Thyroid]], [[william blake]]
-- Linked from: [[bioenergetics]], [[energy]], [[entropy]], [[evolution]], [[exosomes]], [[learned helplessness]], [[Ray Peat Encyclopedia]], [[vernadsky]], [[william blake]]
-
-### learned helplessness (out:12 in:8)
-- Mentions: 43
-- Links to: [[carbohydrate]], [[consciousness]], [[Cortisol]], [[energy]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[authoritarianism]], [[consciousness]], [[genetic determinism]], [[genetics]], [[Ray Peat Encyclopedia]], [[Serotonin]], [[Stress]], [[Thyroid]]
-
-### genetics (out:17 in:2)
-- Mentions: 27
-- Links to: [[authoritarianism]], [[Cancer]], [[endotoxin]], [[epigenetics]], [[Estrogen]], [[evolution]], [[genetic determinism]], [[Inflammation]], [[lamarck]], [[learned helplessness]], [[precautionary principle]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[vernadsky]], [[Vitamin A]], [[Vitamin D]]
-- Linked from: [[darwin]], [[lamarck]]
-
-### Bag Breathing (out:14 in:4)
-- Links to: [[Baking Soda]], [[Caffeine]], [[carbon dioxide]], [[Cortisol]], [[Estrogen]], [[hyperventilation]], [[Lactic Acid]], [[Migraine]], [[oxidative-phosphorylation]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Thyroid]]
-- Linked from: [[antioxidant]], [[Baking Soda]], [[carbon dioxide]], [[nitric oxide]]
-
-### free radicals (out:13 in:5)
-- Mentions: 56
-- Links to: [[age pigment]], [[antioxidant]], [[carbohydrate]], [[Iron]], [[Lipid Peroxidation]], [[MDA]], [[oxidative metabolism]], [[oxidative stress]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Selenium]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[age pigment]], [[antioxidant]], [[nitric oxide]], [[Ray Peat Encyclopedia]], [[reductive stress]]
-
-### reductive stress (out:14 in:4)
-- Mentions: 27
-- Links to: [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[antioxidant]], [[carbon dioxide]], [[Cysteine]], [[electron-transport-chain]], [[energy]], [[free radicals]], [[linus pauling]], [[oxidative stress]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin C]], [[Vitamin E]]
-- Linked from: [[antioxidant]], [[Guava]], [[linus pauling]], [[Oranges]]
-
-### bioenergetics (out:8 in:9)
-- Mentions: 7
-- Links to: [[2011-11-16-kmud-generative-energy]], [[ATP]], [[consciousness]], [[energy]], [[entropy]], [[oxidative metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[consciousness]], [[energy]], [[entropy]], [[evolution]], [[genetic determinism]], [[Ice Cream]], [[nutrition]], [[vernadsky]], [[william blake]]
-
-### genetic determinism (out:12 in:5)
-- Mentions: 32
-- Links to: [[bioenergetics]], [[Cancer]], [[carbohydrate]], [[endotoxin]], [[energy]], [[evolution]], [[learned helplessness]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[darwin]], [[evolution]], [[genetics]], [[lamarck]], [[william blake]]
-
-### evolution (out:11 in:5)
-- Mentions: 24
-- Links to: [[bioenergetics]], [[Cancer]], [[consciousness]], [[darwin]], [[endotoxin]], [[energy]], [[genetic determinism]], [[lamarck]], [[oxidative metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[darwin]], [[genetic determinism]], [[genetics]], [[lamarck]], [[vernadsky]]
-
-### stem cells (out:14 in:2)
-- Mentions: 31
-- Links to: [[Cancer]], [[Cortisol]], [[endotoxin]], [[energy]], [[Estrogen]], [[Inflammation]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[regeneration]], [[Saturated Fat]], [[Sugar]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[exosomes]], [[regeneration]]
-
-### toxins (out:13 in:1)
-- Mentions: 24
-- Links to: [[Coffee]], [[detoxification]], [[endotoxin]], [[energy]], [[Estrogen]], [[Iron]], [[Liver]], [[Milk]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[xenoestrogens]]
-- Linked from: [[Ice Cream]]
-
-### exosomes (out:11 in:1)
-- Mentions: 40
-- Links to: [[Cancer]], [[consciousness]], [[Cortisol]], [[endotoxin]], [[energy]], [[Estrogen]], [[Inflammation]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[stem cells]], [[Thyroid]]
-- Linked from: [[Ray Peat Encyclopedia]]
-
-### authoritarianism (out:8 in:3)
-- Mentions: 27
-- Links to: [[aspirin]], [[Coconut Oil]], [[Gelatin]], [[learned helplessness]], [[precautionary principle]], [[Progesterone]], [[Thyroid]], [[Vitamin D]]
-- Linked from: [[genetics]], [[linus pauling]], [[precautionary principle]]
-
-### ph (out:8 in:2)
-- Mentions: 35
-- Links to: [[Baking Soda]], [[Cancer]], [[carbon dioxide]], [[energy]], [[Gilbert Ling]], [[lactic acid production]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Mexican Coke]], [[Ray Peat Encyclopedia]]
-
-### precautionary principle (out:6 in:3)
-- Mentions: 43
-- Links to: [[authoritarianism]], [[endotoxin]], [[industrial-agriculture]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Vaccines]]
-- Linked from: [[authoritarianism]], [[genetics]], [[Ray Peat Encyclopedia]]
+### Red Light — Research Brief (out:0 in:0)
 
 ## conditions
 
-### Inflammation (out:28 in:88)
-- Mentions: 1942
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2011-01-21-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-i]], [[2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[Aging]], [[aspirin]], [[Cancer]], [[carbon dioxide]], [[Coconut Oil]], [[coenzyme-Q10]], [[Coffee]], [[dementia]], [[Digestion]], [[endotoxin]], [[Estrogen]], [[Heart Disease]], [[nitric oxide]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Serotonin]], [[Thyroid]], [[Vitamin E]], [[Vitamin K]]
-- Linked from: [[Adrenaline]], [[Aging]], [[Albumin]], [[Antibiotic]], [[Apple]], [[aspirin]], [[Bamboo Shoots]], [[Banana]], [[Beans]], [[Beef]], [[Bone Broth]], [[Butter]], [[Calcium]], [[Cancer]], [[Carrot Salad]], [[Chicken]], [[Chocolate]], [[Coffee]], [[Cortisol]], [[Cream]], [[Cyproheptadine]], [[Dates]], [[degenerative diseases]], [[Digestion]], [[Edema]], [[endotoxin]], [[endotoxin absorption]], [[estradiol]], [[Estrogen]], [[exosomes]], [[Fatty Acids]], [[fibrosis]], [[Fish Oil]], [[Free Fatty Acids]], [[Fruit]], [[Gelatin]], [[genetics]], [[Glycine]], [[Honey]], [[Ice Cream]], [[Immune System]], [[Kale]], [[Lactic Acid]], [[lactic acid production]], [[Lamb]], [[Linoleic Acid]], [[LSD]], [[Magnesium]], [[Meat]], [[metabolic rate]], [[Milk]], [[Mushrooms]], [[Niacin]], [[Niacinamide]], [[nitric oxide]], [[Nuts]], [[Oats]], [[Orange Juice]], [[Oxidation]], [[oxygen consumption]], [[Oysters]], [[Phosphate]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[regeneration]], [[Seed Oils]], [[Serotonin]], [[Shellfish]], [[Sodium]], [[Soy]], [[Spinach]], [[stem cells]], [[Stress]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Tryptophan]], [[Unsaturated Fats]], [[Vaccine]], [[Vitamin C]], [[Vitamin K]], [[Whole Wheat]]
+### Hypothyroidism (out:40 in:39)
+- Links to: [[2008-09-11-politics-and-science-politics-science-thyroid-and-regeneration]], [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2019-09-17-one-radio-network-one-radio-network-fascinating-insights-into-mr-thyroid]], [[adrenaline]], [[caffeine]], [[cancer]], [[Carbon Dioxide]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[dementia]], [[depression]], [[DHEA]], [[diabetes]], [[Estrogen]], [[Gelatin]], [[Glucose]], [[hashimotos]], [[heart-disease]], [[hypertension]], [[hypoglycemia]], [[infertility]], [[Lactic Acid]], [[Liver]], [[obesity]], [[oxidative-metabolism]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[PUFA]], [[selenium]], [[steroids-thyroid]], [[Thyroid]], [[thyroid-misconceptions]], [[thyroid-therapies-confusion-and-fraud]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]], [[Vitamin A]]
+- Linked from: [[Alcohol]], [[Broccoli]], [[Broda Barnes]], [[Calcium]], [[Carbon Dioxide]], [[Cholesterol]], [[Coffee]], [[Copper]], [[Cortisol]], [[DHEA]], [[Dopamine]], [[Endotoxin]], [[Energy Restoration]], [[Estrogen]], [[Glycine]], [[Hypothyroid Recovery]], [[Insulin]], [[Iodine]], [[Iron]], [[Kale]], [[Learned Helplessness]], [[Magnesium]], [[Milk]], [[Pregnenolone]], [[Prolactin]], [[Salt]], [[Serotonin]], [[Shellfish]], [[Temperature and Pulse Tracking]], [[Testosterone]], [[The Peatmaxxing Cut]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Xenoestrogens]], [[Yogurt]]
 
-### Cancer (out:25 in:54)
-- Mentions: 1973
-- Links to: [[2012-02-17-ask-the-herb-doctor-ask-the-herb-doctor-cancer-treatment]], [[2014-08-15-ask-the-herb-doctor-ask-the-herb-doctor-thinking-outside-the-box-new-cancer-treatments]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2017-09-15-ask-the-herb-doctor-ask-the-herb-doctor-california-proposition-65]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body]], [[aspirin]], [[breast cancer]], [[Coffee]], [[Cortisol]], [[Estrogen]], [[Inflammation]], [[Lactic Acid]], [[Metabolism]], [[Otto Warburg]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Thyroid]], [[Vitamin E]], [[Warburg Effect]]
-- Linked from: [[Aging]], [[aspirin]], [[breast cancer]], [[cell division]], [[Chicken]], [[Chocolate]], [[Coffee]], [[Cortisol]], [[Dates]], [[detoxification]], [[Diabetes]], [[endotoxin]], [[entropy]], [[estradiol]], [[Estrogen]], [[evolution]], [[exosomes]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[genetic determinism]], [[genetics]], [[Glucose]], [[glycolysis]], [[Grapefruit]], [[growth]], [[Guava]], [[Inflammation]], [[Iron]], [[Lactic Acid]], [[lactic acid production]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[metabolic rate]], [[Olive Oil]], [[Oranges]], [[Otto Warburg]], [[Oxidation]], [[ph]], [[Pork]], [[Progesterone]], [[Prolactin]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Seed Oils]], [[Selenium]], [[Soy]], [[stem cells]], [[Sugar]], [[thyroid function]], [[tumor]], [[Vitamin A]], [[Vitamin D]], [[Warburg Effect]]
+## fats
 
-### Hypothyroidism (out:19 in:59)
-- Mentions: 755
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-02-22-eastwest-healing-eastwest-healing]], [[2011-07-12-eastwest-healing-eastwest-healing-qa-i]], [[2012-05-18-politics-and-science-politics-science-autoimmune-and-movement-disorders]], [[2019-07-18-one-radio-network-one-radio-network]], [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[2019-11-12-jodellefit-jodellefit-listener-qa-calories-cortisol-cellulite]], [[Broda Barnes]], [[Cholesterol]], [[Depression]], [[Estrogen]], [[Liver]], [[Metabolism]], [[Obesity]], [[PUFA (Polyunsaturated Fatty Acids)]], [[T3]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[absorption]], [[Alcohol]], [[anti-inflammatory]], [[Anxiety]], [[atp production]], [[Beer]], [[Broccoli]], [[Broda Barnes]], [[Caffeine]], [[calcification]], [[Calcium]], [[Cholesterol]], [[circulation]], [[Depression]], [[detoxification]], [[Digestion]], [[Edema]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[Fatigue]], [[fibrosis]], [[glycolysis]], [[growth]], [[Hypertension]], [[hyperventilation]], [[Immune System]], [[Iodine]], [[Iron]], [[Kale]], [[lactic acid production]], [[Lipid Peroxidation]], [[Low Thyroid]], [[Magnesium]], [[metabolic rate]], [[Metabolism]], [[mitochondrial respiration]], [[Obesity]], [[Osteoporosis]], [[oxidative metabolism]], [[oxidative stress]], [[oxygen consumption]], [[Phosphate]], [[Pregnenolone]], [[Ray Peat Encyclopedia]], [[regeneration]], [[respiration]], [[salt]], [[Selenium]], [[Shellfish]], [[Sodium]], [[T3]], [[Thyroid]], [[thyroid function]], [[Thyroid Hormone]], [[Thyroid Supplement]], [[Vitamin B1]], [[Vitamin C]], [[Yogurt]]
+### butter.research (out:0 in:0)
 
-### Stress (out:24 in:40)
-- Mentions: 1487
-- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2019-04-27-jodellefit-jodellefit-stress-and-your-health]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[Adrenaline]], [[Aging]], [[aspirin]], [[Cortisol]], [[Estrogen]], [[Free Fatty Acids]], [[Hans Selye]], [[Inflammation]], [[Lactic Acid]], [[learned helplessness]], [[Metabolism]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[Adrenaline]], [[Aging]], [[B Vitamins]], [[Bag Breathing]], [[Beans]], [[Broda Barnes]], [[calcification]], [[Coconut Oil]], [[consciousness]], [[Cortisol]], [[degenerative diseases]], [[Diabetes]], [[endotoxin]], [[estradiol]], [[fibrosis]], [[Guava]], [[Hans Selye]], [[Heart Disease]], [[Hypertension]], [[hyperventilation]], [[learned helplessness]], [[Magnesium]], [[menopause]], [[Milk]], [[nutrition]], [[Oats]], [[Olive Oil]], [[Orange Juice]], [[Oranges]], [[Pregnenolone]], [[Progesterone]], [[Ray Peat Encyclopedia]], [[Seed Oils]], [[Serotonin]], [[Sodium]], [[Testosterone]], [[Vitamin B1]], [[Vitamin C]], [[Vitamin E]], [[william blake]]
+## foods
 
-### Aging (out:18 in:35)
-- Mentions: 1281
-- Links to: [[2012-05-18-politics-and-science-politics-science-autoimmune-and-movement-disorders]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2022-01-21-ask-the-herb-doctor-ask-the-herb-doctor-january-2022-kmud]], [[age pigment]], [[aspirin]], [[calcification]], [[Cancer]], [[Estrogen]], [[Inflammation]], [[Lactic Acid]], [[Lipid Peroxidation]], [[Metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[age pigment]], [[Albumin]], [[Alzheimer's Disease]], [[Bone Broth]], [[Broda Barnes]], [[Chicken]], [[Chocolate]], [[Coffee]], [[Edema]], [[entropy]], [[Estrogen]], [[fibrosis]], [[Gelatin]], [[Glucose]], [[Inflammation]], [[Iron]], [[Lactic Acid]], [[longevity]], [[Mushrooms]], [[Oranges]], [[Oxidation]], [[Oysters]], [[Pork]], [[Pregnenolone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[regeneration]], [[Saturated Fat]], [[Shellfish]], [[Shrimp]], [[Stress]], [[Thyroid]], [[Vitamin D]], [[Vitamin E]]
+### cheese.research (out:0 in:0)
 
-### Diabetes (out:25 in:21)
-- Mentions: 635
-- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol]], [[2010-09-01-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2010-11-01-eastwest-healing-eastwest-healing-dangers-of-pufas]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2015-03-01-politics-and-science-politics-science-biochemical-health]], [[2020-02-01-butter-living-podcast-butter-living-podcast-fertility-and-pregnancy]], [[2021-09-01-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud]], [[aspirin]], [[Cancer]], [[Cortisol]], [[Free Fatty Acids]], [[generative-energy-55]], [[Glucose]], [[Insulin]], [[Metabolism]], [[Otto Warburg]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Stress]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Alzheimer's Disease]], [[aspirin]], [[atp production]], [[blood sugar]], [[Broda Barnes]], [[Coconut Oil]], [[energy metabolism]], [[Free Fatty Acids]], [[Glucose]], [[Honey]], [[Insulin]], [[Lipid Peroxidation]], [[Niacinamide]], [[Obesity]], [[Orange Juice]], [[Oxidation]], [[Pork]], [[Randle Cycle]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Sugar]]
+## hormones
 
-### Osteoporosis (out:23 in:10)
-- Mentions: 299
-- Links to: [[2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii]], [[2011-03-15-east-west-healing-east-west-healing-estrogen-vs-progesterone-and-the-warburg-effect]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-01-29-politics-and-science-politics-science-progesterone-part-2]], [[2014-06-02-its-rainmaking-time-its-rainmaking-time-june-2014]], [[2016-10-21-ask-the-herb-doctor-ask-the-herb-doctor-rheumatoid-arthritis]], [[aspirin]], [[Calcium]], [[carbon dioxide]], [[Estrogen]], [[Hypothyroidism]], [[Lactic Acid]], [[Metabolism]], [[parathyroid hormone]], [[Phosphate]], [[Progesterone]], [[Prolactin]], [[prostaglandins]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[Apple]], [[calcification]], [[Calcium]], [[endotoxin]], [[Meat]], [[parathyroid hormone]], [[Phosphate]], [[Ray Peat Encyclopedia]], [[Vitamin D]], [[Vitamin K]]
+### DHEA Research Brief (out:0 in:0)
 
-### Heart Disease (out:23 in:4)
-- Mentions: 383
-- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor-heart-ii]], [[2019-03-19-one-radio-network-one-radio-network-march-2019]], [[aspirin]], [[Broda Barnes]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[DHEA]], [[Estrogen]], [[Lipid Peroxidation]], [[Magnesium]], [[parathyroid hormone]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]]
-- Linked from: [[Adrenaline]], [[endotoxin]], [[Inflammation]], [[Ray Peat Encyclopedia]]
+### insulin.research (out:0 in:0)
 
-### tumor (out:26 in:1)
-- Mentions: 171
-- Links to: [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[aspirin]], [[Cancer]], [[Coconut Oil]], [[Cysteine]], [[Fish Oil]], [[Gelatin]], [[Glycine]], [[glycolysis]], [[Magnesium]], [[Methionine]], [[Niacinamide]], [[Orange Juice]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Sugar]], [[Thyroid]], [[Tryptophan]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[Warburg Effect]]
-- Linked from: [[Soy]]
-
-### Depression (out:21 in:4)
-- Mentions: 261
-- Links to: [[2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii]], [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[2020-02-17-one-radio-network-one-radio-network-menopause-estrogen-thyroid-coronavirus-and-glaucoma]], [[Anxiety]], [[aspirin]], [[Cortisol]], [[Cyproheptadine]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[Hypoglycemia]], [[Hypothyroidism]], [[Orange Juice]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Sugar]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[Anxiety]], [[endotoxin]], [[Hypothyroidism]], [[Serotonin]]
-
-### Obesity (out:18 in:6)
-- Mentions: 332
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2013-02-15-ask-the-herb-doctor-ask-the-herb-doctor-weight-gain]], [[2019-11-12-jodellefit-jodellefit-listener-qa-calories-cortisol-cellulite]], [[Adrenaline]], [[Calcium]], [[Coconut Oil]], [[Cortisol]], [[Diabetes]], [[Estrogen]], [[Free Fatty Acids]], [[Hypothyroidism]], [[Metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Thyroid]]
-- Linked from: [[Hypothyroidism]], [[Milk]], [[Orange Juice]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Sugar]]
-
-### breast cancer (out:20 in:3)
-- Mentions: 337
-- Links to: [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[aromatase]], [[aspirin]], [[Cancer]], [[Coconut Oil]], [[Estrogen]], [[Mushrooms]], [[naringenin]], [[Niacinamide]], [[Orange Juice]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Vitamin D]], [[Vitamin E]], [[Warburg Effect]]
-- Linked from: [[Cancer]], [[Prolactin]], [[Ray Peat Encyclopedia]]
-
-### Edema (out:19 in:4)
-- Mentions: 174
-- Links to: [[2011-03-15-east-west-healing-east-west-healing-estrogen-vs-progesterone-and-the-warburg-effect]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-and-diabetes]], [[2013-02-15-voice-of-america-voice-of-america-water]], [[2014-06-02-its-rainmaking-time-its-rainmaking-time-june-2014]], [[Aging]], [[carbon dioxide]], [[Estrogen]], [[Gilbert Ling]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[Magnesium]], [[Metabolism]], [[Potassium]], [[Progesterone]], [[Randle Cycle]], [[Sodium]], [[Thyroid]]
-- Linked from: [[Hypertension]], [[Seeds]], [[Serotonin]], [[Sodium]]
-
-### degenerative diseases (out:21 in:1)
-- Mentions: 149
-- Links to: [[aspirin]], [[Coconut Oil]], [[Coffee]], [[dementia]], [[endotoxin]], [[Estrogen]], [[Gelatin]], [[glycolysis]], [[Inflammation]], [[Magnesium]], [[Niacinamide]], [[Orange Juice]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Serotonin]], [[Stress]], [[Thyroid]], [[Vitamin E]], [[Warburg Effect]]
-- Linked from: [[Seeds]]
-
-### Anxiety (out:18 in:2)
-- Mentions: 159
-- Links to: [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[2016-05-20-ask-the-herb-doctor-ask-the-herb-doctor-exploring-alternatives]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[Adrenaline]], [[Calcium]], [[Depression]], [[Estrogen]], [[Fruit]], [[Hypoglycemia]], [[Hypothyroidism]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Progesterone]], [[Sodium]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Depression]], [[hyperventilation]]
-
-### dementia (out:17 in:3)
-- Mentions: 232
-- Links to: [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[Activated Charcoal]], [[aspirin]], [[Carrot Salad]], [[Coffee]], [[endotoxin]], [[Estrogen]], [[Fish Oil]], [[Niacinamide]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Sugar]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[degenerative diseases]], [[endotoxin]], [[Inflammation]]
-
-### Fatigue (out:20 in:0)
-- Mentions: 180
-- Links to: [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-12-15-eastwest-healing-eastwest-healing-questions-and-answers-ii]], [[2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor-heart-ii]], [[2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more]], [[aspirin]], [[Caffeine]], [[carbon dioxide]], [[Coconut Oil]], [[Free Fatty Acids]], [[Fruit]], [[Hypoglycemia]], [[Hypothyroidism]], [[Lactic Acid]], [[Metabolism]], [[Milk]], [[mitochondria]], [[Orange Juice]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sugar]], [[Thyroid]]
-
-### Hypertension (out:19 in:0)
-- Mentions: 183
-- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2011-12-16-ask-the-herb-doctor-ask-the-herb-doctor-water-retention-and-salt]], [[2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair]], [[2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-heart-failure-and-muscle-atrophy]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers]], [[Adrenaline]], [[aldosterone]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Edema]], [[Hypothyroidism]], [[Milk]], [[parathyroid hormone]], [[Potassium]], [[Sodium]], [[Stress]], [[Thyroid]], [[Vitamin D]]
-
-### pregnancy (out:19 in:0)
-- Mentions: 269
-- Links to: [[2011-eastwest-healing-eastwest-healing-inflammation-aging-and-disease]], [[Bone Broth]], [[Coconut Oil]], [[Coffee]], [[cynoplus]], [[Estrogen]], [[Gelatin]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Vitamin B6]], [[Vitamin E]]
-
-### Alzheimer's Disease (out:16 in:2)
-- Mentions: 229
-- Links to: [[2011-07-04-its-rainmaking-time-its-rainmaking-time-july-2011]], [[2012-01-22-politics-and-science-politics-science-progesterone-part-1]], [[2012-05-18-ask-the-herb-doctor-ask-the-herb-doctor-autoimmune-and-movement-disorders]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[Aging]], [[Calcium]], [[carbon dioxide]], [[Diabetes]], [[Estrogen]], [[Iron]], [[Lipid Peroxidation]], [[Metabolism]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[Coconut Oil]], [[Lipid Peroxidation]]
-
-### menopause (out:16 in:0)
-- Mentions: 230
-- Links to: [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars]], [[aspirin]], [[Bone Broth]], [[Coconut Oil]], [[Estrogen]], [[Niacinamide]], [[Orange Juice]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Serotonin]], [[Stress]], [[Thyroid]], [[Vitamin E]]
+### testosterone.research (out:0 in:0)
 
 ## mechanisms
 
-### oxidative metabolism (out:23 in:60)
-- Mentions: 189
-- Links to: [[2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more]], [[ammonia]], [[body-temperature]], [[carbon dioxide]], [[DHEA]], [[endotoxin]], [[energy production]], [[Estrogen]], [[gaba]], [[Glucose]], [[Glutamate]], [[glycolysis]], [[Hypothyroidism]], [[Lactic Acid]], [[mitochondria]], [[nitric oxide]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[respiration]], [[Thyroid]], [[thyroid function]], [[Warburg Effect]]
-- Linked from: [[age pigment]], [[anti-inflammatory]], [[atp production]], [[Avocado]], [[Beef]], [[bioenergetics]], [[blood sugar]], [[breast cancer]], [[Broccoli]], [[calcification]], [[cell division]], [[Chicken]], [[Chocolate]], [[consciousness]], [[Dates]], [[degenerative diseases]], [[dementia]], [[energy]], [[energy metabolism]], [[energy production]], [[entropy]], [[Estrogen]], [[evolution]], [[fibrosis]], [[free radicals]], [[genetic determinism]], [[Ghee]], [[Gilbert Ling]], [[glycolysis]], [[Grapefruit]], [[growth]], [[Guava]], [[Honey]], [[hyperventilation]], [[Lactic Acid]], [[lactic acid production]], [[Lamb]], [[learned helplessness]], [[longevity]], [[metabolic rate]], [[Mexican Coke]], [[mitochondrial respiration]], [[nutrition]], [[Nuts]], [[Oranges]], [[oxygen consumption]], [[Ray Peat Encyclopedia]], [[regeneration]], [[respiration]], [[Seed Oils]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[Soy]], [[Thyroid]], [[thyroid function]], [[Tryptophan]], [[tumor]], [[Whole Wheat]], [[Yogurt]]
+### Endotoxin (out:59 in:46)
+- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-04-26-politics-and-science-released-2019-politics-science-digestion]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2011-01-18-eastwest-healing-eastwest-healing-inflammation]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2018-09-21-ask-the-herb-doctor-ask-the-herb-doctor-evidence-based-medicine]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[82-what-s-more-toxic-pufa-or-endotoxin-euphoria-addiction-meaningful-work-current-events]], [[Activated Charcoal]], [[aging]], [[albumin]], [[arachidonic-acid]], [[Aromatase]], [[Aspirin]], [[Bamboo Shoots]], [[bowel-toxins-accelerate-aging-process]], [[Calcium]], [[cancer]], [[carbon-monoxide]], [[carrageenan]], [[Cascara Sagrada]], [[Cholesterol]], [[CoQ10]], [[Cortisol]], [[CRH]], [[dementia]], [[endotoxin-stress-depression]], [[energy-entropy-and-estrogens-in-aging]], [[Estrogen]], [[food-junk-and-some-mystery-ailments-fatigue-alzheimers-colitis-immunodeficiency]], [[fruit]], [[HDL]], [[Honey]], [[Hypothyroidism]], [[intestine-allergy]], [[Lactic Acid]], [[MAO-A]], [[Milk]], [[multiple-sclerosis]], [[nitric-oxide]], [[platelets]], [[Progesterone]], [[Prolactin]], [[prostaglandins]], [[PUFA]], [[saturated-fats]], [[Serotonin]], [[serotonin-effects-in-disease-aging-and-inflammation]], [[SIBO]], [[Testosterone]], [[the-bean-syndrome]], [[Thyroid]], [[thyroid-function]], [[Tryptophan]], [[Vitamin E]], [[Vitamin K]]
+- Linked from: [[Activated Charcoal]], [[Alcohol]], [[Apple]], [[Bamboo Shoots]], [[Beans]], [[Berries]], [[Beverages Ranked]], [[Butter]], [[Carbohydrate Sources Ranked]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cascara Sagrada]], [[Chocolate]], [[Cholesterol]], [[Cortisol]], [[Dates]], [[Eggs]], [[Energy Restoration]], [[Estrogen Detox]], [[Fructose]], [[Gelatin]], [[Glycine]], [[Histamine]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Learned Helplessness]], [[Linoleic Acid]], [[Magnesium]], [[Melatonin]], [[Mexican Coke]], [[Milk]], [[Mushrooms]], [[Oats]], [[Oranges]], [[Potatoes]], [[Pregnenolone]], [[Raw Milk]], [[Serotonin]], [[Sleep]], [[Starch]], [[The Anti-Stress Diet]], [[Vegetables Ranked]], [[White Rice]], [[Whole Wheat]]
 
-### Metabolism (out:22 in:60)
-- Mentions: 883
-- Links to: [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2015-07-17-ask-the-herb-doctor-ask-the-herb-doctor-on-the-back-of-a-tiger]], [[2015-10-16-ask-the-herb-doctor-ask-the-herb-doctor-current-trends-on-nitric-oxide]], [[2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2021-04-16-ask-the-herb-doctor-ask-the-herb-doctor-april-2021-kmud]], [[carbon dioxide]], [[Coconut Oil]], [[Cortisol]], [[Gilbert Ling]], [[Hypothyroidism]], [[lactic acid production]], [[mitochondrial respiration]], [[Oxidation]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Thyroid]], [[Warburg Effect]]
-- Linked from: [[Aging]], [[Alzheimer's Disease]], [[B Vitamins]], [[Bamboo Shoots]], [[Butter]], [[Caffeine]], [[Calcium]], [[Cancer]], [[Cheese]], [[Cherries]], [[Coconut Oil]], [[Coffee]], [[Copper]], [[Cortisol]], [[Cream]], [[Diabetes]], [[Edema]], [[estradiol]], [[Fatigue]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[Gilbert Ling]], [[Grapefruit]], [[Grapes]], [[Honey]], [[Hypothyroidism]], [[Ice Cream]], [[Immune System]], [[Iodine]], [[Iron]], [[lamarck]], [[Lamb]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Niacinamide]], [[Obesity]], [[Osteoporosis]], [[Oxidation]], [[Oysters]], [[Phosphate]], [[Potassium]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Shellfish]], [[Sodium]], [[Stress]], [[Sugar]], [[T3]], [[Testosterone]], [[Thyroid]], [[Thyroid Hormone]], [[Thyroid Supplement]], [[Unsaturated Fats]], [[Vitamin B1]], [[Vitamin D]], [[Vitamin K]]
+### Randle Cycle (out:75 in:26)
+- Links to: [[13e78c]], [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2010-07-16-ask-the-herb-doctor-ask-the-herb-doctor-altitude]], [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer]], [[2019-12-17-one-radio-network-one-radio-network-top-contrarian-on-health]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[578906]], [[adrenaline]], [[advanced-glycation-end-products]], [[aging]], [[arachidonic-acid]], [[Aromatase]], [[Aspirin]], [[beta-cells]], [[Broda Barnes]], [[Butter]], [[cancer]], [[Carbon Dioxide]], [[cardiolipin]], [[Coconut Oil]], [[cori-cycle]], [[Cortisol]], [[cytochrome-oxidase]], [[diabetes]], [[diabetes-scleroderma-oils-and-hormones]], [[dichloroacetate]], [[endorphins]], [[energy-structure-and-carbon-dioxide-a-realistic-view-of-the-organism]], [[Estrogen]], [[fea1c0]], [[Free Fatty Acids]], [[Fructose]], [[gelatin-stress-longevity]], [[generative-energy-34]], [[generative-energy-35-co2-ketosis-and-mitochondria]], [[generative-energy-55]], [[glucagon]], [[Glucose]], [[glucose-and-sucrose-for-diabetes]], [[glycemia-starch-and-sugar-in-context]], [[heart-and-hormones]], [[heart-failure]], [[hot-flashes-energy-and-aging]], [[Insulin]], [[Krebs-cycle]], [[lactate-vs-co2-in-wounds-sickness-and-aging-the-other-approach-to-cancer]], [[Lactic Acid]], [[metformin]], [[mitochondria]], [[mitochondria-and-mortality-diet-exercise-and-medicine-damaging-or-repairing-respiratory-metabolism]], [[Niacinamide]], [[orange-juice]], [[phosphofructokinase]], [[prostaglandins]], [[PUFA]], [[pyruvate-dehydrogenase]], [[regeneration-and-degeneration-types-of-inflammation-change-with-aging]], [[respiratory-quotient]], [[Seed Oils]], [[shock]], [[Sucrose]], [[sugar-issues]], [[the-great-fish-oil-experiment]], [[Thyroid]], [[thyroid-misconceptions]], [[warburg-effect]], [[when-energy-fails-edema-heart-failure-hypertension-sarcopenia-etc]]
+- Linked from: [[Aspirin]], [[Carbohydrate Sources Ranked]], [[Carbon Dioxide]], [[Cocoa Butter]], [[Coconut Oil]], [[Dietary Fats Ranked]], [[Energy Restoration]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glucose]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Lactic Acid]], [[Melatonin]], [[Nuts]], [[PUFA Depletion]], [[Seed Oils]], [[Starch]], [[Sucrose]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[White Rice]]
 
-### Randle Cycle (out:20 in:39)
-- Mentions: 30
-- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[2016-03-18-ask-the-herb-doctor-ask-the-herb-doctor-allergy]], [[2021-01-15-ask-the-herb-doctor-ask-the-herb-doctor-january-2021-kmud]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[Adrenaline]], [[Cortisol]], [[Diabetes]], [[Free Fatty Acids]], [[Glucose]], [[growth hormone]], [[ketogenic diet]], [[Lactic Acid]], [[mitochondria]], [[Niacin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Warburg Effect]]
-- Linked from: [[Adrenaline]], [[atp production]], [[blood sugar]], [[breast cancer]], [[Broda Barnes]], [[Cancer]], [[Cocoa Butter]], [[Coconut Oil]], [[dementia]], [[Diabetes]], [[Edema]], [[energy metabolism]], [[Estrogen]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Glucose]], [[glycolysis]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Lactic Acid]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Metabolism]], [[Nuts]], [[Obesity]], [[Orange Juice]], [[Oxidation]], [[pregnancy]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Seed Oils]], [[Stress]], [[Sugar]], [[tumor]], [[Unsaturated Fats]], [[Warburg Effect]], [[White Rice]]
+### Aromatase (out:48 in:27)
+- Links to: [[#61-bodybuilding-and-steroids-progesterone-for-men-basic-bioenergetic-therapies-with-ray-peat]], [[#67-weaponized-art-and-language-iron-overload-ant-physiology-pth-lactic-acid-with-ray-peat]], [[2011-12-15-eastwest-healing-eastwest-healing-questions-and-answers-ii]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-11-12-jodellefit-jodellefit-listener-q-a-calories-cortisol-cellulite-exercise-ephedra-more]], [[2022-02-18-ask-the-herb-doctor-ask-the-herb-doctor-february-2022-kmud]], [[apigenin]], [[arachidonic-acid]], [[Aspirin]], [[aspirin-brain-and-cancer]], [[caffeine]], [[cancer]], [[Coffee]], [[Cortisol]], [[COX-2]], [[dementia]], [[DHEA]], [[endometriosis]], [[endorphins]], [[Estrogen]], [[Glycine]], [[hot-flashes-energy-and-aging]], [[hypoglycemia]], [[lobeline]], [[mitochondria]], [[Mushrooms]], [[naringenin]], [[nitric-oxide]], [[Oranges]], [[parathyroid-hormone]], [[PGE2]], [[Pregnenolone]], [[preventing-and-treating-cancer-with-progesterone]], [[Progesterone]], [[prostaglandins]], [[PUFA]], [[saturated-fats]], [[Serotonin]], [[talking-with-ray-peat-generative-energy-19]], [[Testosterone]], [[Thyroid]], [[tissue-bound-estrogen-in-aging]]
+- Linked from: [[Alcohol]], [[Aspirin]], [[Beverages Ranked]], [[Carbon Dioxide]], [[Coffee]], [[DHEA]], [[Endotoxin]], [[Estrogen]], [[Estrogen Detox]], [[Grapefruit]], [[Guava]], [[Iron]], [[Learned Helplessness]], [[Linoleic Acid]], [[Mead Acid]], [[Nuts]], [[Oranges]], [[Pregnenolone]], [[Progesterone]], [[Randle Cycle]], [[Seeds]], [[Soy]], [[Testosterone]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]], [[Thyroid]], [[Xenoestrogens]]
 
-### energy production (out:39 in:14)
-- Mentions: 426
-- Links to: [[aspirin]], [[atp production]], [[Butter]], [[Caffeine]], [[carbohydrates]], [[carbon dioxide]], [[cardiolipin]], [[Carrot Salad]], [[cascara]], [[Cheese]], [[Coconut Oil]], [[Coffee]], [[endotoxin absorption]], [[Estrogen]], [[Gelatin]], [[generative-energy-podcast]], [[Gilbert Ling]], [[Glycine]], [[glycolysis]], [[hyperventilation]], [[Hypothyroidism]], [[Iron]], [[lactic acid production]], [[mae-wan-ho]], [[metabolic rate]], [[Milk]], [[mitochondria]], [[mitochondrial respiration]], [[Niacinamide]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated-fats]], [[Serotonin]], [[Sugar]], [[Thyroid Hormone]], [[Vitamin B1]], [[Warburg Effect]]
-- Linked from: [[absorption]], [[anti-inflammatory]], [[atp production]], [[cell division]], [[Chocolate]], [[circulation]], [[endotoxin absorption]], [[Honey]], [[hyperventilation]], [[metabolic rate]], [[mitochondrial respiration]], [[oxidative metabolism]], [[oxidative stress]], [[Ray Peat Encyclopedia]]
+### Age Pigment (out:39 in:9)
+- Links to: [[#30-lsd-serotonin-and-hallucinations-pufa-and-lipofuscin-strategy-of-tension-william-blake]], [[#36-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events]], [[#64-life-energy-estrogen-fibrosis-calcification-process-theology-altruism-with-ray-peat]], [[#67-weaponized-art-and-language-iron-overload-ant-physiology-pth-lactic-acid-with-ray-peat]], [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[age-pigment-cause-and-effect-of-aging-and-stress]], [[aging-estrogen-and-progesterone]], [[aging-eyes-infant-eyes-and-excitable-tissues]], [[amyloid]], [[Bjorkerud]], [[bse-mad-cow-scrapie-etc-stimulated-amyloid-degeneration-and-the-toxic-fats]], [[Carbon Dioxide]], [[ceroid]], [[cholesterol-longevity-intelligence-and-health]], [[diabetes-scleroderma-oils-and-hormones]], [[Estrogen]], [[Gilbert Ling]], [[Hartroft]], [[Hayflick]], [[heme]], [[Iron]], [[lipofuscin]], [[melanin]], [[mitochondria]], [[mortality-again]], [[NADH]], [[oils-in-context]], [[oxidative-stress]], [[PKC]], [[porphyrins]], [[Progesterone]], [[PUFA]], [[saturated-fats]], [[selenium]], [[Thyroid]], [[Vitamin E]], [[vitamin-c]], [[yellow-fat-disease]]
+- Linked from: [[Coconut Oil]], [[Copper]], [[Iron]], [[Linoleic Acid]], [[Oranges]], [[PUFA Depletion]], [[Seeds]], [[Sucrose]], [[The Peatmaxxing Cut]]
 
-### glycolysis (out:30 in:23)
-- Mentions: 136
-- Links to: [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[Adrenaline]], [[ammonia]], [[aspirin]], [[blood sugar]], [[Cancer]], [[carbon dioxide]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[gaba]], [[Glucose]], [[Glutamate]], [[Hypothyroidism]], [[Lactic Acid]], [[mitochondria]], [[nad]], [[nadh]], [[nitric oxide]], [[Oxidation]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[respiration]], [[Serotonin]], [[thyroid function]], [[Warburg Effect]]
-- Linked from: [[atp production]], [[blood sugar]], [[cell division]], [[degenerative diseases]], [[endotoxin absorption]], [[energy]], [[energy metabolism]], [[energy production]], [[Estrogen]], [[Glucose]], [[growth]], [[hyperventilation]], [[Lactic Acid]], [[lactic acid production]], [[metabolic rate]], [[mitochondrial respiration]], [[oxidative metabolism]], [[oxygen consumption]], [[regeneration]], [[respiration]], [[Soy]], [[thyroid function]], [[tumor]]
+### Randle Cycle — Research Brief (out:16 in:0)
+- Links to: [[ask-the-herb-doctor/raw/2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[ask-the-herb-doctor/raw/2010-07-16-ask-the-herb-doctor-ask-the-herb-doctor-altitude]], [[ask-the-herb-doctor/raw/2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[ask-the-herb-doctor/raw/2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[ask-the-herb-doctor/raw/2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[ask-the-herb-doctor/raw/2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[ask-the-herb-doctor/raw/2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[ask-the-herb-doctor/raw/2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer]], [[ask-the-herb-doctor/raw/2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[eastwest-healing/raw/2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[eastwest-healing/raw/2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[eastwest-healing/raw/2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[Generative Energy/#35： CO2, Ketosis, and Mitochondria ｜ PUFA, Sugar, Iron, and AGEs ｜ Progesterone and Cell Stability [utZ8DVDUWCbu]], [[Generative Energy/#55： Bioenergetic Nutrition Basics ｜ ＂The Ray Peat Diet＂ ｜ Appetite and Metabolism with Ray Peat]], [[one-radio-network/raw/2019-12-17-one-radio-network-one-radio-network-top-contrarian-on-health]], [[Ray Peat - Toxinless Forum/ask-the-herb-doctor/raw/2025-11-28-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]]
 
-### Lipid Peroxidation (out:21 in:26)
-- Mentions: 210
-- Links to: [[Adrenaline]], [[age pigment]], [[Alzheimer's Disease]], [[aspirin]], [[Cancer]], [[Coconut Oil]], [[Cortisol]], [[DHA]], [[Diabetes]], [[endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[Metabolism]], [[mitochondria]], [[nitric oxide]], [[Progesterone]], [[prostaglandins]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Adrenaline]], [[age pigment]], [[Aging]], [[Alzheimer's Disease]], [[Avocado]], [[Chocolate]], [[Cocoa Butter]], [[free radicals]], [[Ghee]], [[Hans Selye]], [[Heart Disease]], [[Iron]], [[Lard]], [[Otto Warburg]], [[oxidative stress]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Seeds]], [[Soy]], [[Tallow]], [[Vitamin D]], [[Vitamin E]], [[Warburg Effect]], [[Whole Wheat]], [[Wine]]
+### Age Pigment (Lipofuscin) — Research Brief (out:0 in:0)
 
-### detoxification (out:42 in:3)
-- Mentions: 171
-- Links to: [[Activated Charcoal]], [[Adrenaline]], [[Alcohol]], [[Antibiotics]], [[Bamboo Shoots]], [[bile]], [[bilirubin]], [[blood sugar]], [[Caffeine]], [[Calcium]], [[Cancer]], [[Carrot Salad]], [[Cholesterol]], [[Coffee]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[fibrosis]], [[Glucose]], [[glucuronidation]], [[Glycine]], [[glycogen]], [[gut-health]], [[heavy-metals]], [[Hypothyroidism]], [[Iodine]], [[Liver]], [[Milk]], [[Orange Juice]], [[phase-i-detoxification]], [[phase-ii-detoxification]], [[probiotics]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[regeneration]], [[Selenium]], [[sibo]], [[Sugar]], [[Thyroid]], [[thyroid function]], [[Vitamin A]]
-- Linked from: [[Bone Broth]], [[Oranges]], [[toxins]]
+### Pyruvate Dehydrogenase — Research Brief (out:0 in:0)
 
-### metabolic rate (out:28 in:15)
-- Mentions: 347
-- Links to: [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2019-01-01-one-radio-network-one-radio-network-january-2019]], [[Adrenaline]], [[blood sugar]], [[body-temperature]], [[Cancer]], [[carbon dioxide]], [[Cortisol]], [[DHEA]], [[endotoxin]], [[energy production]], [[Estrogen]], [[fibrosis]], [[glycolysis]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[Liver]], [[Oxidation]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[pulse-rate]], [[regeneration]], [[Serotonin]], [[thyroid function]]
-- Linked from: [[blood sugar]], [[calcification]], [[energy]], [[energy production]], [[entropy]], [[fibrosis]], [[longevity]], [[mitochondrial respiration]], [[Nuts]], [[Olive Oil]], [[oxygen consumption]], [[regeneration]], [[respiration]], [[Seed Oils]], [[thyroid function]]
+## minerals
 
-### lactic acid production (out:26 in:16)
-- Mentions: 86
-- Links to: [[aspirin]], [[atp production]], [[Cancer]], [[carbohydrates]], [[carbon dioxide]], [[chronic-fatigue]], [[endotoxin]], [[endotoxin absorption]], [[Estrogen]], [[exercise-intolerance]], [[fibrosis]], [[generative-energy-podcast]], [[glycolysis]], [[histamine]], [[Hypothyroidism]], [[Inflammation]], [[Iron]], [[mitochondrial respiration]], [[Niacinamide]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Sugar]], [[Thyroid Hormone]], [[Warburg Effect]]
-- Linked from: [[atp production]], [[carbon dioxide]], [[cell division]], [[circulation]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[Glucose]], [[growth]], [[hyperventilation]], [[Lactic Acid]], [[Metabolism]], [[mitochondrial respiration]], [[oxygen consumption]], [[ph]], [[Seed Oils]]
-
-### mitochondrial respiration (out:30 in:12)
-- Mentions: 83
-- Links to: [[arachidonic-acid]], [[aspirin]], [[atp production]], [[Butter]], [[carbon dioxide]], [[cardiolipin]], [[circulation]], [[Coconut Oil]], [[electron-transport-chain]], [[endotoxin absorption]], [[energy production]], [[Estrogen]], [[generative-energy-podcast]], [[glycolysis]], [[hyperventilation]], [[Hypothyroidism]], [[Iron]], [[lactic acid production]], [[Linoleic Acid]], [[metabolic rate]], [[Niacinamide]], [[oxidative metabolism]], [[oxygen consumption]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Red-light]], [[Saturated-fats]], [[Thyroid Hormone]], [[Vitamin B1]], [[Warburg Effect]]
-- Linked from: [[atp production]], [[circulation]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[hyperventilation]], [[lactic acid production]], [[Metabolism]], [[Oxidation]], [[oxidative stress]], [[oxygen consumption]], [[Seeds]]
-
-### thyroid function (out:27 in:15)
-- Mentions: 409
-- Links to: [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[blood sugar]], [[body-temperature]], [[Cancer]], [[carbon dioxide]], [[Cholesterol]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[Glucose]], [[glycogen]], [[glycolysis]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[Liver]], [[metabolic rate]], [[Oxidation]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[pulse-rate]], [[Selenium]], [[T3]], [[t4]], [[tsh]]
-- Linked from: [[blood sugar]], [[calcification]], [[detoxification]], [[fibrosis]], [[glycolysis]], [[metabolic rate]], [[Nuts]], [[Olive Oil]], [[Oranges]], [[oxidative metabolism]], [[regeneration]], [[respiration]], [[Seed Oils]], [[Seeds]], [[Soy]]
-
-### Warburg Effect (out:20 in:21)
-- Mentions: 7
-- Links to: [[2013-07-17-east-west-healing-east-west-healing-ray-peat-on-metabolism-cancer-exercise]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-and-the-gut-part-1]], [[2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide-research]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[Albert Szent-Gyorgyi]], [[Cancer]], [[carbon dioxide]], [[Estrogen]], [[Free Fatty Acids]], [[Glucose]], [[ketogenic diet]], [[Lactic Acid]], [[Lipid Peroxidation]], [[mitochondria]], [[nitric oxide]], [[Otto Warburg]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Thyroid]]
-- Linked from: [[atp production]], [[breast cancer]], [[Broccoli]], [[Cancer]], [[cell division]], [[Coconut Oil]], [[degenerative diseases]], [[energy metabolism]], [[energy production]], [[Glucose]], [[glycolysis]], [[Lactic Acid]], [[lactic acid production]], [[Metabolism]], [[mitochondrial respiration]], [[Otto Warburg]], [[Oxidation]], [[oxidative metabolism]], [[Randle Cycle]], [[tumor]], [[Yogurt]]
-
-### atp production (out:25 in:11)
-- Mentions: 53
-- Links to: [[aspirin]], [[Caffeine]], [[carbohydrates]], [[carbon dioxide]], [[cardiolipin]], [[Coffee]], [[Diabetes]], [[energy production]], [[generative-energy-podcast]], [[Gilbert Ling]], [[glycolysis]], [[growth]], [[Hypothyroidism]], [[lactic acid production]], [[Magnesium]], [[mitochondrial respiration]], [[Niacinamide]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Sugar]], [[Thyroid Hormone]], [[Vitamin B1]], [[Warburg Effect]]
-- Linked from: [[absorption]], [[anti-inflammatory]], [[circulation]], [[energy metabolism]], [[energy production]], [[Glucose]], [[growth]], [[lactic acid production]], [[mitochondrial respiration]], [[oxidative stress]], [[oxygen consumption]]
-
-### blood sugar (out:31 in:5)
-- Mentions: 137
-- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[Adrenaline]], [[Alcohol]], [[body-temperature]], [[Cortisol]], [[Diabetes]], [[endotoxin]], [[Estrogen]], [[fasting]], [[Free Fatty Acids]], [[fructose]], [[Fruit]], [[Glucose]], [[glycogen]], [[glycolysis]], [[Honey]], [[Hypoglycemia]], [[Insulin]], [[insulin-resistance]], [[Lactic Acid]], [[Liver]], [[metabolic rate]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[starch]], [[sucrose]], [[thyroid function]]
-- Linked from: [[detoxification]], [[glycolysis]], [[metabolic rate]], [[regeneration]], [[thyroid function]]
-
-### hyperventilation (out:26 in:9)
-- Mentions: 88
-- Links to: [[Adrenaline]], [[alkalosis]], [[Anxiety]], [[aspirin]], [[bohr-effect]], [[Caffeine]], [[carbohydrates]], [[carbon dioxide]], [[circulation]], [[Coffee]], [[Cortisol]], [[energy production]], [[Estrogen]], [[generative-energy-podcast]], [[glycolysis]], [[Hypothyroidism]], [[lactic acid production]], [[mitochondrial respiration]], [[oxidative metabolism]], [[panic-attacks]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Sugar]], [[Thyroid Hormone]]
-- Linked from: [[anti-inflammatory]], [[Bag Breathing]], [[Baking Soda]], [[energy production]], [[Lactic Acid]], [[Mexican Coke]], [[mitochondrial respiration]], [[oxidative stress]], [[respiration]]
-
-### Oxidation (out:23 in:12)
-- Mentions: 586
-- Links to: [[2010-07-16-ask-the-herb-doctor-ask-the-herb-doctor-altitude]], [[2012-03-16-ask-the-herb-doctor-ask-the-herb-doctor-acidity-x-alkalinity]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body]], [[2022-11-01-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Aging]], [[aspirin]], [[Cancer]], [[carbon dioxide]], [[Diabetes]], [[Estrogen]], [[Inflammation]], [[Lactic Acid]], [[Metabolism]], [[mitochondrial respiration]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[respiration]], [[Sugar]], [[Thyroid]], [[Warburg Effect]]
-- Linked from: [[Fatty Acids]], [[fish]], [[Fish Oil]], [[Free Fatty Acids]], [[Gilbert Ling]], [[glycolysis]], [[Linoleic Acid]], [[metabolic rate]], [[Metabolism]], [[Ray Peat Encyclopedia]], [[thyroid function]], [[Unsaturated Fats]]
-
-### oxygen consumption (out:34 in:1)
-- Mentions: 106
-- Links to: [[aspirin]], [[atp production]], [[bohr-effect]], [[Butter]], [[Caffeine]], [[carbohydrates]], [[carbon dioxide]], [[cardiolipin]], [[Carrot Salad]], [[cascara]], [[Coconut Oil]], [[Coffee]], [[electron-transport-chain]], [[endotoxin]], [[endotoxin absorption]], [[Estrogen]], [[generative-energy-podcast]], [[glycolysis]], [[Hypothyroidism]], [[Inflammation]], [[Iron]], [[lactic acid production]], [[metabolic rate]], [[mitochondrial respiration]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[pulse]], [[Red-light]], [[Saturated-fats]], [[Serotonin]], [[Sugar]], [[temperature]], [[Thyroid Hormone]]
-- Linked from: [[mitochondrial respiration]]
-
-### calcification (out:25 in:9)
-- Mentions: 112
-- Links to: [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud]], [[Adrenaline]], [[aspirin]], [[basal-ganglia]], [[breast-tissue]], [[Calcium]], [[cardiovascular-disease]], [[Cortisol]], [[fibroblast-growth-factor-23]], [[Hypothyroidism]], [[kidney-stones]], [[Magnesium]], [[matrix-gla-protein]], [[metabolic rate]], [[Osteoporosis]], [[oxidative metabolism]], [[parathyroid hormone]], [[Phosphate]], [[pineal-gland]], [[respiration]], [[Stress]], [[thyroid function]], [[Vitamin D]], [[Vitamin-K2]]
-- Linked from: [[Aging]], [[Beef]], [[Cream]], [[Mexican Coke]], [[Milk]], [[parathyroid hormone]], [[Powdered Milk]], [[White Rice]], [[Whole Wheat]]
-
-### anti-inflammatory (out:29 in:4)
-- Mentions: 253
-- Links to: [[Activated Charcoal]], [[arachidonic-acid]], [[aspirin]], [[atp production]], [[carbon dioxide]], [[Carrot Salad]], [[cascara]], [[circulation]], [[Coconut Oil]], [[Coffee]], [[endotoxin]], [[energy production]], [[Estrogen]], [[Gelatin]], [[generative-energy-podcast]], [[histamine]], [[hyperventilation]], [[Hypothyroidism]], [[Linoleic Acid]], [[monounsaturated-fats]], [[nitric oxide]], [[oxidative metabolism]], [[Progesterone]], [[prostaglandins]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated-fats]], [[Serotonin]], [[Sugar]], [[Thyroid Hormone]]
-- Linked from: [[cell division]], [[circulation]], [[growth]], [[Ray Peat Encyclopedia]]
-
-### regeneration (out:28 in:5)
-- Mentions: 140
-- Links to: [[Aging]], [[aspirin]], [[ATP]], [[blood sugar]], [[carbon dioxide]], [[DHEA]], [[endotoxin]], [[Estrogen]], [[fibrosis]], [[Glucose]], [[glycolysis]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[liver-regeneration]], [[metabolic rate]], [[neurogenesis]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[stem cells]], [[Thyroid]], [[thyroid function]], [[Vitamin A]], [[Vitamin B1]], [[wound-healing]]
-- Linked from: [[detoxification]], [[fibrosis]], [[Honey]], [[metabolic rate]], [[stem cells]]
-
-### oxidative stress (out:19 in:13)
-- Mentions: 89
-- Links to: [[Antioxidants]], [[aspirin]], [[atp production]], [[Caffeine]], [[carbon dioxide]], [[electron-transport-chain]], [[energy production]], [[Estrogen]], [[generative-energy-podcast]], [[hyperventilation]], [[Hypothyroidism]], [[Iron]], [[Lipid Peroxidation]], [[mitochondrial respiration]], [[monounsaturated-fats]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated-fats]], [[Thyroid Hormone]]
-- Linked from: [[antioxidant]], [[Beef]], [[Bone Broth]], [[Cocoa Butter]], [[Cysteine]], [[free radicals]], [[Glycine]], [[Guava]], [[Lamb]], [[Olive Oil]], [[Oranges]], [[reductive stress]], [[Seed Oils]]
-
-### fibrosis (out:25 in:6)
-- Mentions: 141
-- Links to: [[Aging]], [[Alcohol]], [[aldosterone]], [[aspirin]], [[endotoxin]], [[Estrogen]], [[fibroblast]], [[Hypothyroidism]], [[Inflammation]], [[liver-cirrhosis]], [[metabolic rate]], [[oxidative metabolism]], [[Progesterone]], [[prostaglandins]], [[PUFA (Polyunsaturated Fatty Acids)]], [[pulmonary-fibrosis]], [[regeneration]], [[Serotonin]], [[Stress]], [[Thyroid]], [[thyroid function]], [[Vitamin A]], [[Vitamin E]], [[wound-healing]], [[zinc]]
-- Linked from: [[Banana]], [[detoxification]], [[lactic acid production]], [[metabolic rate]], [[regeneration]], [[Yogurt]]
-
-### energy metabolism (out:26 in:3)
-- Mentions: 109
-- Links to: [[aspirin]], [[atp production]], [[carbohydrates]], [[carbon dioxide]], [[Coffee]], [[Cortisol]], [[Diabetes]], [[endotoxin]], [[Estrogen]], [[Gelatin]], [[generative-energy-podcast]], [[Glycine]], [[glycolysis]], [[Hypothyroidism]], [[lactic acid production]], [[mitochondrial respiration]], [[Niacinamide]], [[oxidative metabolism]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Sugar]], [[Thyroid Hormone]], [[Vitamin B1]], [[Warburg Effect]]
-- Linked from: [[Glucose]], [[Lactic Acid]], [[Nuts]]
-
-### endotoxin absorption (out:24 in:4)
-- Mentions: 22
-- Links to: [[absorption]], [[Activated Charcoal]], [[Antibiotics]], [[Bamboo Shoots]], [[Carrot Salad]], [[cascara]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[Digestion]], [[endotoxin]], [[energy production]], [[Estrogen]], [[Gelatin]], [[generative-energy-podcast]], [[glycolysis]], [[histamine]], [[Hypothyroidism]], [[Inflammation]], [[lactic acid production]], [[mitochondrial respiration]], [[Serotonin]], [[stomach-acid]], [[Thyroid Hormone]]
-- Linked from: [[energy production]], [[lactic acid production]], [[mitochondrial respiration]], [[oxygen consumption]]
-
-### absorption (out:22 in:2)
-- Mentions: 174
-- Links to: [[Activated Charcoal]], [[atp production]], [[Bamboo Shoots]], [[Calcium]], [[Carrot Salad]], [[cascara]], [[Cheese]], [[circulation]], [[Coconut Oil]], [[Coffee]], [[Digestion]], [[endotoxin]], [[energy production]], [[Gelatin]], [[generative-energy-podcast]], [[Glycine]], [[Hypothyroidism]], [[Iron]], [[Milk]], [[Saturated-fats]], [[Thyroid Hormone]], [[Vitamin D]]
-- Linked from: [[endotoxin absorption]], [[Seeds]]
-
-### circulation (out:20 in:4)
-- Mentions: 91
-- Links to: [[anti-inflammatory]], [[aspirin]], [[atp production]], [[Caffeine]], [[carbohydrates]], [[carbon dioxide]], [[Carrot Salad]], [[Coffee]], [[endotoxin]], [[energy production]], [[Estrogen]], [[generative-energy-podcast]], [[Hypothyroidism]], [[lactic acid production]], [[mitochondrial respiration]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Thyroid Hormone]]
-- Linked from: [[absorption]], [[anti-inflammatory]], [[hyperventilation]], [[mitochondrial respiration]]
-
-### respiration (out:17 in:7)
-- Mentions: 156
-- Links to: [[altitude]], [[bohr-effect]], [[carbon dioxide]], [[endotoxin]], [[Estrogen]], [[gaba]], [[Glucose]], [[glycolysis]], [[hyperventilation]], [[Hypothyroidism]], [[Lactic Acid]], [[metabolic rate]], [[mitochondria]], [[nitric oxide]], [[oxidative metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[thyroid function]]
-- Linked from: [[calcification]], [[carbon dioxide]], [[glycolysis]], [[nitric oxide]], [[Nuts]], [[Oxidation]], [[oxidative metabolism]]
-
-### Digestion (out:17 in:6)
-- Mentions: 485
-- Links to: [[2010-04-26-politics-and-science-politics-and-science-digestion]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2012-02-22-ask-the-herb-doctor-ask-the-herb-doctor-two-hour-fundraiser]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[constipation]], [[Cortisol]], [[Cyproheptadine]], [[endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[Liver]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[absorption]], [[endotoxin absorption]], [[Immune System]], [[Inflammation]], [[Ray Peat Encyclopedia]], [[starch]]
-
-### growth (out:18 in:2)
-- Mentions: 95
-- Links to: [[anti-inflammatory]], [[aspirin]], [[atp production]], [[Cancer]], [[carbohydrates]], [[carbon dioxide]], [[cell division]], [[Estrogen]], [[generative-energy-podcast]], [[glycolysis]], [[growth-hormone]], [[Hypothyroidism]], [[lactic acid production]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sugar]], [[Thyroid Hormone]]
-- Linked from: [[atp production]], [[cell division]]
-
-### Immune System (out:18 in:2)
-- Mentions: 320
-- Links to: [[2011-01-18-eastwest-healing-eastwest-healing-inflammation]], [[2011-12-15-eastwest-healing-eastwest-healing-questions-and-answers-ii]], [[2016-03-18-ask-the-herb-doctor-ask-the-herb-doctor-allergy]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2020-03-24-ask-the-herb-doctor-ask-the-herb-doctor-coronavirus-immunity-vaccines-part-2]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[autoimmunity]], [[Digestion]], [[endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[Metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]]
-- Linked from: [[Ray Peat Encyclopedia]], [[Vaccine]]
-
-### cell division (out:15 in:2)
-- Mentions: 162
-- Links to: [[anti-inflammatory]], [[aspirin]], [[Cancer]], [[carbohydrates]], [[energy production]], [[Estrogen]], [[generative-energy-podcast]], [[glycolysis]], [[growth]], [[lactic acid production]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid Hormone]], [[Warburg Effect]]
-- Linked from: [[growth]], [[Soy]]
+### iodine.research (out:0 in:0)
 
 ## people
 
-### Otto Warburg (out:16 in:7)
-- Mentions: 43
-- Links to: [[2001-01-02-politics-and-science-politics-and-science-suppression-of-cancer-treatments]], [[2012-02-17-ask-the-herb-doctor-ask-the-herb-doctor-cancer-treatment]], [[2016-05-20-exploring-alternatives-exploring-alternatives-may-2016]], [[2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-2]], [[Albert Szent-Gyorgyi]], [[Broda Barnes]], [[Cancer]], [[Estrogen]], [[Gilbert Ling]], [[Glucose]], [[Hans Selye]], [[Lactic Acid]], [[Lipid Peroxidation]], [[mitochondria]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Warburg Effect]]
-- Linked from: [[Cancer]], [[Diabetes]], [[Estrogen]], [[Glucose]], [[Lactic Acid]], [[Ray Peat Encyclopedia]], [[Warburg Effect]]
+### Broda Barnes (out:54 in:5)
+- Links to: [[#43-body-temperature-inflammation-and-aging-copper-and-thyroid-mrna-vaccines-and-infertility]], [[#85-protein-restriction-lidocaine-for-hair-loss-brain-size-intelligence-symptom-recognition]], [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2012-02-22-politics-and-science-politics-science-two-hour-fundraiser-ii]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials]], [[2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer]], [[2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-2]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2019-03-19-one-radio-network-one-radio-network-health-of-the-human-body]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2020-12-18-ask-the-herb-doctor-ask-the-herb-doctor-december-2020-kmud]], [[2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022-kmud]], [[adrenaline]], [[albert-szent-gyorgyi]], [[anemia]], [[armour-thyroid]], [[basal-metabolic-rate]], [[Calcium]], [[cancer]], [[Carotene]], [[Cholesterol]], [[Cortisol]], [[cysteine]], [[Estrogen]], [[gary-null-thyroid-1996]], [[heart-disease]], [[hypoglycemia]], [[Hypothyroidism]], [[immunity-hormones-and-yeast-infections]], [[infections]], [[Magnesium]], [[methionine]], [[Milk]], [[mucopolysaccharides]], [[myxedema]], [[oils-in-context]], [[otto-warburg]], [[protein-bound-iodine]], [[PUFA]], [[resistance-of-the-heart]], [[stress-and-water]], [[t3]], [[temperature]], [[Thyroid]], [[thyroid-misconceptions]], [[thyroid-therapies-confusion-and-fraud]], [[Tryptophan]], [[TSH]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]]
+- Linked from: [[Hypothyroid Recovery]], [[Randle Cycle]], [[Temperature and Pulse Tracking]], [[Thyroid]], [[TSH]]
 
-### Broda Barnes (out:16 in:6)
-- Mentions: 46
-- Links to: [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimotos-antibodies-temperature-and-pulse]], [[2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-2]], [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[2025-11-28-ask-the-herb-doctor-ask-the-herb-doctor-june-2022]], [[Adrenaline]], [[Aging]], [[Diabetes]], [[Estrogen]], [[Hans Selye]], [[Hypothyroidism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Stress]], [[temperature]], [[Thyroid]]
-- Linked from: [[Heart Disease]], [[Hypothyroidism]], [[Otto Warburg]], [[Ray Peat Encyclopedia]], [[Thyroid]], [[Thyroid Hormone]]
+## protocols
 
-### Gilbert Ling (out:14 in:8)
-- Mentions: 101
-- Links to: [[Albert Szent-Gyorgyi]], [[association-induction hypothesis]], [[carbon dioxide]], [[cell biology]], [[energy]], [[Gerald Pollack]], [[Mae-Wan Ho]], [[Metabolism]], [[Oxidation]], [[oxidative metabolism]], [[Potassium]], [[Sodium]], [[structured water]], [[water]]
-- Linked from: [[atp production]], [[Edema]], [[energy production]], [[Hans Selye]], [[Metabolism]], [[Otto Warburg]], [[ph]], [[Ray Peat Encyclopedia]]
+### The Anti-Stress Diet (out:37 in:13)
+- Links to: [[2010-09-17-sugar-i]], [[2013-02-15-weight-gain]], [[2013-11-15-hashimotos-temperature-pulse]], [[2015-02-20-urea]], [[2016-12-16-food]], [[55-bioenergetic-nutrition-basics]], [[76-antistress-home-strategies]], [[advanced-glycation-end-products]], [[Aromatase]], [[bioflavonoids]], [[blood-panel-analyzer]], [[Carbon Dioxide]], [[Coconut Oil]], [[Cortisol]], [[diet-general]], [[Endotoxin]], [[Estrogen]], [[exercise]], [[Free Fatty Acids]], [[gelatin-stress-longevity]], [[ketogenic-diet]], [[Lactic Acid]], [[metabolic-rate]], [[Milk]], [[Niacinamide]], [[Oranges]], [[parathyroid-hormone]], [[polyunsaturated-fats]], [[protein]], [[Randle Cycle]], [[salt-energy-metabolic-rate-and-longevity]], [[Serotonin]], [[supplements]], [[tannins]], [[The Peatmaxxing Cut]], [[Thyroid]], [[weight-loss]]
+- Linked from: [[Beverages Ranked]], [[Carbohydrate Sources Ranked]], [[Dietary Fats Ranked]], [[Energy Restoration]], [[Estrogen Detox]], [[Hypothyroid Recovery]], [[Protein Sources Ranked]], [[PUFA Depletion]], [[Sleep Restoration]], [[Temperature and Pulse Tracking]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Vegetables Ranked]]
 
-### Hans Selye (out:13 in:8)
-- Mentions: 68
-- Links to: [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2025-11-28-east-west-healing-east-west-healing-questions-and-answers-ii]], [[Albert Szent-Gyorgyi]], [[Cortisol]], [[Estrogen]], [[Gilbert Ling]], [[Iron]], [[Lipid Peroxidation]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]]
-- Linked from: [[Broda Barnes]], [[Chocolate]], [[Cocoa Butter]], [[Cortisol]], [[Otto Warburg]], [[Pregnenolone]], [[Ray Peat Encyclopedia]], [[Stress]]
+### Hypothyroid Recovery (out:41 in:4)
+- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[aldosterone]], [[armour-thyroid]], [[Broda Barnes]], [[cancer]], [[Coconut Oil]], [[Cortisol]], [[cynomel]], [[deiodinase]], [[Fish Oil]], [[glycogen]], [[hashimotos]], [[heart-disease]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Iodine]], [[Liver]], [[myxedema]], [[nature-throid]], [[parathyroid-hormone]], [[Polyunsaturated Fats]], [[Pregnenolone]], [[Progesterone]], [[Seed Oils]], [[selenium]], [[t3]], [[t4]], [[Temperature and Pulse Tracking]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]], [[Thyroid]], [[thyroid-glandular]], [[thyroid-misconceptions]], [[thyroid-therapies-confusion-and-fraud]], [[TSH]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]], [[tyrosine]], [[Vitamin A]], [[Xenoestrogens]]
+- Linked from: [[Energy Restoration]], [[Estrogen Detox]], [[PUFA Depletion]], [[Sleep Restoration]]
 
-### vernadsky (out:11 in:5)
-- Mentions: 56
-- Links to: [[bioenergetics]], [[consciousness]], [[darwin]], [[energy]], [[entropy]], [[evolution]], [[Iron]], [[lamarck]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sugar]], [[Thyroid]]
-- Linked from: [[darwin]], [[energy]], [[entropy]], [[genetics]], [[Ray Peat Encyclopedia]]
+### The Peatmaxxing Cut (out:30 in:5)
+- Links to: [["Salt, energy, metabolic rate, and longevity" (newsletter)]], [[2010-09-17-sugar-i]], [[2013-02-15-weight-gain]], [[2013-11-15-hashimotos-temperature-pulse]], [[2016-12-16-food]], [[55-bioenergetic-nutrition-basics]], [[Age Pigment]], [[Aspirin]], [[Coconut Oil]], [[coconut-oil-article]], [[Cortisol]], [[diet-general]], [[exercise]], [[Fish Oil]], [[Gelatin]], [[gelatin-stress-longevity]], [[Glycine]], [[Hypothyroidism]], [[Linoleic Acid]], [[Niacinamide]], [[Progesterone]], [[protein]], [[Randle Cycle]], [[Salt]], [[supplements]], [[The Anti-Stress Diet]], [[Thyroid]], [[Vitamin E]], [[Vitamin K]], [[weight-loss]]
+- Linked from: [[Beverages Ranked]], [[Protein Sources Ranked]], [[PUFA Depletion]], [[Temperature and Pulse Tracking]], [[The Anti-Stress Diet]]
 
-### lamarck (out:7 in:5)
-- Mentions: 47
-- Links to: [[darwin]], [[energy]], [[epigenetics]], [[evolution]], [[genetic determinism]], [[genetics]], [[Metabolism]]
-- Linked from: [[darwin]], [[evolution]], [[genetics]], [[Ray Peat Encyclopedia]], [[vernadsky]]
+### Sleep Restoration (out:31 in:1)
+- Links to: [[2012-08-17-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2013-02-15-ask-the-herb-doctor-weight-gain]], [[2013-11-15-ask-the-herb-doctor-hashimotos]], [[2017-05-19-ask-the-herb-doctor-endocrinology-part-3]], [[2019-07-19-ask-the-herb-doctor-herbalist-sophie-lamb]], [[adrenaline]], [[aging-estrogen-and-progesterone]], [[allopregnanolone]], [[Cortisol]], [[Estrogen]], [[GABA]], [[Gelatin]], [[gelatin-stress-longevity]], [[Glycine]], [[glycogen]], [[Hypothyroid Recovery]], [[insomnia-and-hyperactivity]], [[Melatonin]], [[Milk]], [[Niacinamide]], [[P5P]], [[Progest-E]], [[Progesterone]], [[Salt]], [[Serotonin]], [[Sleep]], [[solving-some-of-the-problems-of-aging]], [[The Anti-Stress Diet]], [[Thyroid]], [[thyroid-insomnia-and-the-insanities-commonalities-in-disease]], [[using-sunlight-to-sustain-life]]
+- Linked from: [[Energy Restoration]]
 
-### darwin (out:6 in:4)
-- Mentions: 66
-- Links to: [[energy]], [[evolution]], [[genetic determinism]], [[genetics]], [[lamarck]], [[vernadsky]]
-- Linked from: [[evolution]], [[lamarck]], [[Ray Peat Encyclopedia]], [[vernadsky]]
+### Temperature and Pulse Tracking (out:29 in:2)
+- Links to: [[#43-body-temperature-inflammation-and-aging-copper-and-thyroid-mrna-vaccines-and-infertility]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2019-03-19-one-radio-network-one-radio-network-health-of-the-human-body]], [[adrenaline]], [[armour-thyroid]], [[Aspirin]], [[basal-metabolic-rate]], [[Broda Barnes]], [[Cholesterol]], [[Core Diet Protocol — Verbatim Research Brief]], [[core-diet-protocol]], [[cynomel]], [[cysteine]], [[Hypothyroidism]], [[Magnesium]], [[methionine]], [[Progesterone]], [[PUFA]], [[selenium]], [[t3]], [[t4]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Thyroid]], [[thyroid-glandular]], [[thyroid-therapies-confusion-and-fraud]], [[Tryptophan]], [[TSH]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]]
+- Linked from: [[Energy Restoration]], [[Hypothyroid Recovery]]
 
-### william blake (out:8 in:2)
-- Mentions: 60
-- Links to: [[bioenergetics]], [[consciousness]], [[DHEA]], [[energy]], [[genetic determinism]], [[Progesterone]], [[Stress]], [[Thyroid]]
-- Linked from: [[consciousness]], [[Ray Peat Encyclopedia]]
+### Beverages Ranked (out:30 in:0)
+- Links to: [[Alcohol]], [[antidiuretic-hormone]], [[apigenin]], [[Aromatase]], [[Calcium]], [[carrageenan]], [[coca-leaf]], [[Coffee]], [[diethylstilbestrol]], [[Endotoxin]], [[estradiol]], [[Estrogen]], [[Fructose]], [[Gelatin]], [[hesperidin]], [[hops]], [[Lactic Acid]], [[Mexican Coke]], [[Milk]], [[naringenin]], [[Oranges]], [[phosphoric-acid]], [[Pregnenolone]], [[Progesterone]], [[quercetin]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Thyroid]], [[vitamin-c]], [[Wine]]
 
-### linus pauling (out:7 in:2)
-- Mentions: 63
-- Links to: [[antioxidant]], [[authoritarianism]], [[energy]], [[PUFA (Polyunsaturated Fatty Acids)]], [[reductive stress]], [[Thyroid]], [[Vitamin C]]
-- Linked from: [[Ray Peat Encyclopedia]], [[reductive stress]]
+### Dietary Fats Ranked (out:27 in:1)
+- Links to: [[arachidonic-acid]], [[biohydrogenation]], [[Butter]], [[butter\]], [[Cocoa Butter]], [[cocoa-butter\]], [[Coconut Oil]], [[coconut-oil\]], [[Fish Oil]], [[fish-oil\]], [[Ghee]], [[ghee\]], [[Lard]], [[lard\]], [[Linoleic Acid]], [[Mead Acid]], [[Olive Oil]], [[olive-oil\]], [[palm-kernel-oil]], [[Randle Cycle]], [[Seed Oils]], [[seed-oils\]], [[stearic-acid]], [[Tallow]], [[tallow\]], [[The Anti-Stress Diet]], [[transthyretin]]
+- Linked from: [[Vegetables Ranked]]
+
+### The Peatmaxxing Morning Routine (out:23 in:2)
+- Links to: [[aldosterone]], [[Aromatase]], [[Aspirin]], [[bioflavonoids]], [[Coconut Oil]], [[Coffee]], [[Core Diet Protocol — Verbatim Research Brief]], [[Cortisol]], [[Eggs]], [[Free Fatty Acids]], [[Gelatin]], [[gluconeogenesis]], [[Honey]], [[Intermittent Fasting]], [[Milk]], [[Oranges]], [[Polyunsaturated Fats]], [[Randle Cycle]], [[Salt]], [[Sleep]], [[The Anti-Stress Diet]], [[Thyroid]], [[Vitamin E]]
+- Linked from: [[Energy Restoration]], [[Hypothyroid Recovery]]
+
+### Protein Sources Ranked (out:21 in:0)
+- Links to: [[Cheese]], [[conjugated-linoleic-acid]], [[cysteine]], [[Eggs]], [[Gelatin]], [[Glycine]], [[lectins]], [[Liver]], [[methionine]], [[Milk]], [[parathyroid-hormone]], [[phytoestrogen]], [[phytohaemagglutinin]], [[proline]], [[Serotonin]], [[Shellfish]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Thyroid]], [[Tryptophan]], [[Vitamin K — Research Brief]]
+
+### Vegetables Ranked (out:21 in:0)
+- Links to: [[Bamboo Shoots]], [[Beans]], [[Broccoli]], [[Carrot Salad]], [[Dietary Fats Ranked]], [[Endotoxin]], [[Estrogen]], [[fiber]], [[goitrogens]], [[Kale]], [[lectins]], [[Mushrooms]], [[Nuts]], [[oxalates]], [[phytic-acid]], [[PUFA]], [[Spinach]], [[The Anti-Stress Diet]], [[Thyroid]], [[vegetables]], [[Xenoestrogens]]
+
+### Carbohydrate Sources Ranked (out:16 in:0)
+- Links to: [[Endotoxin]], [[Fructose]], [[glycemic-index]], [[Milk]], [[milk\]], [[Oranges]], [[oranges\]], [[PUFA]], [[pufa\]], [[Randle Cycle]], [[Starch]], [[Sucrose]], [[sucrose\]], [[The Anti-Stress Diet]], [[Thyroid]], [[Xenoestrogens]]
+
+### PUFA Depletion (out:13 in:0)
+- Links to: [[Age Pigment]], [[Aspirin]], [[Coconut Oil]], [[Fish Oil]], [[Hypothyroid Recovery]], [[Linoleic Acid]], [[lipid-peroxidation.research]], [[Mead Acid]], [[Randle Cycle]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Vitamin E]], [[Vitamin K]]
+
+### Energy Restoration (out:12 in:0)
+- Links to: [[Blood Sugar — Research Brief]], [[Coffee]], [[Cortisol]], [[Endotoxin]], [[Free Fatty Acids]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Randle Cycle]], [[Sleep Restoration]], [[Temperature and Pulse Tracking]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]]
+
+### Estrogen Detox (out:12 in:0)
+- Links to: [[Aromatase]], [[Aspirin]], [[Coffee]], [[Endotoxin]], [[Estrogen]], [[Hypothyroid Recovery]], [[Linoleic Acid]], [[Liver]], [[Oranges]], [[Progesterone]], [[The Anti-Stress Diet]], [[Xenoestrogens]]
+
+## research-brief
+
+### Pregnenolone — Research Brief (out:0 in:0)
+
+## substances
+
+### Carbon Dioxide (out:37 in:33)
+- Links to: [[2010-07-16-ask-the-herb-doctor-altitude]], [[altitude-and-mortality]], [[Aromatase]], [[Aspirin]], [[Bag Breathing]], [[buteyko-method]], [[Calcium]], [[carbamino-groups]], [[carbonic-anhydrase]], [[carboniferous-period]], [[co2-emails]], [[Coconut Oil]], [[Endotoxin]], [[Estrogen]], [[generative-energy-26]], [[generative-energy-36]], [[genes-carbon-dioxide-and-adaptation]], [[gilbert-ling]], [[haldane-bohr-effect]], [[Hypothyroidism]], [[lactate-paradox]], [[lactate-vs-co2-in-wounds-sickness-and-aging]], [[Lactic Acid]], [[Melatonin]], [[methylation]], [[methylglyoxal]], [[mitochondria]], [[otto-warburg]], [[pasteur-effect]], [[permissive-hypercapnia]], [[Progesterone]], [[protective-co2-and-aging]], [[PUFA]], [[Randle Cycle]], [[Sleep]], [[Thyroid]], [[yandell-henderson]]
+- Linked from: [[Age Pigment]], [[Aspirin]], [[Bag Breathing]], [[Baking Soda]], [[Calcium]], [[Cholesterol]], [[Coffee]], [[Dopamine]], [[Estrogen]], [[Free Fatty Acids]], [[Fructose]], [[Glucose]], [[Glycine]], [[Histamine]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Iron]], [[Lactic Acid]], [[Learned Helplessness]], [[Magnesium]], [[Mexican Coke]], [[Phosphate]], [[Prolactin]], [[Randle Cycle]], [[Serotonin]], [[Sleep]], [[Starch]], [[Sucrose]], [[The Anti-Stress Diet]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]], [[Vitamin K]]
+
+### Cholesterol (out:33 in:31)
+- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[aneuploidy]], [[bile-salts]], [[cancer]], [[Carbon Dioxide]], [[cholesterol-longevity-intelligence-and-health]], [[coenzyme-q10]], [[Cortisol]], [[DHEA]], [[dolichols]], [[Endotoxin]], [[essential-fatty-acid]], [[Estrogen]], [[free-radicals]], [[Hypothyroidism]], [[Magnesium]], [[mevalonate-pathway]], [[mitochondria]], [[oxidative-stress]], [[polyunsaturated-fats]], [[Pregnenolone]], [[Progesterone]], [[rhabdomyolysis]], [[Serotonin]], [[statins]], [[Testosterone]], [[Thyroid]], [[thyroid-function]], [[uffe-ravnskov]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]]
+- Linked from: [[Avocado]], [[Broda Barnes]], [[Butter]], [[Cheese]], [[Cocoa Butter]], [[Cortisol]], [[DHEA]], [[Eggs]], [[Endotoxin]], [[Fructose]], [[Hypothyroidism]], [[Ice Cream]], [[Insulin]], [[Liver]], [[Milk]], [[Oats]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Seed Oils]], [[Serotonin]], [[Shrimp]], [[Starch]], [[Sucrose]], [[Tallow]], [[Temperature and Pulse Tracking]], [[Testosterone]], [[Thyroid]], [[TSH]], [[Vitamin D]], [[Vitamin K]]
+
+### Histamine (out:27 in:12)
+- Links to: [[Aspirin]], [[aspirin-brain-and-cancer]], [[autonomic-systems]], [[Carbon Dioxide]], [[Cortisol]], [[cyproheptadine]], [[diphenhydramine]], [[Endotoxin]], [[endotoxin-stress-depression]], [[Estrogen]], [[fibrosis]], [[food-junk-and-some-mystery-ailments-fatigue-alzheimers-colitis-immunodeficiency]], [[headaches-and-migraines]], [[ketotifen]], [[Lactic Acid]], [[leakiness-aging-and-cancer]], [[mast-cells]], [[Melatonin]], [[nitric-oxide]], [[Progesterone]], [[PUFA]], [[rosacea-inflammation-and-aging-the-inefficiency-of-stress]], [[Serotonin]], [[serotonin-depression-and-aggression-the-problem-of-brain-energy]], [[the-dark-side-of-stress-learned-helplessness]], [[Thyroid]], [[Vitamin E]]
+- Linked from: [[Alcohol]], [[Aspirin]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Eggs]], [[Estrogen]], [[Magnesium]], [[Serotonin]], [[Sleep]], [[Vitamin E]], [[Wine]]
+
+## substances/amino-acids
+
+### Tryptophan (out:47 in:23)
+- Links to: [[2008-09-11-politics-and-science-politics-science-thyroid-and-regeneration]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-01-18-eastwest-healing-eastwest-healing-inflammation]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-randing-questions]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[55-bioenergetic-nutrition-basics-the-ray-peat-diet-appetite-and-metabolism-with-ray-peat]], [[ACTH]], [[aging]], [[aldosterone]], [[Aspirin]], [[caffeine]], [[cancer]], [[Carbon Dioxide]], [[Coconut Oil]], [[Cortisol]], [[cysteine]], [[eosinophilia-myalgia-syndrome]], [[Estrogen]], [[fibromyalgia]], [[Gelatin]], [[gelatin-stress-longevity]], [[Glycine]], [[Hypothyroidism]], [[inflammation]], [[Linoleic Acid]], [[Melatonin]], [[methionine]], [[Milk]], [[mitochondria]], [[niacin]], [[Progesterone]], [[Prolactin]], [[protein]], [[protein-powders]], [[PUFA]], [[quinolinic-acid]], [[Serotonin]], [[serotonin-depression-and-aggression-the-problem-of-brain-energy]], [[Thyroid]], [[tryptophan-serotonin-and-aging]], [[vitamin-b6]]
+- Linked from: [[Beef]], [[Bone Broth]], [[Broda Barnes]], [[Cheese]], [[Chicken]], [[Collagen]], [[Cortisol]], [[Dopamine]], [[Endotoxin]], [[Free Fatty Acids]], [[Gelatin]], [[Glycine]], [[Intermittent Fasting]], [[Kale]], [[Lamb]], [[Melatonin]], [[Niacinamide]], [[Oysters]], [[Protein Sources Ranked]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[Temperature and Pulse Tracking]]
+
+### Glycine (out:33 in:14)
+- Links to: [[alanine]], [[calcium-overload]], [[Carbon Dioxide]], [[Collagen]], [[Cortisol]], [[Endotoxin]], [[Estrogen]], [[fatigue-aging-and-recuperation]], [[fibrosis]], [[GABA]], [[Gelatin]], [[gelatin-stress-longevity]], [[genistein]], [[Hypothyroidism]], [[Krebs-cycle]], [[leakiness-aging-and-cancer]], [[mitochondria]], [[Progesterone]], [[proline]], [[PUFA]], [[rosacea-inflammation-and-aging-the-inefficiency-of-stress]], [[saturated-fats]], [[Serotonin]], [[Sleep]], [[solving-some-of-the-problems-of-aging]], [[Soy]], [[Sugar]], [[supplements-email]], [[taurine]], [[Thyroid]], [[Tryptophan]], [[tryptophan-serotonin-and-aging]], [[tumor-necrosis-factor]]
+- Linked from: [[Aromatase]], [[Bone Broth]], [[Chicken]], [[Collagen]], [[Gelatin]], [[Oysters]], [[Pork]], [[Protein Sources Ranked]], [[Shellfish]], [[Shrimp]], [[Sleep]], [[Sleep Restoration]], [[The Peatmaxxing Cut]], [[Tryptophan]]
 
 ## substances/amino_acids
 
-### Protein (out:16 in:35)
-- Mentions: 382
-- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics]], [[Amino Acids]], [[Calcium]], [[casein]], [[Cholesterol]], [[Collagen]], [[Cysteine]], [[Gelatin]], [[Glycine]], [[Methionine]], [[Serotonin]], [[Tryptophan]], [[Vitamin A]], [[Vitamin E]]
-- Linked from: [[Albumin]], [[Amino Acids]], [[Beans]], [[blood sugar]], [[Bone Broth]], [[Collagen]], [[Cysteine]], [[detoxification]], [[energy]], [[energy metabolism]], [[energy production]], [[genetic determinism]], [[Glutamate]], [[Honey]], [[Ice Cream]], [[Juice]], [[learned helplessness]], [[longevity]], [[Methionine]], [[Mushrooms]], [[nutrition]], [[Nuts]], [[Oats]], [[Oranges]], [[Papaya]], [[Potatoes]], [[Ray Peat Encyclopedia]], [[regeneration]], [[Seeds]], [[Soy]], [[stem cells]], [[Thyroid]], [[toxins]], [[White Rice]], [[Whole Wheat]]
-
-### Tryptophan (out:21 in:26)
-- Mentions: 291
-- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-01-18-eastwest-healing-eastwest-healing-inflammation]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[Calcium]], [[Cysteine]], [[Eggs]], [[Estrogen]], [[Gelatin]], [[Glycine]], [[Inflammation]], [[Meat]], [[melatonin]], [[Methionine]], [[Milk]], [[Niacin]], [[oxidative metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[Amino Acids]], [[Beef]], [[Bone Broth]], [[Chicken]], [[Collagen]], [[Cortisol]], [[Cysteine]], [[Depression]], [[endotoxin]], [[Glycine]], [[Kale]], [[Lamb]], [[learned helplessness]], [[Meat]], [[Methionine]], [[Niacin]], [[Niacinamide]], [[nutrition]], [[Oysters]], [[Protein]], [[Ray Peat Encyclopedia]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[tumor]], [[Vitamin B6]]
-
-### Glycine (out:12 in:20)
-- Mentions: 100
-- Links to: [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2022-02-18-ask-the-herb-doctor-ask-the-herb-doctor-february-2022-kmud]], [[Cysteine]], [[Gelatin]], [[Inflammation]], [[Meat]], [[Methionine]], [[oxidative stress]], [[proline]], [[Tryptophan]]
-- Linked from: [[absorption]], [[Amino Acids]], [[Bone Broth]], [[Chicken]], [[Collagen]], [[Cysteine]], [[detoxification]], [[energy metabolism]], [[energy production]], [[Gelatin]], [[Glutamate]], [[Methionine]], [[Oysters]], [[Pork]], [[Protein]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Shrimp]], [[Tryptophan]], [[tumor]]
-
-### Cysteine (out:11 in:15)
-- Mentions: 90
-- Links to: [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[2016-08-19-ask-the-herb-doctor-ask-the-herb-doctor-cancer]], [[Amino Acids]], [[Collagen]], [[Gelatin]], [[glutathione]], [[Glycine]], [[Methionine]], [[oxidative stress]], [[Protein]], [[Tryptophan]]
-- Linked from: [[Amino Acids]], [[Beef]], [[Bone Broth]], [[Collagen]], [[Glycine]], [[Lamb]], [[Meat]], [[Methionine]], [[Protein]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[Shellfish]], [[Shrimp]], [[Tryptophan]], [[tumor]]
-
-### Methionine (out:9 in:17)
-- Mentions: 79
-- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[Amino Acids]], [[Collagen]], [[Cysteine]], [[Gelatin]], [[Glycine]], [[homocysteine]], [[Protein]], [[Tryptophan]]
-- Linked from: [[Amino Acids]], [[Beef]], [[Bone Broth]], [[Chicken]], [[Collagen]], [[Cysteine]], [[Glycine]], [[Lamb]], [[Meat]], [[Mushrooms]], [[Oysters]], [[Protein]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Shrimp]], [[Tryptophan]], [[tumor]]
-
-### Amino Acids (out:14 in:9)
-- Mentions: 184
-- Links to: [[2016-08-19-ask-the-herb-doctor-ask-the-herb-doctor-cancer]], [[Albumin]], [[antioxidant]], [[Collagen]], [[Cysteine]], [[dopamine]], [[Gelatin]], [[Glutamate]], [[glutathione]], [[Glycine]], [[Methionine]], [[Protein]], [[Serotonin]], [[Tryptophan]]
-- Linked from: [[Albumin]], [[Bone Broth]], [[Chicken]], [[Collagen]], [[Cysteine]], [[Glutamate]], [[Methionine]], [[Protein]], [[Ray Peat Encyclopedia]]
-
-### Collagen (out:10 in:7)
-- Links to: [[Amino Acids]], [[Bone Broth]], [[Cysteine]], [[Gelatin]], [[Glutamate]], [[Glycine]], [[Methionine]], [[Protein]], [[Tryptophan]], [[Vitamin C]]
-- Linked from: [[Amino Acids]], [[Cysteine]], [[entropy]], [[Glutamate]], [[Methionine]], [[Protein]], [[Vitamin C]]
-
-### Glutamate (out:11 in:6)
-- Mentions: 52
-- Links to: [[2016-08-19-ask-the-herb-doctor-ask-the-herb-doctor-cancer]], [[Amino Acids]], [[Collagen]], [[excitotoxicity]], [[gaba]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Protein]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[Amino Acids]], [[Collagen]], [[Glutamic Acid]], [[glycolysis]], [[oxidative metabolism]], [[Ray Peat Encyclopedia]]
-
-### Albumin (out:8 in:2)
-- Mentions: 49
-- Links to: [[Aging]], [[Amino Acids]], [[Estrogen]], [[Inflammation]], [[Liver]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[Amino Acids]], [[Ray Peat Encyclopedia]]
+### Collagen (out:10 in:4)
+- Links to: [[amino acids]], [[Bone Broth]], [[cysteine]], [[Gelatin]], [[glutamate]], [[Glycine]], [[methionine]], [[protein]], [[Tryptophan]], [[vitamin C]]
+- Linked from: [[Aspirin]], [[Estrogen]], [[Gelatin]], [[Glycine]]
 
 ## substances/beverages
 
-### Orange Juice (out:25 in:49)
-- Mentions: 474
-- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-october-2008]], [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2014-06-02-its-rainmaking-time-its-rainmaking-time-june-2014]], [[2019-03-19-one-radio-network-one-radio-network-march-2019]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022]], [[Adrenaline]], [[Calcium]], [[Coffee]], [[Cortisol]], [[Diabetes]], [[endotoxin]], [[Fruit]], [[Inflammation]], [[Insulin]], [[Liver]], [[Magnesium]], [[Milk]], [[Obesity]], [[Potassium]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Sodium]], [[Stress]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Alcohol]], [[antioxidant]], [[Anxiety]], [[Apple]], [[Banana]], [[Beer]], [[Berries]], [[blood sugar]], [[breast cancer]], [[Cherries]], [[Dates]], [[degenerative diseases]], [[Depression]], [[detoxification]], [[Eggs]], [[Fatigue]], [[Fruit]], [[Glucose]], [[Grapefruit]], [[Grapes]], [[Honey]], [[Ice Cream]], [[Juice]], [[Kale]], [[Mango]], [[Meat]], [[menopause]], [[Mexican Coke]], [[Oats]], [[Papaya]], [[Potassium]], [[Potatoes]], [[Powdered Milk]], [[pregnancy]], [[Ray Peat Encyclopedia]], [[salt]], [[Shrimp]], [[Spinach]], [[starch]], [[Sugar]], [[Tea]], [[Testosterone]], [[tumor]], [[vegetables]], [[Vitamin C]], [[water]], [[Watermelon]], [[White Rice]], [[Wine]]
+### Coffee (out:39 in:21)
+- Links to: [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials]], [[2019-03-19-one-radio-network-one-radio-network-health-of-the-human-body]], [[2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud]], [[adrenaline]], [[aging]], [[ALT]], [[Aromatase]], [[Aspirin]], [[bioflavonoids]], [[cadmium]], [[caffeine]], [[caffeine-a-vitamin-like-nutrient-or-adaptogen-questions-about-tea-and-coffee-cancer-and-other-degenerative-diseases-and-the-hormones]], [[Calcium]], [[cancer]], [[Carbon Dioxide]], [[Cortisol]], [[cyclic-AMP]], [[Estrogen]], [[Glucose]], [[hypoglycemia]], [[Hypothyroidism]], [[Iron]], [[Magnesium]], [[Milk]], [[Niacinamide]], [[Oranges]], [[oxidative-metabolism]], [[parathyroid-hormone]], [[PARP]], [[platelet-aggregation]], [[Progesterone]], [[protein]], [[Serotonin]], [[Sugar]], [[theophylline]], [[Thyroid]], [[uric-acid]], [[xanthine-oxidase]]
+- Linked from: [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Beverages Ranked]], [[Chocolate]], [[Cocoa Butter]], [[Dopamine]], [[Energy Restoration]], [[Estrogen Detox]], [[Ice Cream]], [[Iron]], [[Magnesium]], [[Mexican Coke]], [[Milk]], [[Oats]], [[Oranges]], [[Serotonin]], [[Spinach]], [[Sucrose]], [[The Peatmaxxing Morning Routine]], [[Wine]]
 
-### Coffee (out:17 in:35)
-- Mentions: 256
-- Links to: [[2009-04-20-politics-and-science-politics-science-ionizing-radiation]], [[2011-01-21-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-i]], [[2011-03-18-ask-the-herb-doctor-ask-the-herb-doctor-fukushima-radiation]], [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-and-inflammation]], [[2021-08-01-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud]], [[Aging]], [[aspirin]], [[Cancer]], [[Estrogen]], [[Inflammation]], [[Liver]], [[Magnesium]], [[Metabolism]], [[Progesterone]], [[Sugar]], [[Thyroid]]
-- Linked from: [[absorption]], [[Alcohol]], [[anti-inflammatory]], [[antioxidant]], [[atp production]], [[Beer]], [[Cancer]], [[Chocolate]], [[circulation]], [[Cocoa Butter]], [[degenerative diseases]], [[dementia]], [[detoxification]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[hyperventilation]], [[Ice Cream]], [[Inflammation]], [[Iron]], [[Juice]], [[LSD]], [[Mexican Coke]], [[Oats]], [[Orange Juice]], [[Oranges]], [[oxygen consumption]], [[pregnancy]], [[Ray Peat Encyclopedia]], [[Spinach]], [[Tea]], [[toxins]], [[Vitamin E]], [[water]], [[Wine]]
+### Alcohol (out:47 in:2)
+- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2013-07-19-ask-the-herb-doctor-ask-the-herb-doctor-heart-iii]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2025-11-28-ask-the-herb-doctor-february-2022]], [[Activated Charcoal]], [[Alcohol — Verbatim Research Brief]], [[Aromatase]], [[auto-brewery syndrome]], [[bioflavonoids]], [[brewer's yeast]], [[cancer]], [[Coffee]], [[Cortisol]], [[DHEA]], [[diabetes]], [[Endotoxin]], [[estradiol]], [[Estrogen]], [[Fructose]], [[Histamine]], [[hops]], [[Hypothyroidism]], [[Iron]], [[Lipid Peroxidation]], [[liver-diseased]], [[Magnesium]], [[mitochondria]], [[Orange Juice]], [[Oranges]], [[Pregnenolone]], [[Progesterone]], [[PUFA]], [[ray-peat-articles/fats-and-degeneration]], [[ray-peat-articles/sugar-issues]], [[ray-peat-newsletters/biological-balance-and-addictions]], [[ray-peat-newsletters/immunity-hormones-and-yeast-infections]], [[reductive-stress]], [[saturated fats]], [[Serotonin]], [[sodium thiosulfate]], [[Sugar]], [[Thyroid]], [[triiodothyronine]], [[Vitamin E]], [[Wine]], [[xenoestrogens.research]]
+- Linked from: [[Beverages Ranked]], [[Wine]]
 
 ### Mexican Coke (out:27 in:1)
-- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[38-in-defense-of-mexican-coke-the-authoritarian-metabolism-symbols-of-an-alien-sky-astrology]], [[Adrenaline]], [[Caffeine]], [[calcification]], [[Calcium]], [[carbon dioxide]], [[Cheese]], [[Coffee]], [[Cortisol]], [[endotoxin]], [[fructose]], [[glycogen]], [[hyperventilation]], [[Hypoglycemia]], [[Ice Cream]], [[Iron]], [[Lactic Acid]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[parathyroid hormone]], [[ph]], [[Phosphate]], [[sucrose]], [[Sugar]]
-- Linked from: [[water]]
+- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[38-in-defense-of-mexican-coke-the-authoritarian-metabolism-symbols-of-an-alien-sky-astrology]], [[adrenaline]], [[caffeine]], [[calcification]], [[Calcium]], [[Carbon Dioxide]], [[Cheese]], [[Coffee]], [[Cortisol]], [[Endotoxin]], [[Fructose]], [[glycogen]], [[hyperventilation]], [[hypoglycemia]], [[Ice Cream]], [[Iron]], [[Lactic Acid]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[pH]], [[Phosphate]], [[Sucrose]], [[Sugar]], [[Vitamin D — Research Brief]]
+- Linked from: [[Beverages Ranked]]
 
-### Alcohol (out:19 in:8)
-- Links to: [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2019-01-18-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-3]], [[2019-07-19-ask-the-herb-doctor-ask-the-herb-doctor-herbalist-sophie-lamb]], [[Beer]], [[Coffee]], [[estradiol]], [[Estrogen]], [[fructose]], [[Hypoglycemia]], [[Hypothyroidism]], [[Iron]], [[Orange Juice]], [[phytoestrogens]], [[Polyunsaturated Fats]], [[Progesterone]], [[Saturated Fat]], [[Serotonin]], [[Thyroid]], [[Wine]]
-- Linked from: [[Beer]], [[blood sugar]], [[detoxification]], [[fibrosis]], [[Juice]], [[Ray Peat Encyclopedia]], [[Vitamin B1]], [[Wine]]
-
-### Juice (out:23 in:2)
-- Links to: [[Adrenaline]], [[Alcohol]], [[Cheese]], [[Coffee]], [[Cortisol]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[fiber]], [[fructose]], [[Glucose]], [[glycogen]], [[Milk]], [[Orange Juice]], [[Polyunsaturated Fats]], [[Potassium]], [[Protein]], [[Saturated Fat]], [[Serotonin]], [[Sodium]], [[Sugar]], [[Thyroid]], [[Vitamin C]]
-- Linked from: [[Ray Peat Encyclopedia]], [[water]]
-
-### Wine (out:22 in:3)
-- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[Alcohol]], [[Beer]], [[Calcium]], [[Coffee]], [[estradiol]], [[Estrogen]], [[Gelatin]], [[histamine]], [[Hypoglycemia]], [[Iron]], [[Lipid Peroxidation]], [[Niacinamide]], [[nitric oxide]], [[Orange Juice]], [[phytoestrogens]], [[Polyunsaturated Fats]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]]
-- Linked from: [[Alcohol]], [[Beer]], [[Grapes]]
-
-### water (out:21 in:3)
-- Mentions: 355
-- Links to: [[Adrenaline]], [[aldosterone]], [[Caffeine]], [[Calcium]], [[Cheese]], [[Coffee]], [[Cortisol]], [[Iron]], [[Juice]], [[Magnesium]], [[Mexican Coke]], [[Milk]], [[Orange Juice]], [[Potassium]], [[renin-angiotensin-aldosterone system]], [[Shellfish]], [[Sodium]], [[Sugar]], [[Tea]], [[Thyroid]], [[Vitamin C]]
-- Linked from: [[Gilbert Ling]], [[Ray Peat Encyclopedia]], [[salt]]
-
-### Beer (out:16 in:3)
-- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2013-07-19-ask-the-herb-doctor-ask-the-herb-doctor-heart-iii]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-07-19-ask-the-herb-doctor-ask-the-herb-doctor-herbalist-sophie-lamb]], [[Alcohol]], [[Coffee]], [[estradiol]], [[Estrogen]], [[fructose]], [[Hypothyroidism]], [[Milk]], [[Orange Juice]], [[phytoestrogens]], [[Serotonin]], [[Thyroid]], [[Wine]]
-- Linked from: [[Alcohol]], [[Ray Peat Encyclopedia]], [[Wine]]
-
-### Tea (out:15 in:2)
-- Links to: [[adenosine]], [[Caffeine]], [[Calcium]], [[chamomile]], [[Coffee]], [[Estrogen]], [[fluoride]], [[Iron]], [[licorice]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Serotonin]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Ray Peat Encyclopedia]], [[water]]
+### Wine (out:22 in:4)
+- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[Alcohol]], [[Alcohol — Verbatim Research Brief]], [[Calcium]], [[Coffee]], [[estradiol]], [[Estrogen]], [[Gelatin]], [[Histamine]], [[hypoglycemia]], [[Iron]], [[Lipid Peroxidation]], [[Niacinamide]], [[nitric oxide]], [[Orange Juice]], [[Polyunsaturated Fats]], [[Progesterone]], [[PUFA]], [[Saturated Fat]], [[Thyroid]], [[xenoestrogens.research]]
+- Linked from: [[Alcohol]], [[Beverages Ranked]], [[Grapes]], [[Intermittent Fasting]]
 
 ## substances/drugs
 
-### aspirin (out:21 in:57)
-- Mentions: 544
-- Links to: [[acetaminophen]], [[arachidonic acid]], [[aromatase]], [[Caffeine]], [[Cancer]], [[Diabetes]], [[endotoxin]], [[Estrogen]], [[Inflammation]], [[Linoleic Acid]], [[mitochondria]], [[Niacinamide]], [[nitric oxide]], [[Polyunsaturated Fats]], [[Progesterone]], [[prostaglandins]], [[Testosterone]], [[Thyroid]], [[Vitamin E]], [[Vitamin K]], [[willow bark]]
-- Linked from: [[Aging]], [[anti-inflammatory]], [[antioxidant]], [[atp production]], [[authoritarianism]], [[breast cancer]], [[Caffeine]], [[calcification]], [[Cancer]], [[Carrot Salad]], [[cell division]], [[Cherries]], [[circulation]], [[Coffee]], [[Cortisol]], [[Cyproheptadine]], [[degenerative diseases]], [[dementia]], [[Depression]], [[Diabetes]], [[endotoxin]], [[energy]], [[energy metabolism]], [[energy production]], [[Estrogen]], [[Fatigue]], [[fibrosis]], [[glycolysis]], [[growth]], [[Heart Disease]], [[hyperventilation]], [[Inflammation]], [[Insulin]], [[Iron]], [[Lactic Acid]], [[lactic acid production]], [[Lipid Peroxidation]], [[menopause]], [[mitochondrial respiration]], [[Niacin]], [[Niacinamide]], [[Osteoporosis]], [[Oxidation]], [[oxidative stress]], [[oxygen consumption]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[regeneration]], [[Seed Oils]], [[Stress]], [[Testosterone]], [[tumor]], [[Vaccine]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]]
+### Aspirin (out:62 in:40)
+- Links to: [[11e098]], [[17c2da]], [[2422ff]], [[312699]], [[340f50]], [[58aec6]], [[9112ba]], [[a87926]], [[acetaminophen]], [[adrenal-glands]], [[arachidonic-acid]], [[Aromatase]], [[aspirin-brain-and-cancer]], [[breast-cancer-newsletter]], [[caffeine]], [[cancer]], [[Carbon Dioxide]], [[Coconut Oil]], [[Coffee]], [[Collagen]], [[cytokines]], [[dementia]], [[dfa298]], [[diabetes]], [[ea7342]], [[ecd504]], [[eclampsia-in-the-real-organism]], [[Estrogen]], [[f89333]], [[fa2194]], [[fatigue-aging-and-recuperation]], [[fertility]], [[fibrosis]], [[Free Fatty Acids]], [[Glucose]], [[glycemia-starch-and-sugar-in-context]], [[Histamine]], [[inflammation]], [[lactate-vs-co2]], [[Lactic Acid]], [[Linoleic Acid]], [[Magnesium]], [[Mead Acid]], [[Niacinamide]], [[nitric-oxide]], [[oxidative-metabolism]], [[parkinsons-disease]], [[PGE2]], [[pituitary]], [[Progesterone]], [[prostaglandins]], [[PUFA]], [[Randle Cycle]], [[reye-syndrome]], [[salicylic-acid]], [[Serotonin]], [[Sleep]], [[substantia-nigra]], [[Thyroid]], [[Vitamin E]], [[Vitamin K]], [[warburg-effect]]
+- Linked from: [[Aromatase]], [[Calcium]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cherries]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[DHEA]], [[Dopamine]], [[Endotoxin]], [[Estrogen]], [[Estrogen Detox]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[Histamine]], [[Insulin]], [[Intermittent Fasting]], [[Iron]], [[Lactic Acid]], [[Linoleic Acid]], [[Magnesium]], [[Mead Acid]], [[Niacinamide]], [[Phosphate]], [[Pregnenolone]], [[Progesterone]], [[PUFA Depletion]], [[Randle Cycle]], [[Seed Oils]], [[Serotonin]], [[Sleep]], [[Temperature and Pulse Tracking]], [[Testosterone]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Tryptophan]], [[Vitamin E]], [[Vitamin K]]
 
-### Antibiotic (out:24 in:4)
-- Mentions: 64
-- Links to: [[19-philosophy-and-physiology]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2013-02-20-politics-and-science-politics-science-questions-and-answers-i]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[Bamboo Shoots]], [[Calcium]], [[Carrot Salad]], [[Cascara Sagrada]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[Inflammation]], [[Milk]], [[Mushrooms]], [[Progesterone]], [[Saturated Fat]], [[Serotonin]], [[starch]], [[Thyroid]], [[Vitamin K]]
-- Linked from: [[Antibiotics]], [[Carrot Salad]], [[LSD]], [[Ray Peat Encyclopedia]]
+### Activated Charcoal (out:15 in:3)
+- Links to: [[Antibiotics]], [[bile-acids]], [[Carrot Salad]], [[Cascara Sagrada]], [[dysbiosis]], [[Endotoxin]], [[gut-permeability]], [[Liver]], [[Progesterone]], [[PUFA]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]]
+- Linked from: [[Alcohol]], [[Cascara Sagrada]], [[Endotoxin]]
 
-### Caffeine (out:9 in:17)
-- Mentions: 66
-- Links to: [[Adrenaline]], [[aspirin]], [[Free Fatty Acids]], [[Hypoglycemia]], [[Hypothyroidism]], [[Magnesium]], [[Metabolism]], [[Sugar]], [[Thyroid]]
-- Linked from: [[aspirin]], [[atp production]], [[Bag Breathing]], [[Chocolate]], [[circulation]], [[Cream]], [[detoxification]], [[energy production]], [[Fatigue]], [[hyperventilation]], [[LSD]], [[Mexican Coke]], [[oxidative stress]], [[oxygen consumption]], [[Ray Peat Encyclopedia]], [[Tea]], [[water]]
+### Cascara Sagrada (out:14 in:2)
+- Links to: [[2010-04-26-politics-and-science-released-2019-politics-science-digestion]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[Activated Charcoal]], [[Antibiotics]], [[Carrot Salad]], [[carrots]], [[constipation]], [[Endotoxin]], [[Gelatin]], [[mitochondria]], [[Sugar]], [[Thyroid]], [[Vitamin K]]
+- Linked from: [[Activated Charcoal]], [[Endotoxin]]
 
-### LSD (out:22 in:1)
-- Mentions: 64
-- Links to: [[19-philosophy-and-physiology]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[30-lsd-serotonin-and-hallucinations-pufa-and-lipofuscin-strategy-of-tension-william-blake]], [[Albert Szent-Gyorgyi]], [[Antibiotic]], [[Caffeine]], [[Coffee]], [[Cyproheptadine]], [[dopamine]], [[endotoxin]], [[Estrogen]], [[Glucose]], [[glycogen]], [[Inflammation]], [[Migraine]], [[mitochondria]], [[Prolactin]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[Ray Peat Encyclopedia]]
+### Baking Soda (out:10 in:3)
+- Links to: [[acidosis]], [[alkalinity]], [[Bag Breathing]], [[Carbon Dioxide]], [[Gelatin]], [[hyperventilation]], [[PUFA]], [[sodium]], [[Sugar]], [[Thyroid]]
+- Linked from: [[Bag Breathing]], [[Calcium]], [[Magnesium]]
 
-### Activated Charcoal (out:15 in:6)
-- Links to: [[Antibiotics]], [[bile-acids]], [[Carrot Salad]], [[Cascara Sagrada]], [[dysbiosis]], [[endotoxin]], [[gut-permeability]], [[Liver]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]]
-- Linked from: [[absorption]], [[anti-inflammatory]], [[Cascara Sagrada]], [[dementia]], [[detoxification]], [[endotoxin absorption]]
-
-### Thyroid Supplement (out:16 in:2)
-- Mentions: 68
-- Links to: [[Calcium]], [[carbon dioxide]], [[Cortisol]], [[Estrogen]], [[Hypothyroidism]], [[Metabolism]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[T3]], [[t4]], [[temperature]], [[Thyroid Hormone]], [[tsh]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[Ray Peat Encyclopedia]], [[Thyroid]]
-
-### Cascara Sagrada (out:14 in:3)
-- Links to: [[2010-04-26-politics-and-science-released-2019-politics-science-digestion]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[Activated Charcoal]], [[Antibiotics]], [[Carrot Salad]], [[carrots]], [[constipation]], [[endotoxin]], [[Gelatin]], [[mitochondria]], [[Sugar]], [[Thyroid]], [[Vitamin K]]
-- Linked from: [[Activated Charcoal]], [[Antibiotic]], [[endotoxin]]
-
-### Vaccine (out:15 in:2)
-- Mentions: 106
-- Links to: [[47-the-power-elite-vaccines-hair-loss-ufos-surviving-the-great-reset-with-ray-peat-phd]], [[aspirin]], [[Cortisol]], [[Cyproheptadine]], [[endotoxin]], [[Estrogen]], [[Immune System]], [[Inflammation]], [[Milk]], [[oxidative-phosphorylation]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]]
-- Linked from: [[Ray Peat Encyclopedia]], [[Vaccines]]
-
-### Cyproheptadine (out:10 in:5)
-- Mentions: 50
-- Links to: [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2016-03-18-ask-the-herb-doctor-ask-the-herb-doctor-allergy]], [[2020-02-17-one-radio-network-one-radio-network-menopause-estrogen-thyroid-coronavirus-and-glaucoma]], [[53-what-is-inflammation-the-cia-s-finders-operation-using-progesterone-co2-and-stem-cells]], [[aspirin]], [[Estrogen]], [[Inflammation]], [[Progesterone]], [[Serotonin]], [[Thyroid]]
-- Linked from: [[Depression]], [[Digestion]], [[LSD]], [[Ray Peat Encyclopedia]], [[Vaccine]]
-
-### Baking Soda (out:10 in:2)
-- Links to: [[acidosis]], [[alkalinity]], [[Bag Breathing]], [[carbon dioxide]], [[Gelatin]], [[hyperventilation]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sodium]], [[Sugar]], [[Thyroid]]
-- Linked from: [[Bag Breathing]], [[ph]]
-
-### Progest-E (out:10 in:1)
-- Links to: [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Estrogen]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]]
-- Linked from: [[pregnancy]]
+### Progest-E (out:10 in:3)
+- Links to: [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Estrogen]], [[Pregnenolone]], [[Progesterone]], [[PUFA]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]]
+- Linked from: [[DHEA]], [[Progesterone]], [[Sleep Restoration]]
 
 ### Borax (out:10 in:0)
-- Links to: [[Calcium]], [[Estrogen]], [[fluoride]], [[Iodine]], [[Magnesium]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Testosterone]], [[Thyroid]], [[Vitamin D]]
+- Links to: [[Calcium]], [[Estrogen]], [[fluoride]], [[Iodine]], [[Magnesium]], [[Progesterone]], [[PUFA]], [[Testosterone]], [[Thyroid]], [[Vitamin D]]
 
 ## substances/fats
 
-### PUFA (Polyunsaturated Fatty Acids) (out:24 in:152)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-05-18-ask-the-herb-doctor-ask-the-herb-doctor-genetics-x-environment]], [[2017-09-15-ask-the-herb-doctor-ask-the-herb-doctor-california-proposition-65]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[2025-11-28-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[age pigment]], [[Aging]], [[aspirin]], [[Coconut Oil]], [[Estrogen]], [[Fish Oil]], [[Inflammation]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Metabolism]], [[Progesterone]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Activated Charcoal]], [[Adrenaline]], [[age pigment]], [[Aging]], [[Albumin]], [[Alzheimer's Disease]], [[anti-inflammatory]], [[antioxidant]], [[atp production]], [[Avocado]], [[Bag Breathing]], [[Baking Soda]], [[Beef]], [[Berries]], [[bioenergetics]], [[blood sugar]], [[Borax]], [[breast cancer]], [[Broccoli]], [[Broda Barnes]], [[Butter]], [[Cancer]], [[cell division]], [[Cherries]], [[Chicken]], [[Chocolate]], [[circulation]], [[Cocoa Butter]], [[Coconut Oil]], [[consciousness]], [[Copper]], [[Cortisol]], [[Cream]], [[Dates]], [[degenerative diseases]], [[dementia]], [[Depression]], [[detoxification]], [[Diabetes]], [[Digestion]], [[Eggs]], [[endotoxin]], [[energy]], [[energy metabolism]], [[energy production]], [[entropy]], [[estradiol]], [[Estrogen]], [[evolution]], [[exosomes]], [[Fatigue]], [[Fatty Acids]], [[fibrosis]], [[fish]], [[Fish Oil]], [[Free Fatty Acids]], [[free radicals]], [[genetic determinism]], [[genetics]], [[Ghee]], [[Glucose]], [[glycolysis]], [[grains]], [[Grapes]], [[growth]], [[Guava]], [[Hans Selye]], [[Heart Disease]], [[Honey]], [[hyperventilation]], [[Hypothyroidism]], [[Ice Cream]], [[Immune System]], [[Inflammation]], [[Insulin]], [[Iodine]], [[Iron]], [[Kale]], [[lactic acid production]], [[Lamb]], [[Lard]], [[learned helplessness]], [[Linoleic Acid]], [[linus pauling]], [[Lipid Peroxidation]], [[Liver]], [[longevity]], [[Meat]], [[menopause]], [[metabolic rate]], [[Metabolism]], [[Milk]], [[mitochondrial respiration]], [[Niacin]], [[Niacinamide]], [[nutrition]], [[Obesity]], [[Olive Oil]], [[Orange Juice]], [[Oranges]], [[Osteoporosis]], [[Otto Warburg]], [[Oxidation]], [[oxidative metabolism]], [[oxidative stress]], [[oxygen consumption]], [[Oysters]], [[Phosphate]], [[Polyunsaturated Fats]], [[Pork]], [[precautionary principle]], [[pregnancy]], [[Pregnenolone]], [[Progest-E]], [[Prolactin]], [[Randle Cycle]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[regeneration]], [[respiration]], [[Saturated Fat]], [[Seed Oils]], [[Selenium]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[Spinach]], [[starch]], [[stem cells]], [[Stress]], [[Sugar]], [[T3]], [[Tallow]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Thyroid Supplement]], [[toxins]], [[Tryptophan]], [[tumor]], [[Unsaturated Fats]], [[Vaccine]], [[vernadsky]], [[Vitamin B1]], [[Vitamin B12]], [[Vitamin B6]], [[Vitamin E]], [[Warburg Effect]], [[White Rice]], [[Whole Wheat]], [[Wine]]
+### Linoleic Acid (out:48 in:28)
+- Links to: [[#64： Life ｜ Energy ｜ Estrogen ｜ Fibrosis ｜ Calcification ｜ Process Theology ｜ Altruism with Ray Peat]], [[2008-07-21-politics-and-science-politics-science-fats]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor]], [[2017-07-21-ask-the-herb-doctor-ask-the-herb-doctor]], [[2020-07-17-ask-the-herb-doctor-ask-the-herb-doctor-july-2020-kmud]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[Age Pigment]], [[aging]], [[arachidonic-acid]], [[Aromatase]], [[Aspirin]], [[aspirin-brain-and-cancer]], [[Butter]], [[cancer]], [[Coconut Oil]], [[conjugated-linoleic-acid]], [[Cortisol]], [[Endotoxin]], [[Estrogen]], [[excitotoxicity]], [[fats-and-degeneration]], [[fats-functions-malfunctions]], [[fibrosis]], [[Fish Oil]], [[Free Fatty Acids]], [[linolenic-acid]], [[Mead Acid]], [[Niacinamide]], [[oils-in-context]], [[oxidative-metabolism]], [[phospholipase]], [[Progesterone]], [[Prolactin]], [[prostaglandins]], [[PUFA]], [[Seed Oils]], [[stearic-acid]], [[suitable-fats-unsuitable-fats-issues-in-nutrition]], [[the-great-fish-oil-experiment]], [[Thyroid]], [[thyroid-function]], [[transthyretin]], [[unsaturated-fatty-acids-nutritionally-essential-or-toxic]], [[Vitamin E]]
+- Linked from: [[Aspirin]], [[Avocado]], [[Beef]], [[Butter]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Coconut Oil]], [[Dietary Fats Ranked]], [[Eggs]], [[Estrogen Detox]], [[Fish Oil]], [[Free Fatty Acids]], [[Insulin]], [[Lamb]], [[Lard]], [[Mead Acid]], [[Nuts]], [[Olive Oil]], [[Pork]], [[PUFA Depletion]], [[Seed Oils]], [[Seeds]], [[Serotonin]], [[Soy]], [[Tallow]], [[The Peatmaxxing Cut]], [[Tryptophan]]
 
-### Saturated Fat (out:18 in:54)
-- Mentions: 583
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2008-09-18-eluv-eluv-good-fats]], [[2010-11-18-eastwest-healing-eastwest-healing-dangers-of-pufas]], [[2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor-heart-ii]], [[2015-02-20-ask-the-herb-doctor-ask-the-herb-doctor-uses-of-urea]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2022-11-01-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Aging]], [[Cancer]], [[Cholesterol]], [[Coconut Oil]], [[Diabetes]], [[Lipid Peroxidation]], [[Metabolism]], [[Obesity]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Thyroid]]
-- Linked from: [[Adrenaline]], [[age pigment]], [[Alcohol]], [[Antibiotic]], [[antioxidant]], [[Avocado]], [[Banana]], [[Beef]], [[breast cancer]], [[Butter]], [[Cheese]], [[Chicken]], [[Chocolate]], [[Cholesterol]], [[Cocoa Butter]], [[Coconut Oil]], [[Cream]], [[degenerative diseases]], [[Diabetes]], [[Eggs]], [[endotoxin]], [[Fatty Acids]], [[fish]], [[Fish Oil]], [[Free Fatty Acids]], [[free radicals]], [[Ghee]], [[Ice Cream]], [[Inflammation]], [[Juice]], [[Lamb]], [[Linoleic Acid]], [[longevity]], [[Meat]], [[menopause]], [[nutrition]], [[Oats]], [[Olive Oil]], [[Pork]], [[Potatoes]], [[precautionary principle]], [[pregnancy]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[Seed Oils]], [[Seeds]], [[Shrimp]], [[stem cells]], [[Tallow]], [[tumor]], [[Unsaturated Fats]], [[White Rice]], [[Wine]]
+### Mead Acid (out:46 in:10)
+- Links to: [[2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[2012-05-12-source-nutritional-show-source-nutritional-show-brain-and-tissue-l]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2019-07-22-butter-living-podcast-butter-living-podcast-a-casual-conversation-with-ray-peat]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[arachidonic-acid]], [[Aromatase]], [[Aspirin]], [[aspirin-brain-and-cancer]], [[Butter]], [[cannabinoid-receptor]], [[Coconut Oil]], [[COX-2]], [[delta-5-desaturase]], [[delta-6-desaturase]], [[DHEA]], [[eicosatrienoic-acid]], [[Estrogen]], [[Fish Oil]], [[gelatin-stress-longevity]], [[george-burr]], [[inflammation]], [[james-mead]], [[leslie-cleland]], [[leukotriene-b4]], [[Linoleic Acid]], [[lipid-peroxidation]], [[membranes-plasma-membranes-and-surfaces]], [[mildred-burr]], [[n-9-fatty-acids]], [[oleic-acid]], [[Pregnenolone]], [[Progesterone]], [[prostaglandins]], [[regeneration-and-degeneration-types-of-inflammation-change-with-aging]], [[Seed Oils]], [[Sugar]], [[sugar-issues]], [[suitable-fats-unsuitable-fats-issues-in-nutrition]], [[Tallow]], [[Thyroid]], [[unsaturated-fatty-acids-nutritionally-essential-or-toxic]], [[Vitamin E]], [[vitamin-e-estrogen-antagonist-energy-promoter-and-anti-inflammatory]]
+- Linked from: [[Aspirin]], [[Avocado]], [[Dietary Fats Ranked]], [[Fish Oil]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Linoleic Acid]], [[PUFA Depletion]], [[Vitamin E]]
 
-### Coconut Oil (out:16 in:54)
-- Mentions: 482
-- Links to: [[2008-07-21-politics-and-science-politics-and-science-july-2008]], [[2011-03-15-east-west-healing-east-west-healing-estrogen-vs-progesterone-and-the-warburg-effect]], [[2011-07-04-its-rainmaking-time-its-rainmaking-time-july-2011]], [[Alzheimer's Disease]], [[Butter]], [[Diabetes]], [[Glucose]], [[Lactic Acid]], [[Metabolism]], [[mitochondria]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Stress]], [[Thyroid]], [[Warburg Effect]]
-- Linked from: [[absorption]], [[Adrenaline]], [[anti-inflammatory]], [[Antibiotic]], [[antioxidant]], [[authoritarianism]], [[Avocado]], [[Banana]], [[Beef]], [[breast cancer]], [[Butter]], [[Carrot Salad]], [[Chocolate]], [[Cocoa Butter]], [[Cream]], [[degenerative diseases]], [[endotoxin]], [[endotoxin absorption]], [[energy production]], [[Fatigue]], [[Fatty Acids]], [[fish]], [[Fish Oil]], [[Ghee]], [[grains]], [[Heart Disease]], [[Ice Cream]], [[Inflammation]], [[Lamb]], [[Lard]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[menopause]], [[Metabolism]], [[mitochondrial respiration]], [[Obesity]], [[Olive Oil]], [[oxygen consumption]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[pregnancy]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Seed Oils]], [[Shellfish]], [[Shrimp]], [[starch]], [[Tallow]], [[tumor]], [[Unsaturated Fats]], [[vegetables]], [[White Rice]]
+### Butter (out:14 in:24)
+- Links to: [[Cheese]], [[Cholesterol]], [[Coconut Oil]], [[Endotoxin]], [[Estrogen]], [[Fish Oil]], [[Ghee]], [[Linoleic Acid]], [[Milk]], [[Seed Oils]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]]
+- Linked from: [[Avocado]], [[Banana]], [[Beef]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Cream]], [[Dietary Fats Ranked]], [[Free Fatty Acids]], [[Ghee]], [[Lamb]], [[Lard]], [[Linoleic Acid]], [[Mead Acid]], [[Oats]], [[Pork]], [[Potatoes]], [[Randle Cycle]], [[Raw Milk]], [[Shellfish]], [[Shrimp]], [[Tallow]], [[White Rice]], [[Whole Wheat]]
 
-### Linoleic Acid (out:25 in:22)
-- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[Adrenaline]], [[age pigment]], [[Cancer]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Inflammation]], [[Lactic Acid]], [[Metabolism]], [[Oxidation]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Unsaturated Fats]]
-- Linked from: [[anti-inflammatory]], [[aspirin]], [[Avocado]], [[Beef]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Lamb]], [[Lard]], [[mitochondrial respiration]], [[Nuts]], [[Olive Oil]], [[Pork]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Seed Oils]], [[Seeds]], [[Soy]], [[Tallow]], [[Unsaturated Fats]]
+### Cocoa Butter (out:29 in:2)
+- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[Butter]], [[butyric-acid]], [[Chocolate]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Ghee]], [[hans-selye]], [[Iron]], [[Linoleic Acid]], [[lipid-peroxidation]], [[Magnesium]], [[mitochondria]], [[oleic-acid]], [[Olive Oil]], [[oxidative-stress]], [[palmitic-acid]], [[PUFA]], [[Randle Cycle]], [[saturated-fat]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[theobromine]], [[vegetable-oils]]
+- Linked from: [[Dietary Fats Ranked]], [[Tallow]]
 
-### Cholesterol (out:16 in:26)
-- Mentions: 233
-- Links to: [[2008-09-11-politics-and-science-politics-science-thyroid-and-regeneration]], [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor-heart-ii]], [[Cortisol]], [[DHEA]], [[Estrogen]], [[Hypothyroidism]], [[Pregnenolone]], [[Progesterone]], [[Saturated Fat]], [[Testosterone]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[Avocado]], [[Cocoa Butter]], [[Cortisol]], [[detoxification]], [[DHEA]], [[Eggs]], [[Fatty Acids]], [[Fruit]], [[Heart Disease]], [[Hypothyroidism]], [[Ice Cream]], [[Linoleic Acid]], [[Oats]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Protein]], [[Ray Peat Encyclopedia]], [[Saturated Fat]], [[Seed Oils]], [[Shrimp]], [[Tallow]], [[thyroid function]], [[Vitamin A]], [[Vitamin B6]], [[Vitamin D]]
+### Ghee (out:22 in:3)
+- Links to: [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[Butter]], [[butyric-acid]], [[casein]], [[Cheese]], [[Coconut Oil]], [[conjugated-linoleic-acid]], [[galactose]], [[lactose]], [[lipid-peroxidation]], [[Milk]], [[oleic-acid]], [[oxidative-metabolism]], [[palmitic-acid]], [[PUFA]], [[saturated-fat]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[Thyroid]], [[Vitamin A]], [[vitamin-K2]]
+- Linked from: [[Butter]], [[Cocoa Butter]], [[Dietary Fats Ranked]]
 
-### Free Fatty Acids (out:23 in:19)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[Adrenaline]], [[age pigment]], [[Cancer]], [[Cortisol]], [[Diabetes]], [[Fatty Acids]], [[Fish Oil]], [[Glucose]], [[Inflammation]], [[Lactic Acid]], [[Linoleic Acid]], [[Metabolism]], [[Oxidation]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Unsaturated Fats]]
-- Linked from: [[Adrenaline]], [[blood sugar]], [[Caffeine]], [[Diabetes]], [[Fatigue]], [[Fatty Acids]], [[Fish Oil]], [[glycolysis]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Linoleic Acid]], [[Obesity]], [[Olive Oil]], [[Randle Cycle]], [[Ray Peat Encyclopedia]], [[Stress]], [[Unsaturated Fats]], [[Warburg Effect]]
+### Tallow (out:17 in:5)
+- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[Butter]], [[Cholesterol]], [[Cocoa Butter]], [[Coconut Oil]], [[Lard]], [[Linoleic Acid]], [[lipid-peroxidation]], [[PUFA]], [[saturated-fat]], [[Seed Oils]], [[stearic-acid]], [[trans-fats]], [[vegetable-oils]]
+- Linked from: [[Cocoa Butter]], [[Dietary Fats Ranked]], [[Ghee]], [[Lard]], [[Mead Acid]]
 
-### Fish Oil (out:23 in:11)
-- Links to: [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-02-22-politics-and-science-politics-science-two-hour-fundraiser-i]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[age pigment]], [[Cancer]], [[Coconut Oil]], [[Cortisol]], [[Fatty Acids]], [[Free Fatty Acids]], [[Inflammation]], [[Lactic Acid]], [[Linoleic Acid]], [[Metabolism]], [[Oxidation]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Unsaturated Fats]], [[vitamins]]
-- Linked from: [[age pigment]], [[dementia]], [[Fatty Acids]], [[fish]], [[Free Fatty Acids]], [[Linoleic Acid]], [[Olive Oil]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Seed Oils]], [[tumor]], [[Unsaturated Fats]]
+### Olive Oil (out:16 in:3)
+- Links to: [[2009-10-01-ask-the-herb-doctor-ask-the-herb-doctor-food-additives]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[cancer]], [[Carrot Salad]], [[Coconut Oil]], [[Fish Oil]], [[Free Fatty Acids]], [[Linoleic Acid]], [[metabolic-rate]], [[oxidative-stress]], [[PUFA]], [[Saturated Fat]], [[Seed Oils]], [[stress]], [[thyroid-function]]
+- Linked from: [[Avocado]], [[Cocoa Butter]], [[Dietary Fats Ranked]]
 
-### Seed Oils (out:26 in:6)
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[age pigment]], [[aspirin]], [[Cancer]], [[Cholesterol]], [[Coconut Oil]], [[Fish Oil]], [[Inflammation]], [[lactic acid production]], [[Linoleic Acid]], [[lipolysis]], [[metabolic rate]], [[oxidative metabolism]], [[oxidative stress]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Stress]], [[Thyroid]], [[thyroid function]], [[Vitamin D]], [[Vitamin E]]
-- Linked from: [[Avocado]], [[Cocoa Butter]], [[Ghee]], [[Lard]], [[Olive Oil]], [[Tallow]]
+### Lard (out:14 in:2)
+- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[Butter]], [[Coconut Oil]], [[Linoleic Acid]], [[lipid-peroxidation]], [[oleic-acid]], [[PUFA]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[Thyroid]]
+- Linked from: [[Dietary Fats Ranked]], [[Tallow]]
 
-### Cocoa Butter (out:29 in:1)
-- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[Butter]], [[butyric-acid]], [[Chocolate]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Ghee]], [[Hans Selye]], [[Iron]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Magnesium]], [[mitochondria]], [[oleic-acid]], [[Olive Oil]], [[oxidative stress]], [[palmitic-acid]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[theobromine]], [[vegetable-oils]]
-- Linked from: [[Tallow]]
-
-### Fatty Acids (out:20 in:5)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[age pigment]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[Fish Oil]], [[Free Fatty Acids]], [[Inflammation]], [[Linoleic Acid]], [[Metabolism]], [[Oxidation]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]], [[Unsaturated Fats]], [[vitamins]]
-- Linked from: [[Fish Oil]], [[Free Fatty Acids]], [[Linoleic Acid]], [[Ray Peat Encyclopedia]], [[Unsaturated Fats]]
-
-### Unsaturated Fats (out:20 in:5)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[age pigment]], [[Coconut Oil]], [[Cortisol]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Inflammation]], [[Lactic Acid]], [[Linoleic Acid]], [[Metabolism]], [[Oxidation]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Thyroid]]
-- Linked from: [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Linoleic Acid]], [[Ray Peat Encyclopedia]]
-
-### Ghee (out:22 in:1)
-- Links to: [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[Butter]], [[butyric-acid]], [[casein]], [[Cheese]], [[Coconut Oil]], [[conjugated-linoleic-acid]], [[galactose]], [[lactose]], [[Lipid Peroxidation]], [[Milk]], [[oleic-acid]], [[oxidative metabolism]], [[palmitic-acid]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[Thyroid]], [[Vitamin A]], [[Vitamin-K2]]
-- Linked from: [[Cocoa Butter]]
-
-### Tallow (out:17 in:3)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[Butter]], [[Cholesterol]], [[Cocoa Butter]], [[Coconut Oil]], [[Lard]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Seed Oils]], [[stearic-acid]], [[trans-fats]], [[vegetable-oils]]
-- Linked from: [[Cocoa Butter]], [[Ghee]], [[Lard]]
-
-### Olive Oil (out:16 in:2)
-- Links to: [[2009-10-01-ask-the-herb-doctor-ask-the-herb-doctor-food-additives]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[Cancer]], [[Carrot Salad]], [[Coconut Oil]], [[Fish Oil]], [[Free Fatty Acids]], [[Linoleic Acid]], [[metabolic rate]], [[oxidative stress]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Seed Oils]], [[Stress]], [[thyroid function]]
-- Linked from: [[Avocado]], [[Cocoa Butter]]
-
-### Lard (out:14 in:1)
-- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[Butter]], [[Coconut Oil]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[oleic-acid]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Seed Oils]], [[stearic-acid]], [[Tallow]], [[Thyroid]]
-- Linked from: [[Tallow]]
+### Linoleic Acid — Research Brief (out:3 in:0)
+- Links to: [[arachidonic-acid]], [[Coconut Oil]], [[Seed Oils]]
 
 ## substances/foods
 
-### Milk (out:19 in:69)
-- Mentions: 1038
-- Links to: [[2011-03-18-ask-the-herb-doctor-ask-the-herb-doctor-fukushima-radiation]], [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair]], [[2013-09-09-voice-of-america-voice-of-america-water]], [[2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-vitamin-d]], [[2019-07-18-one-radio-network-one-radio-network]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[calcification]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Estrogen]], [[Inflammation]], [[Obesity]], [[parathyroid hormone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Sugar]], [[Thyroid]]
-- Linked from: [[absorption]], [[Adrenaline]], [[Antibiotic]], [[antioxidant]], [[Anxiety]], [[Avocado]], [[B Vitamins]], [[Beef]], [[Beer]], [[blood sugar]], [[Bone Broth]], [[Butter]], [[Calcium]], [[Cheese]], [[Chicken]], [[Chocolate]], [[Cream]], [[Dates]], [[detoxification]], [[Eggs]], [[endotoxin]], [[energy production]], [[estradiol]], [[Fatigue]], [[fish]], [[Gelatin]], [[Ghee]], [[grains]], [[Honey]], [[Hypertension]], [[Ice Cream]], [[Juice]], [[Kale]], [[Lamb]], [[Liver]], [[longevity]], [[Meat]], [[Mexican Coke]], [[nutrition]], [[Oats]], [[Orange Juice]], [[Oranges]], [[Oysters]], [[Papaya]], [[parathyroid hormone]], [[Phosphate]], [[Potatoes]], [[Powdered Milk]], [[pregnancy]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[Soy]], [[Spinach]], [[Sugar]], [[Tea]], [[toxins]], [[Tryptophan]], [[Vaccine]], [[vegetables]], [[Vitamin B12]], [[Vitamin D]], [[water]], [[White Rice]], [[Whole Wheat]], [[Yogurt]]
+### Milk (out:33 in:56)
+- Links to: [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[adelle-davis]], [[Calcium]], [[carrageenan]], [[Cholesterol]], [[Coffee]], [[Cortisol]], [[Endotoxin]], [[Estrogen]], [[Fructose]], [[Gelatin]], [[Hypothyroidism]], [[lactase]], [[lactose]], [[Magnesium]], [[masai]], [[metabolic-syndrome]], [[milk-in-context-allergies-ecology-and-some-myths]], [[Oranges]], [[parathyroid-hormone]], [[Progesterone]], [[Prolactin]], [[samburu]], [[strontium-90]], [[three-mile-island]], [[Thyroid]], [[uncoupling-proteins]], [[Vitamin A]], [[Vitamin D]], [[Vitamin K]]
+- Linked from: [[Avocado]], [[Beef]], [[Beverages Ranked]], [[Bone Broth]], [[Broda Barnes]], [[Butter]], [[Calcium]], [[Carbohydrate Sources Ranked]], [[Cheese]], [[Chicken]], [[Chocolate]], [[Coffee]], [[Cortisol]], [[Cream]], [[Dates]], [[Eggs]], [[Endotoxin]], [[Fructose]], [[Gelatin]], [[Ghee]], [[Honey]], [[Ice Cream]], [[Intermittent Fasting]], [[Iron]], [[Kale]], [[Lamb]], [[Liver]], [[Magnesium]], [[Mexican Coke]], [[Oats]], [[Oranges]], [[Oysters]], [[Papaya]], [[Phosphate]], [[Potatoes]], [[Powdered Milk]], [[Prolactin]], [[Protein Sources Ranked]], [[Raw Milk]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[Sleep]], [[Sleep Restoration]], [[Soy]], [[Spinach]], [[Starch]], [[Sucrose]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]], [[Tryptophan]], [[Vitamin B12]], [[Vitamin D]], [[White Rice]], [[Whole Wheat]], [[Yogurt]]
 
-### Sugar (out:20 in:59)
-- Mentions: 420
-- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-07-12-eastwest-healing-eastwest-healing-qa-i]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition]], [[Adrenaline]], [[Cancer]], [[Cortisol]], [[Diabetes]], [[fructose]], [[Insulin]], [[Metabolism]], [[Milk]], [[Obesity]], [[Orange Juice]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Thyroid]]
-- Linked from: [[anti-inflammatory]], [[antioxidant]], [[Anxiety]], [[atp production]], [[Avocado]], [[Baking Soda]], [[Banana]], [[Berries]], [[Caffeine]], [[carbon dioxide]], [[Cascara Sagrada]], [[Cherries]], [[Chocolate]], [[Coffee]], [[Dates]], [[dementia]], [[Depression]], [[detoxification]], [[Diabetes]], [[energy metabolism]], [[energy production]], [[Fatigue]], [[Fruit]], [[Glucose]], [[grains]], [[Grapes]], [[growth]], [[Guava]], [[Honey]], [[hyperventilation]], [[Ice Cream]], [[Insulin]], [[Juice]], [[lactic acid production]], [[Mexican Coke]], [[Milk]], [[nitric oxide]], [[Orange Juice]], [[Oranges]], [[Oxidation]], [[oxygen consumption]], [[Papaya]], [[ph]], [[Potassium]], [[Potatoes]], [[Powdered Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Soy]], [[starch]], [[stem cells]], [[tumor]], [[vernadsky]], [[Vitamin B1]], [[Vitamin C]], [[water]], [[Watermelon]], [[White Rice]], [[Whole Wheat]]
+### Gelatin (out:51 in:34)
+- Links to: [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-randing-questions]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[3ac8c3]], [[45e596]], [[4a04ce]], [[55-bioenergetic-nutrition-basics-the-ray-peat-diet-appetite-and-metabolism-with-ray-peat]], [[672bcb]], [[7f9dc9]], [[938eff]], [[adrenaline]], [[Aspirin]], [[b631ac]], [[Bone Broth]], [[cancer]], [[Cheese]], [[Collagen]], [[Cortisol]], [[cysteine]], [[diabetes]], [[Eggs]], [[Endotoxin]], [[epilepsy]], [[Estrogen]], [[fibrosis]], [[Free Fatty Acids]], [[GABA]], [[gelatin-stress-longevity]], [[Glycine]], [[hypoglycemia]], [[leakiness-aging-and-cancer]], [[lipolysis]], [[Mead Acid]], [[meat-physiology-stress-and-degenerative-physiology]], [[methionine]], [[Milk]], [[Orange Juice]], [[polyamines]], [[Progesterone]], [[proline]], [[PUFA]], [[Randle Cycle]], [[Serotonin]], [[Soy]], [[Thyroid]], [[thyroid-function]], [[Tryptophan]], [[tryptophan-serotonin-and-aging]]
+- Linked from: [[Baking Soda]], [[Beef]], [[Beverages Ranked]], [[Bone Broth]], [[Cascara Sagrada]], [[Cheese]], [[Chicken]], [[Collagen]], [[Dopamine]], [[Eggs]], [[Glycine]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Lamb]], [[Liver]], [[Melatonin]], [[Milk]], [[Mushrooms]], [[Oats]], [[Oysters]], [[Papaya]], [[Pork]], [[Protein Sources Ranked]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[Sleep]], [[Sleep Restoration]], [[Starch]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Tryptophan]], [[White Rice]], [[Wine]]
 
-### Fruit (out:17 in:39)
-- Mentions: 286
-- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die]], [[2022-11-01-ask-the-herb-doctor-november-2022]], [[Adrenaline]], [[Cholesterol]], [[Cortisol]], [[fructose]], [[Hypoglycemia]], [[Inflammation]], [[Insulin]], [[Magnesium]], [[Orange Juice]], [[Potassium]], [[starch]], [[Sugar]]
-- Linked from: [[Antibiotic]], [[Anxiety]], [[Apple]], [[Avocado]], [[Banana]], [[Beans]], [[Beef]], [[Berries]], [[blood sugar]], [[Cherries]], [[Dates]], [[Depression]], [[Fatigue]], [[Fruits]], [[grains]], [[Grapefruit]], [[Guava]], [[Honey]], [[Kale]], [[Lamb]], [[longevity]], [[Mango]], [[Meat]], [[nutrition]], [[Oats]], [[Orange Juice]], [[Oranges]], [[Papaya]], [[Potassium]], [[Potatoes]], [[Powdered Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Shellfish]], [[Soy]], [[starch]], [[vegetables]], [[White Rice]], [[Whole Wheat]]
+### Eggs (out:48 in:23)
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2012-01-07-politics-and-science-politics-science-food-quality]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2013-09-20-ask-the-herb-doctor-ask-the-herb-doctor-learned-helplessness-nervous-system-and-thyroid-questionaire]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development]], [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[adrenaline]], [[Cholesterol]], [[cholesterol-longevity-intelligence-and-health]], [[choline]], [[Coconut Oil]], [[conalbumin]], [[Cortisol]], [[diabetes-scleroderma-oils-and-hormones]], [[eggnog]], [[eggs-email]], [[Endotoxin]], [[Estrogen]], [[flaxseed]], [[Gelatin]], [[Histamine]], [[Iron]], [[lecithin]], [[Linoleic Acid]], [[Liver]], [[mast-cells]], [[Milk]], [[Oranges]], [[Pregnenolone]], [[Progesterone]], [[Serotonin]], [[Soy]], [[Thyroid]], [[thyroid-function]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[vitamin-K2]]
+- Linked from: [[Avocado]], [[Bone Broth]], [[Cheese]], [[Chicken]], [[Gelatin]], [[Ice Cream]], [[Liver]], [[Magnesium]], [[Nuts]], [[Oats]], [[Oysters]], [[Papaya]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[Protein Sources Ranked]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[Soy]], [[The Peatmaxxing Morning Routine]], [[Vitamin B12]], [[White Rice]]
 
-### Gelatin (out:17 in:38)
-- Mentions: 161
-- Links to: [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-september-2009]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-december-2010]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-and-the-gut-part-1]], [[2019-04-29-one-radio-network-one-radio-network-april-2019]], [[2022-01-21-ask-the-herb-doctor-ask-the-herb-doctor-january-2022]], [[Aging]], [[Cancer]], [[Cheese]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[Glycine]], [[Inflammation]], [[Meat]], [[Metabolism]], [[Milk]], [[Serotonin]]
-- Linked from: [[absorption]], [[Amino Acids]], [[anti-inflammatory]], [[authoritarianism]], [[Baking Soda]], [[Beef]], [[Bone Broth]], [[Cascara Sagrada]], [[Chicken]], [[Collagen]], [[Cysteine]], [[degenerative diseases]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[Glutamate]], [[Glycine]], [[Lamb]], [[longevity]], [[Meat]], [[Methionine]], [[Mushrooms]], [[nitric oxide]], [[nutrition]], [[Oats]], [[Oysters]], [[Papaya]], [[Pork]], [[pregnancy]], [[Protein]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[starch]], [[Tryptophan]], [[tumor]], [[White Rice]], [[Wine]]
+### Liver (out:45 in:23)
+- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development]], [[55-bioenergetic-nutrition-basics-the-ray-peat-diet-appetite-and-metabolism-with-ray-peat]], [[aging]], [[beta-glucuronidase]], [[biskind]], [[Cholesterol]], [[Copper]], [[cytochrome-oxidase]], [[DHEA]], [[diet-general]], [[Eggs]], [[Estrogen]], [[fats-and-degeneration]], [[fats-functions-malfunctions]], [[Gelatin]], [[glucuronic-acid]], [[glucuronidation]], [[glycogen]], [[Ice Cream]], [[Iron]], [[leonell-strong]], [[meat-organ-meat]], [[Milk]], [[Oranges]], [[Oysters]], [[parathyroid-hormone]], [[Progesterone]], [[PUFA]], [[retinol]], [[steroids-thyroid]], [[t3]], [[t4]], [[Thyroid]], [[tissue-bound-estrogen-in-aging]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]], [[vitamin-a-emails]], [[vitamin-c]], [[weight-loss-emails]]
+- Linked from: [[Activated Charcoal]], [[Beef]], [[Cheese]], [[Copper]], [[Dates]], [[Eggs]], [[Estrogen Detox]], [[Fructose]], [[Grapes]], [[Guava]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Oysters]], [[Potatoes]], [[Protein Sources Ranked]], [[Shrimp]], [[Spinach]], [[Thyroid]], [[Vitamin A]], [[Vitamin B12]], [[Vitamin K]], [[Watermelon]], [[Yogurt]]
 
-### Liver (out:15 in:30)
-- Mentions: 176
-- Links to: [[2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-and-diabetes]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2014-05-16-ask-the-herb-doctor-ask-the-herb-doctor-may-2014]], [[Cheese]], [[Copper]], [[Eggs]], [[Estrogen]], [[Iron]], [[Meat]], [[Milk]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]]
-- Linked from: [[Activated Charcoal]], [[Albumin]], [[B Vitamins]], [[Beef]], [[blood sugar]], [[Coffee]], [[Copper]], [[Dates]], [[detoxification]], [[Digestion]], [[endotoxin]], [[Estrogen]], [[Grapes]], [[Guava]], [[Hypothyroidism]], [[metabolic rate]], [[Orange Juice]], [[Oysters]], [[Potatoes]], [[Shrimp]], [[Spinach]], [[thyroid function]], [[toxins]], [[vegetables]], [[Vitamin A]], [[Vitamin B1]], [[Vitamin B12]], [[Vitamin B6]], [[Watermelon]], [[Yogurt]]
+### Fructose (out:41 in:22)
+- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[4fef7f]], [[9b28bb]], [[adrenaline]], [[bioflavonoids]], [[cancer]], [[Carbon Dioxide]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[diabetes]], [[ed41f7]], [[Endotoxin]], [[Free Fatty Acids]], [[Glucose]], [[glucose-and-sucrose-for-diabetes]], [[glycogen]], [[high-fructose-corn-syrup]], [[Honey]], [[hypoglycemia]], [[Insulin]], [[Lactic Acid]], [[Liver]], [[Mead Acid]], [[Milk]], [[orange-juice]], [[oxidative-metabolism]], [[polyunsaturated-fats]], [[Pregnenolone]], [[Progesterone]], [[pyruvate-dehydrogenase]], [[Randle Cycle]], [[stress]], [[Sucrose]], [[sugar-issues]], [[Thyroid]], [[Vitamin D — Research Brief]]
+- Linked from: [[Alcohol]], [[Banana]], [[Beverages Ranked]], [[Carbohydrate Sources Ranked]], [[Cortisol]], [[Free Fatty Acids]], [[Glucose]], [[Grapes]], [[Guava]], [[Honey]], [[Insulin]], [[Mexican Coke]], [[Milk]], [[Oranges]], [[Phosphate]], [[Randle Cycle]], [[Salt]], [[Starch]], [[Sucrose]], [[Watermelon]], [[White Rice]], [[Whole Wheat]]
 
-### White Rice (out:39 in:4)
-- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway]], [[Butter]], [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[fructose]], [[Fruit]], [[fruit juice]], [[Gelatin]], [[Glucose]], [[gluten]], [[grains]], [[Honey]], [[Iron]], [[Magnesium]], [[Meat]], [[Milk]], [[Orange Juice]], [[Phosphate]], [[phytic acid]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Serotonin]], [[starch]], [[Sugar]], [[Thyroid]], [[wheat]], [[zinc]]
-- Linked from: [[grains]], [[Shrimp]], [[starch]], [[Whole Wheat]]
+### Starch (out:47 in:12)
+- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2020-02-17-one-radio-network-one-radio-network-menopause-estrogen-thyroid-coronavirus-and-glaucoma]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[amylase]], [[Beans]], [[Carbon Dioxide]], [[Cholesterol]], [[Cortisol]], [[d0a678]], [[dennis-burkitt]], [[diabetes-scleroderma-oils-and-hormones]], [[Endotoxin]], [[Endotoxin (LPS) — Verbatim Research Brief]], [[Estrogen]], [[food-junk-and-some-mystery-ailments-fatigue-alzheimers-colitis-immunodeficiency]], [[Fructose]], [[Gelatin]], [[Glucose]], [[glycemia-starch-and-sugar-in-context]], [[glycemic-index]], [[Insulin]], [[Lactic Acid]], [[lipid-peroxidation]], [[Milk]], [[nixtamalization]], [[Oats]], [[persorption]], [[phytate]], [[polyunsaturated-fats]], [[Potatoes]], [[Randle Cycle]], [[resistant-starch]], [[Serotonin]], [[sourdough]], [[Sucrose]], [[sugar-issues]], [[Thyroid]], [[volkheimer]], [[White Rice]], [[Whole Wheat]]
+- Linked from: [[Banana]], [[Carbohydrate Sources Ranked]], [[Dates]], [[Honey]], [[Mango]], [[Melatonin]], [[Nuts]], [[Oats]], [[Papaya]], [[Potatoes]], [[White Rice]], [[Whole Wheat]]
 
-### Carrot Salad (out:18 in:24)
-- Links to: [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[Antibiotic]], [[aspirin]], [[Coconut Oil]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[Inflammation]], [[Progesterone]], [[Testosterone]], [[Thyroid]], [[vegetables]]
-- Linked from: [[absorption]], [[Activated Charcoal]], [[anti-inflammatory]], [[Antibiotic]], [[Apple]], [[Avocado]], [[Bamboo Shoots]], [[Berries]], [[Bone Broth]], [[Broccoli]], [[Cascara Sagrada]], [[circulation]], [[dementia]], [[detoxification]], [[endotoxin]], [[endotoxin absorption]], [[energy production]], [[Grapefruit]], [[Kale]], [[Mushrooms]], [[nitric oxide]], [[Olive Oil]], [[oxygen consumption]], [[vegetables]]
+### Oranges (out:35 in:19)
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[80-world-war-3-heavy-metals-progesterone-for-hair-loss-t3-to-t4-thyroid-ratio-with-ray-peat]], [[adrenaline]], [[Age Pigment]], [[aging]], [[Aromatase]], [[bioflavonoids]], [[Calcium]], [[cancer]], [[Coffee]], [[Cortisol]], [[detoxification]], [[Endotoxin]], [[Estrogen]], [[Fructose]], [[fruit]], [[Glucose]], [[hypoglycemia]], [[lipolysis]], [[Milk]], [[oxidative-metabolism]], [[oxidative-stress]], [[protein]], [[PUFA]], [[reductive-stress]], [[stress]], [[Sugar]], [[Testosterone]], [[Thyroid]], [[thyroid-function]], [[vitamin-c]]
+- Linked from: [[Alcohol]], [[Aromatase]], [[Beverages Ranked]], [[Calcium]], [[Carbohydrate Sources Ranked]], [[Coffee]], [[Eggs]], [[Estrogen Detox]], [[Grapes]], [[Guava]], [[Iron]], [[Liver]], [[Milk]], [[Phosphate]], [[Soy]], [[Sucrose]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]], [[Thyroid]]
 
-### Butter (out:12 in:28)
-- Mentions: 310
-- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[Coconut Oil]], [[Eggs]], [[Inflammation]], [[Metabolism]], [[Milk]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[Avocado]], [[Banana]], [[Beef]], [[Cheese]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Coconut Oil]], [[Cream]], [[Eggs]], [[energy production]], [[fish]], [[Ghee]], [[Lamb]], [[Lard]], [[mitochondrial respiration]], [[Oats]], [[oxygen consumption]], [[Pork]], [[Potatoes]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Shrimp]], [[Tallow]], [[vegetables]], [[White Rice]], [[Whole Wheat]]
+### Cheese (out:29 in:19)
+- Links to: [[bioflavonoids]], [[Calcium]], [[casein]], [[Cholesterol]], [[Coconut Oil]], [[diabetes-scleroderma-oils-and-hormones]], [[diet-general]], [[Eggs]], [[Estrogen]], [[Gelatin]], [[Histamine]], [[Ice Cream]], [[lactose]], [[Liver]], [[Milk]], [[milk-in-context-allergies-ecology-and-some-myths]], [[parmigiano-reggiano]], [[Powdered Milk]], [[PTH]], [[rennet]], [[sugar-issues]], [[Thyroid]], [[thyroid-function]], [[Tryptophan]], [[tyramine]], [[Vitamin A]], [[Vitamin K]], [[Vitamin K — Research Brief]], [[Yogurt]]
+- Linked from: [[Avocado]], [[Beef]], [[Bone Broth]], [[Butter]], [[Chicken]], [[Gelatin]], [[Ghee]], [[Lamb]], [[Mexican Coke]], [[Oats]], [[Oysters]], [[Powdered Milk]], [[Prolactin]], [[Protein Sources Ranked]], [[Raw Milk]], [[Shellfish]], [[Spinach]], [[White Rice]], [[Yogurt]]
 
-### Eggs (out:9 in:31)
-- Mentions: 315
-- Links to: [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[biotin]], [[Butter]], [[Cholesterol]], [[Milk]], [[Orange Juice]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]]
-- Linked from: [[Avocado]], [[B Vitamins]], [[Bone Broth]], [[Butter]], [[Cheese]], [[Chicken]], [[fish]], [[Gelatin]], [[grains]], [[Ice Cream]], [[Juice]], [[Liver]], [[Meat]], [[Nuts]], [[Oats]], [[Oysters]], [[Papaya]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Seeds]], [[Selenium]], [[Shellfish]], [[Shrimp]], [[Soy]], [[Tryptophan]], [[vegetables]], [[Vitamin B12]], [[White Rice]]
+### Sucrose (out:37 in:6)
+- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii]], [[2013-08-16-ask-the-herb-doctor-ask-the-herb-doctor-environmental-enrichment-bad-science]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-randing-questions]], [[38-in-defense-of-mexican-coke-the-authoritarian-metabolism-symbols-of-an-alien-sky-astrology]], [[adrenaline]], [[Age Pigment]], [[bioflavonoids]], [[Carbon Dioxide]], [[Cholesterol]], [[Coffee]], [[Cortisol]], [[diabetes]], [[Estrogen]], [[Free Fatty Acids]], [[Fructose]], [[Glucose]], [[glucose-and-sucrose-for-diabetes]], [[glycemia-starch-and-sugar-in-context]], [[Honey]], [[Ice Cream]], [[Insulin]], [[Milk]], [[orange-juice]], [[Oranges]], [[polyunsaturated-fats]], [[Pregnenolone]], [[Progesterone]], [[pyruvate-dehydrogenase]], [[Randle Cycle]], [[sugar-issues]], [[Thyroid]]
+- Linked from: [[Carbohydrate Sources Ranked]], [[Chocolate]], [[Fructose]], [[Mexican Coke]], [[Randle Cycle]], [[Starch]]
 
-### Cheese (out:11 in:28)
-- Mentions: 272
-- Links to: [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[Butter]], [[Calcium]], [[Eggs]], [[Meat]], [[Metabolism]], [[Milk]], [[parathyroid hormone]], [[Phosphate]], [[Saturated Fat]], [[Sodium]]
-- Linked from: [[absorption]], [[Antibiotic]], [[Avocado]], [[Beef]], [[Bone Broth]], [[Chicken]], [[energy production]], [[Gelatin]], [[Ghee]], [[Hypertension]], [[Juice]], [[Lamb]], [[Liver]], [[Meat]], [[Mexican Coke]], [[Milk]], [[Oats]], [[Oysters]], [[Phosphate]], [[Powdered Milk]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Shellfish]], [[Spinach]], [[water]], [[White Rice]], [[Yogurt]]
+### White Rice (out:39 in:3)
+- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway]], [[Butter]], [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[Fructose]], [[fruit]], [[fruit juice]], [[Gelatin]], [[Glucose]], [[gluten]], [[grains]], [[Honey]], [[Iron]], [[Magnesium]], [[meat]], [[Milk]], [[Orange Juice]], [[Phosphate]], [[phytic acid]], [[protein]], [[PUFA]], [[Randle Cycle]], [[Saturated Fat]], [[Serotonin]], [[Starch]], [[Sugar]], [[Thyroid]], [[wheat]], [[zinc]]
+- Linked from: [[Shrimp]], [[Starch]], [[Whole Wheat]]
 
-### Shellfish (out:31 in:8)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2021-03-19-ask-the-herb-doctor-ask-the-herb-doctor-march-2021-kmud]], [[Aging]], [[Butter]], [[Cheese]], [[Coconut Oil]], [[Copper]], [[Cysteine]], [[Eggs]], [[Estrogen]], [[fish]], [[Fruit]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Hypothyroidism]], [[Inflammation]], [[Iodine]], [[Metabolism]], [[Methionine]], [[Milk]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[Serotonin]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[zinc]]
-- Linked from: [[fish]], [[grains]], [[Nuts]], [[Oysters]], [[salt]], [[Shrimp]], [[vegetables]], [[water]]
-
-### Meat (out:20 in:18)
-- Mentions: 378
-- Links to: [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Cysteine]], [[Eggs]], [[Fruit]], [[Gelatin]], [[Inflammation]], [[Methionine]], [[Milk]], [[Orange Juice]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[Beef]], [[Bone Broth]], [[Cheese]], [[Chicken]], [[fish]], [[Gelatin]], [[Glycine]], [[Lamb]], [[Liver]], [[Papaya]], [[Pork]], [[Powdered Milk]], [[Ray Peat Encyclopedia]], [[Seeds]], [[Soy]], [[Spinach]], [[Tryptophan]], [[White Rice]]
-
-### Oranges (out:35 in:3)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[80-world-war-3-heavy-metals-progesterone-for-hair-loss-t3-to-t4-thyroid-ratio-with-ray-peat]], [[Adrenaline]], [[age pigment]], [[Aging]], [[aromatase]], [[bioflavonoids]], [[Calcium]], [[Cancer]], [[Coffee]], [[Cortisol]], [[detoxification]], [[endotoxin]], [[Estrogen]], [[fructose]], [[Fruit]], [[Glucose]], [[Hypoglycemia]], [[lipolysis]], [[Milk]], [[oxidative metabolism]], [[oxidative stress]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[reductive stress]], [[Stress]], [[Sugar]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Vitamin C]]
-- Linked from: [[Grapes]], [[Guava]], [[Soy]]
+### Soy (out:29 in:9)
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development]], [[2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022-kmud]], [[adrenaline]], [[Aromatase]], [[Calcium]], [[cancer]], [[cell-division]], [[Cortisol]], [[Eggs]], [[Estrogen]], [[fruit]], [[glycolysis]], [[inflammation]], [[Iodine]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[meat]], [[Milk]], [[Nuts]], [[Oranges]], [[oxidative-metabolism]], [[Polyunsaturated Fats]], [[protein]], [[Seeds]], [[Sugar]], [[thyroid-function]], [[tumor]]
+- Linked from: [[Avocado]], [[Beans]], [[Chocolate]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Iodine]], [[Seeds]], [[Xenoestrogens]]
 
 ### Chocolate (out:35 in:2)
-- Links to: [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-11-16-ask-the-herb-doctor-ask-the-herb-doctor-energetic-interactions-of-ionizing-and-non-ionizing-radiatio]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[Aging]], [[Butter]], [[Caffeine]], [[Calcium]], [[Cancer]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[endotoxin]], [[energy production]], [[Hans Selye]], [[Hypoglycemia]], [[Ice Cream]], [[Inflammation]], [[Iron]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Magnesium]], [[Milk]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Soy]], [[stearic acid]], [[sucrose]], [[Sugar]], [[Testosterone]], [[theobromine]], [[Thyroid]]
-- Linked from: [[Cocoa Butter]], [[Copper]]
+- Links to: [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-11-16-ask-the-herb-doctor-ask-the-herb-doctor-energetic-interactions-of-ionizing-and-non-ionizing-radiatio]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[aging]], [[Butter]], [[caffeine]], [[Calcium]], [[cancer]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[Endotoxin]], [[energy production]], [[Hans Selye]], [[hypoglycemia]], [[Ice Cream]], [[inflammation]], [[Iron]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Magnesium]], [[Milk]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[Progesterone]], [[PUFA]], [[Saturated Fat]], [[Soy]], [[stearic acid]], [[Sucrose]], [[Sugar]], [[Testosterone]], [[theobromine]], [[thyroid function]]
+- Linked from: [[Cocoa Butter]], [[Magnesium]]
+
+### Honey (out:25 in:11)
+- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body]], [[diabetes]], [[Endotoxin]], [[energy production]], [[Free Fatty Acids]], [[Fructose]], [[fruit]], [[Glucose]], [[inflammation]], [[lactose]], [[lipolysis]], [[metabolic rate]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[protein]], [[PUFA]], [[Randle Cycle]], [[regeneration]], [[Starch]], [[Sugar]], [[vitamin C]]
+- Linked from: [[Cherries]], [[Dates]], [[Endotoxin]], [[Fructose]], [[Oats]], [[Potatoes]], [[Powdered Milk]], [[Sucrose]], [[The Peatmaxxing Morning Routine]], [[White Rice]], [[Whole Wheat]]
 
 ### Whole Wheat (out:34 in:2)
-- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-05-21-one-radio-network-one-radio-network-the-goods]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Butter]], [[calcification]], [[Calcium]], [[endotoxin]], [[Estrogen]], [[fructose]], [[Fruit]], [[fruit juice]], [[gluten]], [[grains]], [[Honey]], [[Inflammation]], [[Iron]], [[Lipid Peroxidation]], [[Magnesium]], [[Milk]], [[oxidative metabolism]], [[parathyroid hormone]], [[Phosphate]], [[phytic acid]], [[Polyunsaturated Fats]], [[Potatoes]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[starch]], [[Sugar]], [[White Rice]], [[zinc]]
-- Linked from: [[grains]], [[Oats]]
+- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-05-21-one-radio-network-one-radio-network-the-goods]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Butter]], [[calcification]], [[Calcium]], [[Endotoxin]], [[Estrogen]], [[Fructose]], [[fruit]], [[fruit juice]], [[gluten]], [[grains]], [[Honey]], [[inflammation]], [[Iron]], [[Lipid Peroxidation]], [[Magnesium]], [[Milk]], [[oxidative metabolism]], [[Phosphate]], [[phytic acid]], [[Polyunsaturated Fats]], [[Potatoes]], [[protein]], [[PUFA]], [[Serotonin]], [[Starch]], [[Sugar]], [[Vitamin D — Research Brief]], [[White Rice]], [[zinc]]
+- Linked from: [[Oats]], [[Starch]]
+
+### Ice Cream (out:27 in:8)
+- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2013-02-20-politics-and-science-politics-science-questions-and-answers-i]], [[adrenaline]], [[bioenergetics]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[Eggs]], [[Endotoxin]], [[Free Fatty Acids]], [[Glucose]], [[inflammation]], [[metabolism]], [[Milk]], [[Orange Juice]], [[Progesterone]], [[protein]], [[PUFA]], [[Randle Cycle]], [[Saturated Fat]], [[Sugar]], [[Thyroid]], [[toxins]], [[Vitamin D — Research Brief]]
+- Linked from: [[Cheese]], [[Chocolate]], [[Cream]], [[Intermittent Fasting]], [[Liver]], [[Mexican Coke]], [[Powdered Milk]], [[Sucrose]]
+
+### Shellfish (out:31 in:4)
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2021-03-19-ask-the-herb-doctor-ask-the-herb-doctor-march-2021-kmud]], [[aging]], [[Butter]], [[Cheese]], [[Coconut Oil]], [[Copper]], [[cysteine]], [[Eggs]], [[Estrogen]], [[fish]], [[fruit]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Hypothyroidism]], [[inflammation]], [[Iodine]], [[metabolic rate]], [[methionine]], [[Milk]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[PUFA]], [[selenium]], [[Serotonin]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[zinc]]
+- Linked from: [[Nuts]], [[Oysters]], [[Protein Sources Ranked]], [[Shrimp]]
 
 ### Shrimp (out:34 in:0)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[Aging]], [[Butter]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Copper]], [[Cysteine]], [[DHEA]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Iodine]], [[Liver]], [[Methionine]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[Oysters]], [[Potatoes]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Selenium]], [[Shellfish]], [[T3]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]], [[White Rice]], [[zinc]]
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[aging]], [[Butter]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Copper]], [[cysteine]], [[DHEA]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Iodine]], [[Liver]], [[methionine]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[Oysters]], [[Potatoes]], [[Pregnenolone]], [[Progesterone]], [[PUFA]], [[Saturated Fat]], [[selenium]], [[Shellfish]], [[t3]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]], [[White Rice]], [[zinc]]
 
 ### Beef (out:31 in:2)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Butter]], [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Copper]], [[Cysteine]], [[Fruit]], [[Gelatin]], [[Inflammation]], [[Lamb]], [[Linoleic Acid]], [[Liver]], [[Meat]], [[Methionine]], [[Milk]], [[oxidative metabolism]], [[oxidative stress]], [[parathyroid hormone]], [[Phosphate]], [[PUFA (Polyunsaturated Fatty Acids)]], [[radiation]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]], [[Vitamin A]], [[Vitamin E]]
+- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Butter]], [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Copper]], [[cysteine]], [[fruit]], [[Gelatin]], [[inflammation]], [[Lamb]], [[Linoleic Acid]], [[Liver]], [[meat]], [[methionine]], [[Milk]], [[oxidative metabolism]], [[oxidative stress]], [[Phosphate]], [[PUFA]], [[radiation]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]], [[Vitamin A]], [[Vitamin D — Research Brief]], [[Vitamin E]]
 - Linked from: [[Lamb]], [[Spinach]]
 
-### Honey (out:25 in:8)
-- Links to: [[2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body]], [[Diabetes]], [[endotoxin]], [[energy production]], [[Free Fatty Acids]], [[fructose]], [[Fruit]], [[Glucose]], [[Inflammation]], [[lactose]], [[lipolysis]], [[Metabolism]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[regeneration]], [[starch]], [[Sugar]], [[Vitamin C]]
-- Linked from: [[blood sugar]], [[Cherries]], [[Dates]], [[Oats]], [[Potatoes]], [[Powdered Milk]], [[White Rice]], [[Whole Wheat]]
+### Oats (out:32 in:1)
+- Links to: [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[bile]], [[Butter]], [[Calcium]], [[Cheese]], [[Cholesterol]], [[Coffee]], [[DHEA]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[fruit]], [[Gelatin]], [[gluten]], [[grains]], [[Honey]], [[inflammation]], [[Iron]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Phosphate]], [[phytic acid]], [[Pregnenolone]], [[Progesterone]], [[protein]], [[Saturated Fat]], [[Starch]], [[stress]], [[Thyroid]], [[Whole Wheat]], [[zinc]]
+- Linked from: [[Starch]]
 
-### Soy (out:29 in:4)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development]], [[2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022-kmud]], [[Adrenaline]], [[aromatase]], [[Calcium]], [[Cancer]], [[cell division]], [[Cortisol]], [[Eggs]], [[Estrogen]], [[Fruit]], [[glycolysis]], [[Inflammation]], [[Iodine]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Meat]], [[Milk]], [[Nuts]], [[Oranges]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[Protein]], [[Seeds]], [[Sugar]], [[thyroid function]], [[tumor]]
-- Linked from: [[Avocado]], [[Beans]], [[Chocolate]], [[Seeds]]
+### Oysters (out:29 in:4)
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2021-03-19-ask-the-herb-doctor-ask-the-herb-doctor-march-2021-kmud]], [[aging]], [[Bone Broth]], [[Cheese]], [[Copper]], [[Dopamine]], [[Eggs]], [[Estrogen]], [[Gelatin]], [[Glycine]], [[inflammation]], [[Iodine]], [[Iron]], [[Liver]], [[metabolic rate]], [[methionine]], [[Milk]], [[PUFA]], [[selenium]], [[Serotonin]], [[Shellfish]], [[t3]], [[Testosterone]], [[Thyroid]], [[thyroid hormone]], [[Tryptophan]], [[zinc]]
+- Linked from: [[Iodine]], [[Liver]], [[Shrimp]], [[Spinach]]
 
-### starch (out:17 in:16)
-- Mentions: 205
-- Links to: [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-digestion-emotions-and-the-brain]], [[bacteria]], [[Coconut Oil]], [[Cortisol]], [[Digestion]], [[endotoxin]], [[Estrogen]], [[fiber]], [[Fruit]], [[Gelatin]], [[Orange Juice]], [[Potatoes]], [[PUFA (Polyunsaturated Fatty Acids)]], [[resistant starch]], [[Sugar]], [[Thyroid]], [[White Rice]]
-- Linked from: [[Antibiotic]], [[Banana]], [[blood sugar]], [[Dates]], [[Fruit]], [[grains]], [[Honey]], [[Mango]], [[Nuts]], [[Oats]], [[Papaya]], [[Potassium]], [[Potatoes]], [[Ray Peat Encyclopedia]], [[White Rice]], [[Whole Wheat]]
-
-### Oats (out:32 in:0)
-- Links to: [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[bile]], [[Butter]], [[Calcium]], [[Cheese]], [[Cholesterol]], [[Coffee]], [[DHEA]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[Gelatin]], [[gluten]], [[grains]], [[Honey]], [[Inflammation]], [[Iron]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Phosphate]], [[phytic acid]], [[Pregnenolone]], [[Progesterone]], [[Protein]], [[Saturated Fat]], [[starch]], [[Stress]], [[Thyroid]], [[Whole Wheat]], [[zinc]]
-
-### Ice Cream (out:27 in:4)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food]], [[2013-02-20-politics-and-science-politics-science-questions-and-answers-i]], [[Adrenaline]], [[bioenergetics]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[Eggs]], [[endotoxin]], [[Free Fatty Acids]], [[Glucose]], [[Inflammation]], [[Metabolism]], [[Milk]], [[Orange Juice]], [[parathyroid hormone]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Sugar]], [[Thyroid]], [[toxins]]
-- Linked from: [[Chocolate]], [[Cream]], [[Mexican Coke]], [[Powdered Milk]]
+### Carrot Salad (out:18 in:13)
+- Links to: [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[antibiotic]], [[Aspirin]], [[Coconut Oil]], [[Cortisol]], [[Endotoxin]], [[Estrogen]], [[inflammation]], [[Progesterone]], [[Testosterone]], [[Thyroid]], [[vegetables]]
+- Linked from: [[Activated Charcoal]], [[Apple]], [[Avocado]], [[Bamboo Shoots]], [[Berries]], [[Bone Broth]], [[Broccoli]], [[Cascara Sagrada]], [[Grapefruit]], [[Kale]], [[Mushrooms]], [[Olive Oil]], [[Vegetables Ranked]]
 
 ### Lamb (out:30 in:1)
-- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Beef]], [[Bone Broth]], [[Butter]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[Cysteine]], [[energy]], [[Fruit]], [[Gelatin]], [[Inflammation]], [[Linoleic Acid]], [[Meat]], [[Metabolism]], [[Methionine]], [[Milk]], [[oxidative metabolism]], [[oxidative stress]], [[Phosphate]], [[PUFA (Polyunsaturated Fatty Acids)]], [[radiation]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]]
+- Links to: [[2008-09-18-eluv-eluv-good-fats]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Beef]], [[Bone Broth]], [[Butter]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[cysteine]], [[energy]], [[fruit]], [[Gelatin]], [[inflammation]], [[Linoleic Acid]], [[meat]], [[metabolism]], [[methionine]], [[Milk]], [[oxidative metabolism]], [[oxidative stress]], [[Phosphate]], [[PUFA]], [[radiation]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]]
 - Linked from: [[Beef]]
 
-### Oysters (out:28 in:3)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2021-03-19-ask-the-herb-doctor-ask-the-herb-doctor-march-2021-kmud]], [[Aging]], [[Bone Broth]], [[Cheese]], [[Copper]], [[dopamine]], [[Eggs]], [[Estrogen]], [[Gelatin]], [[Glycine]], [[Inflammation]], [[Iodine]], [[Iron]], [[Liver]], [[Metabolism]], [[Methionine]], [[Milk]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[Serotonin]], [[Shellfish]], [[T3]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[zinc]]
-- Linked from: [[Copper]], [[Shrimp]], [[Spinach]]
+### Nuts (out:27 in:4)
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Aromatase]], [[Calcium]], [[Cortisol]], [[Eggs]], [[energy-metabolism]], [[Estrogen]], [[inflammation]], [[Iron]], [[Linoleic Acid]], [[Magnesium]], [[metabolic-rate]], [[oxidative-metabolism]], [[phytic acid]], [[Polyunsaturated Fats]], [[protein]], [[Randle Cycle]], [[respiration]], [[Seeds]], [[selenium]], [[Shellfish]], [[Starch]], [[Thyroid]], [[thyroid-function]], [[zinc]]
+- Linked from: [[Avocado]], [[Seeds]], [[Soy]], [[Vegetables Ranked]]
 
-### Potatoes (out:24 in:7)
-- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway]], [[B Vitamins]], [[Butter]], [[Calcium]], [[Coconut Oil]], [[Eggs]], [[endotoxin]], [[Fruit]], [[grains]], [[Honey]], [[Inflammation]], [[Liver]], [[Milk]], [[nutrition]], [[Orange Juice]], [[Protein]], [[Saturated Fat]], [[Sodium]], [[starch]], [[Sugar]]
-- Linked from: [[Banana]], [[Beans]], [[Broccoli]], [[Shrimp]], [[starch]], [[vegetables]], [[Whole Wheat]]
-
-### Nuts (out:27 in:3)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[aromatase]], [[Calcium]], [[Cortisol]], [[Eggs]], [[energy metabolism]], [[Estrogen]], [[Inflammation]], [[Iron]], [[Linoleic Acid]], [[Magnesium]], [[metabolic rate]], [[oxidative metabolism]], [[phytic acid]], [[Polyunsaturated Fats]], [[Protein]], [[Randle Cycle]], [[respiration]], [[Seeds]], [[Selenium]], [[Shellfish]], [[starch]], [[Thyroid]], [[thyroid function]], [[zinc]]
-- Linked from: [[Avocado]], [[Seeds]], [[Soy]]
+### Potatoes (out:24 in:6)
+- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway]], [[B vitamins]], [[Butter]], [[Calcium]], [[Coconut Oil]], [[Eggs]], [[Endotoxin]], [[fruit]], [[grains]], [[Honey]], [[inflammation]], [[Liver]], [[Milk]], [[nutrition]], [[Orange Juice]], [[protein]], [[Salt]], [[Saturated Fat]], [[Starch]], [[Sugar]]
+- Linked from: [[Banana]], [[Beans]], [[Broccoli]], [[Shrimp]], [[Starch]], [[Whole Wheat]]
 
 ### Seeds (out:28 in:2)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[absorption]], [[age pigment]], [[aromatase]], [[Calcium]], [[degenerative diseases]], [[Edema]], [[Eggs]], [[Estrogen]], [[Iron]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Magnesium]], [[Meat]], [[Milk]], [[mitochondrial respiration]], [[Nuts]], [[oxidative metabolism]], [[phytic acid]], [[Polyunsaturated Fats]], [[Protein]], [[Saturated Fat]], [[Soy]], [[Thyroid]], [[thyroid function]], [[zinc]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[absorption]], [[Age Pigment]], [[Aromatase]], [[Calcium]], [[degenerative-diseases]], [[edema]], [[Eggs]], [[Estrogen]], [[Iron]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Magnesium]], [[meat]], [[Milk]], [[mitochondrial-respiration]], [[Nuts]], [[oxidative-metabolism]], [[phytic acid]], [[Polyunsaturated Fats]], [[protein]], [[saturated fats]], [[Soy]], [[Thyroid]], [[thyroid-function]], [[zinc]]
 - Linked from: [[Nuts]], [[Soy]]
 
-### Bone Broth (out:23 in:6)
-- Links to: [[2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[Aging]], [[Amino Acids]], [[Carrot Salad]], [[Cheese]], [[Cysteine]], [[detoxification]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Inflammation]], [[Iron]], [[Meat]], [[Methionine]], [[Milk]], [[oxidative stress]], [[Protein]], [[Serotonin]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[Chicken]], [[Collagen]], [[Lamb]], [[menopause]], [[Oysters]], [[pregnancy]]
-
 ### Cream (out:26 in:1)
-- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022]], [[Adrenaline]], [[Butter]], [[Caffeine]], [[calcification]], [[Calcium]], [[carrageenan]], [[Coconut Oil]], [[Cortisol]], [[Estrogen]], [[glucagon]], [[Ice Cream]], [[Inflammation]], [[lactose]], [[Metabolism]], [[Milk]], [[parathyroid hormone]], [[Phosphate]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin K]]
+- Links to: [[2008-07-21-politics-and-science-politics-science-fats]], [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022]], [[adrenaline]], [[Butter]], [[caffeine]], [[calcification]], [[Calcium]], [[carrageenan]], [[Coconut Oil]], [[Cortisol]], [[Estrogen]], [[glucagon]], [[Ice Cream]], [[inflammation]], [[lactose]], [[metabolic rate]], [[Milk]], [[Phosphate]], [[PUFA]], [[Saturated Fat]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin D — Research Brief]], [[Vitamin K]]
 - Linked from: [[Yogurt]]
 
 ### Dates (out:26 in:1)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Adrenaline]], [[bacteria]], [[bioflavonoids]], [[Cancer]], [[Cherries]], [[Cortisol]], [[endotoxin]], [[Fruit]], [[grains]], [[Honey]], [[Inflammation]], [[Iron]], [[Liver]], [[Milk]], [[Orange Juice]], [[oxidative metabolism]], [[pectin]], [[Potassium]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[starch]], [[Sugar]], [[Vitamin C]], [[Watermelon]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[adrenaline]], [[bacteria]], [[bioflavonoids]], [[cancer]], [[Cherries]], [[Cortisol]], [[Endotoxin]], [[fruit]], [[grains]], [[Honey]], [[inflammation]], [[Iron]], [[Liver]], [[Milk]], [[orange-juice]], [[oxidative metabolism]], [[pectin]], [[potassium]], [[PUFA]], [[Serotonin]], [[Starch]], [[Sugar]], [[vitamin C]], [[Watermelon]]
 - Linked from: [[Cherries]]
 
-### vegetables (out:22 in:4)
-- Mentions: 278
-- Links to: [[bacteria]], [[Bamboo Shoots]], [[Butter]], [[Carrot Salad]], [[carrots]], [[Coconut Oil]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[fiber]], [[Fruit]], [[goitrogens]], [[Kale]], [[Liver]], [[Milk]], [[Mushrooms]], [[Orange Juice]], [[oxalates]], [[Potatoes]], [[Shellfish]], [[Spinach]], [[Thyroid]]
-- Linked from: [[Apple]], [[Bamboo Shoots]], [[Carrot Salad]], [[Ray Peat Encyclopedia]]
-
 ### Avocado (out:25 in:0)
-- Links to: [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Butter]], [[Carrot Salad]], [[Cheese]], [[Cholesterol]], [[Coconut Oil]], [[Eggs]], [[Estrogen]], [[Fruit]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[malondialdehyde]], [[Mead acid]], [[Milk]], [[Nuts]], [[Olive Oil]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Seed Oils]], [[Soy]], [[Sugar]], [[Vitamin A]]
+- Links to: [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Butter]], [[Carrot Salad]], [[Cheese]], [[Cholesterol]], [[Coconut Oil]], [[Eggs]], [[Estrogen]], [[fruit]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[malondialdehyde]], [[Mead Acid]], [[Milk]], [[Nuts]], [[Olive Oil]], [[oxidative metabolism]], [[Polyunsaturated Fats]], [[PUFA]], [[Saturated Fat]], [[Seed Oils]], [[Soy]], [[Sugar]], [[Vitamin A]]
 
 ### Chicken (out:24 in:1)
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[Aging]], [[Amino Acids]], [[Bone Broth]], [[Butter]], [[Cancer]], [[Cheese]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Inflammation]], [[Linoleic Acid]], [[Meat]], [[Methionine]], [[Milk]], [[oxidative metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[ruminant]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]]
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[aging]], [[amino acids]], [[Bone Broth]], [[Butter]], [[cancer]], [[Cheese]], [[Eggs]], [[Gelatin]], [[Glycine]], [[inflammation]], [[Linoleic Acid]], [[meat]], [[methionine]], [[Milk]], [[oxidative metabolism]], [[PUFA]], [[ruminant]], [[Saturated Fat]], [[Thyroid]], [[Tryptophan]]
 - Linked from: [[Pork]]
 
 ### Guava (out:25 in:0)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[apigenin]], [[aromatase]], [[bioflavonoids]], [[Cancer]], [[cherimoya]], [[Cortisol]], [[Estrogen]], [[fructose]], [[Fruit]], [[Glucose]], [[lipolysis]], [[Liver]], [[Oranges]], [[oxidative metabolism]], [[oxidative stress]], [[PUFA (Polyunsaturated Fatty Acids)]], [[reductive stress]], [[Stress]], [[Sugar]], [[Testosterone]], [[Thyroid]], [[Vitamin C]]
-
-### Mushrooms (out:20 in:4)
-- Links to: [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2018-03-16-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[Aging]], [[Bamboo Shoots]], [[Carrot Salad]], [[endotoxin]], [[Estrogen]], [[Gelatin]], [[Inflammation]], [[Methionine]], [[Polyunsaturated Fats]], [[Progesterone]], [[Protein]], [[Serotonin]], [[talking-with-ray-peat-generative-energy-19]], [[Testosterone]], [[Thyroid]]
-- Linked from: [[Antibiotic]], [[breast cancer]], [[Broccoli]], [[vegetables]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[apigenin]], [[Aromatase]], [[bioflavonoids]], [[cancer]], [[cherimoya]], [[Cortisol]], [[Estrogen]], [[Fructose]], [[fruit]], [[Glucose]], [[lipolysis]], [[Liver]], [[Oranges]], [[oxidative metabolism]], [[oxidative stress]], [[PUFA]], [[reductive stress]], [[stress]], [[Sugar]], [[Testosterone]], [[Thyroid]], [[vitamin C]]
 
 ### Banana (out:21 in:2)
-- Links to: [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Butter]], [[Calcium]], [[Coconut Oil]], [[fibrosis]], [[fructose]], [[Fruit]], [[Glucose]], [[Inflammation]], [[Magnesium]], [[Orange Juice]], [[persorption]], [[Potassium]], [[Potatoes]], [[Saturated Fat]], [[Serotonin]], [[Sodium]], [[starch]], [[Sugar]], [[Thyroid]]
+- Links to: [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Butter]], [[Calcium]], [[Coconut Oil]], [[fibrosis]], [[Fructose]], [[fruit]], [[Glucose]], [[inflammation]], [[Magnesium]], [[Orange Juice]], [[persorption]], [[potassium]], [[Potatoes]], [[Saturated Fat]], [[Serotonin]], [[sodium]], [[Starch]], [[Sugar]], [[thyroid function]]
 - Linked from: [[Mango]], [[Papaya]]
 
 ### Cherries (out:21 in:2)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Apple]], [[aspirin]], [[bacteria]], [[Berries]], [[bioflavonoids]], [[Dates]], [[Estrogen]], [[Fruit]], [[Honey]], [[Iron]], [[melatonin]], [[Metabolism]], [[Orange Juice]], [[Papaya]], [[pectin]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sugar]], [[Watermelon]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Apple]], [[Aspirin]], [[bacteria]], [[Berries]], [[bioflavonoids]], [[Dates]], [[Estrogen]], [[fruit]], [[Honey]], [[Iron]], [[Melatonin]], [[metabolic rate]], [[orange-juice]], [[Papaya]], [[pectin]], [[Progesterone]], [[PUFA]], [[Sugar]], [[Watermelon]]
 - Linked from: [[Dates]], [[Papaya]]
 
-### grains (out:17 in:6)
-- Mentions: 192
-- Links to: [[bacteria]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[gluten]], [[Milk]], [[phytic acid]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Shellfish]], [[starch]], [[Sugar]], [[Thyroid]], [[White Rice]], [[Whole Wheat]]
-- Linked from: [[Dates]], [[Oats]], [[Potatoes]], [[Powdered Milk]], [[White Rice]], [[Whole Wheat]]
+### Kale (out:19 in:4)
+- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[Broccoli]], [[Calcium]], [[Carrot Salad]], [[Estrogen]], [[fruit]], [[Hypothyroidism]], [[inflammation]], [[Iodine]], [[Magnesium]], [[Milk]], [[orange-juice]], [[PUFA]], [[Serotonin]], [[Spinach]], [[Thyroid]], [[thyroid-hormone]], [[Tryptophan]], [[Vitamin K]]
+- Linked from: [[Broccoli]], [[Spinach]], [[Vegetables Ranked]], [[Vitamin K]]
 
-### Bamboo Shoots (out:15 in:7)
-- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-04-26-politics-and-science-released-2019-politics-science-digestion]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Carrot Salad]], [[endotoxin]], [[enterohepatic circulation]], [[Estrogen]], [[Inflammation]], [[Metabolism]], [[Progesterone]], [[Thyroid]], [[vegetables]]
-- Linked from: [[absorption]], [[Antibiotic]], [[Broccoli]], [[detoxification]], [[endotoxin absorption]], [[Mushrooms]], [[vegetables]]
+### Mushrooms (out:20 in:3)
+- Links to: [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2018-03-16-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1]], [[2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[aging]], [[Bamboo Shoots]], [[Carrot Salad]], [[Endotoxin]], [[Estrogen]], [[Gelatin]], [[inflammation]], [[methionine]], [[Polyunsaturated Fats]], [[Progesterone]], [[protein]], [[Serotonin]], [[talking-with-ray-peat-generative-energy-19]], [[Testosterone]], [[Thyroid]]
+- Linked from: [[Aromatase]], [[Broccoli]], [[Vegetables Ranked]]
 
 ### Grapefruit (out:22 in:0)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[apigenin]], [[aromatase]], [[bioflavonoids]], [[Cancer]], [[Carrot Salad]], [[Estrogen]], [[Fruit]], [[hesperidin]], [[Magnesium]], [[Metabolism]], [[naringenin]], [[Orange Juice]], [[oxidative metabolism]], [[Potassium]], [[Progesterone]], [[Testosterone]], [[Vitamin C]]
-
-### Kale (out:19 in:3)
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[Broccoli]], [[Calcium]], [[Carrot Salad]], [[Estrogen]], [[Fruit]], [[Hypothyroidism]], [[Inflammation]], [[Iodine]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Spinach]], [[Thyroid]], [[Thyroid Hormone]], [[Tryptophan]], [[Vitamin K]]
-- Linked from: [[Broccoli]], [[Spinach]], [[vegetables]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[apigenin]], [[Aromatase]], [[bioflavonoids]], [[cancer]], [[Carrot Salad]], [[Estrogen]], [[fruit]], [[hesperidin]], [[Magnesium]], [[metabolic rate]], [[naringenin]], [[Orange Juice]], [[oxidative metabolism]], [[potassium]], [[Progesterone]], [[Testosterone]], [[vitamin C]]
 
 ### Papaya (out:21 in:1)
-- Links to: [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Banana]], [[Cherries]], [[Eggs]], [[Estrogen]], [[fiber]], [[Fruit]], [[Gelatin]], [[Magnesium]], [[Meat]], [[Milk]], [[Orange Juice]], [[Potassium]], [[Protein]], [[starch]], [[stomach-acid]], [[Sugar]], [[Thyroid]], [[Vitamin A]], [[Vitamin C]], [[Watermelon]]
+- Links to: [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Banana]], [[Cherries]], [[Eggs]], [[Estrogen]], [[fiber]], [[fruit]], [[Gelatin]], [[Magnesium]], [[meat]], [[Milk]], [[orange-juice]], [[potassium]], [[protein]], [[Starch]], [[stomach-acid]], [[Sugar]], [[Thyroid]], [[Vitamin A]], [[vitamin C]], [[Watermelon]]
 - Linked from: [[Cherries]]
 
 ### Spinach (out:20 in:2)
-- Links to: [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[Beef]], [[Calcium]], [[Cheese]], [[Coffee]], [[Estrogen]], [[Inflammation]], [[Iron]], [[Kale]], [[Liver]], [[Magnesium]], [[Meat]], [[Milk]], [[Orange Juice]], [[Oysters]], [[parathyroid hormone]], [[Phosphate]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]]
-- Linked from: [[Kale]], [[vegetables]]
+- Links to: [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[Beef]], [[Calcium]], [[Cheese]], [[Coffee]], [[Estrogen]], [[inflammation]], [[Iron]], [[Kale]], [[Liver]], [[Magnesium]], [[meat]], [[Milk]], [[orange-juice]], [[Oysters]], [[parathyroid-hormone]], [[Phosphate]], [[Progesterone]], [[PUFA]], [[Thyroid]]
+- Linked from: [[Kale]], [[Vegetables Ranked]]
 
 ### Grapes (out:19 in:2)
-- Links to: [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[80-world-war-3-heavy-metals-progesterone-for-hair-loss-t3-to-t4-thyroid-ratio-with-ray-peat]], [[Antioxidants]], [[bioflavonoids]], [[Estrogen]], [[flavonoids]], [[fructose]], [[Glucose]], [[heavy metals]], [[Liver]], [[Metabolism]], [[Orange Juice]], [[Oranges]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Sugar]], [[tannins]], [[Thyroid]], [[Watermelon]], [[Wine]]
+- Links to: [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[80-world-war-3-heavy-metals-progesterone-for-hair-loss-t3-to-t4-thyroid-ratio-with-ray-peat]], [[antioxidants]], [[bioflavonoids]], [[Estrogen]], [[flavonoids]], [[Fructose]], [[Glucose]], [[heavy metals]], [[Liver]], [[metabolism]], [[Orange Juice]], [[Oranges]], [[PUFA]], [[Sugar]], [[tannins]], [[Thyroid]], [[Watermelon]], [[Wine]]
 - Linked from: [[Mango]], [[Watermelon]]
 
 ### Pork (out:21 in:0)
-- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Aging]], [[Butter]], [[Cancer]], [[Chicken]], [[Coconut Oil]], [[Diabetes]], [[Eggs]], [[Gelatin]], [[Glycine]], [[Inflammation]], [[Iron]], [[Linoleic Acid]], [[Meat]], [[PUFA (Polyunsaturated Fatty Acids)]], [[ruminant]], [[Saturated Fat]], [[Thyroid]]
+- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[aging]], [[Butter]], [[cancer]], [[Chicken]], [[Coconut Oil]], [[diabetes]], [[Eggs]], [[Gelatin]], [[Glycine]], [[inflammation]], [[Iron]], [[Linoleic Acid]], [[meat]], [[PUFA]], [[ruminant]], [[Saturated Fat]], [[Thyroid]]
 
-### Yogurt (out:20 in:0)
-- Links to: [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2012-01-07-politics-and-science-politics-science-food-quality]], [[2012-03-16-ask-the-herb-doctor-ask-the-herb-doctor-acidity-x-alkalinity]], [[Adrenaline]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Cream]], [[Estrogen]], [[fibrosis]], [[Glucose]], [[glycogen]], [[Hypothyroidism]], [[Lactic Acid]], [[Liver]], [[Milk]], [[oxidative metabolism]], [[Phosphate]], [[Warburg Effect]]
+### Yogurt (out:20 in:1)
+- Links to: [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2012-01-07-politics-and-science-politics-science-food-quality]], [[2012-03-16-ask-the-herb-doctor-ask-the-herb-doctor-acidity-x-alkalinity]], [[adrenaline]], [[Calcium]], [[Cheese]], [[Cortisol]], [[Cream]], [[Estrogen]], [[fibrosis]], [[Glucose]], [[glycogen]], [[Hypothyroidism]], [[Lactic Acid]], [[Liver]], [[Milk]], [[oxidative metabolism]], [[Phosphate]], [[Warburg effect]]
+- Linked from: [[Cheese]]
+
+### Bamboo Shoots (out:15 in:4)
+- Links to: [[2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin]], [[2010-04-26-politics-and-science-released-2019-politics-science-digestion]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud]], [[2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Carrot Salad]], [[Endotoxin]], [[enterohepatic circulation]], [[Estrogen]], [[inflammation]], [[metabolic rate]], [[Progesterone]], [[Thyroid]], [[vegetables]]
+- Linked from: [[Broccoli]], [[Endotoxin]], [[Mushrooms]], [[Vegetables Ranked]]
+
+### Beans (out:17 in:2)
+- Links to: [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[Endotoxin]], [[Estrogen]], [[fruit]], [[inflammation]], [[lectins]], [[phytic acid]], [[Potatoes]], [[protein]], [[Serotonin]], [[Soy]], [[stress]], [[Thyroid]]
+- Linked from: [[Starch]], [[Vegetables Ranked]]
 
 ### Mango (out:19 in:0)
-- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[Adrenaline]], [[Apple]], [[Banana]], [[bioflavonoids]], [[Cortisol]], [[Estrogen]], [[Fruit]], [[Grapes]], [[Orange Juice]], [[Potassium]], [[Progesterone]], [[Serotonin]], [[starch]], [[Thyroid]], [[Vitamin A]], [[Vitamin C]], [[Watermelon]]
+- Links to: [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[adrenaline]], [[Apple]], [[Banana]], [[bioflavonoids]], [[Cortisol]], [[Estrogen]], [[fruit]], [[Grapes]], [[orange-juice]], [[potassium]], [[Progesterone]], [[Serotonin]], [[Starch]], [[Thyroid]], [[Vitamin A]], [[vitamin C]], [[Watermelon]]
 
-### fish (out:16 in:2)
-- Mentions: 243
-- Links to: [[Butter]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[Estrogen]], [[Fish Oil]], [[Meat]], [[Milk]], [[omega-3]], [[omega-6]], [[Oxidation]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Shellfish]], [[Thyroid]]
-- Linked from: [[Ray Peat Encyclopedia]], [[Shellfish]]
+### Broccoli (out:16 in:2)
+- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[Bamboo Shoots]], [[Carrot Salad]], [[Hypothyroidism]], [[Iodine]], [[Kale]], [[Magnesium]], [[Mushrooms]], [[oxidative metabolism]], [[Potatoes]], [[Progesterone]], [[PUFA]], [[t3]], [[Thyroid]], [[thyroid-hormone]], [[Warburg effect]]
+- Linked from: [[Kale]], [[Vegetables Ranked]]
 
-### Beans (out:17 in:0)
-- Links to: [[2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i]], [[2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion]], [[2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply]], [[2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food]], [[2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[Inflammation]], [[lectins]], [[phytic acid]], [[Potatoes]], [[Protein]], [[Serotonin]], [[Soy]], [[Stress]], [[Thyroid]]
-
-### Broccoli (out:16 in:1)
-- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[Bamboo Shoots]], [[Carrot Salad]], [[Hypothyroidism]], [[Iodine]], [[Kale]], [[Magnesium]], [[Mushrooms]], [[oxidative metabolism]], [[Potatoes]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[T3]], [[Thyroid]], [[Thyroid Hormone]], [[Warburg Effect]]
-- Linked from: [[Kale]]
-
-### Powdered Milk (out:17 in:0)
-- Links to: [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[Fruit]], [[grains]], [[Honey]], [[Ice Cream]], [[Inflammation]], [[Meat]], [[Milk]], [[Orange Juice]], [[parathyroid hormone]], [[Phosphate]], [[Sugar]]
+### Powdered Milk (out:17 in:1)
+- Links to: [[calcification]], [[Calcium]], [[Cheese]], [[Coconut Oil]], [[Cortisol]], [[Eggs]], [[fruit]], [[grains]], [[Honey]], [[Ice Cream]], [[inflammation]], [[meat]], [[Milk]], [[Orange Juice]], [[Phosphate]], [[Sugar]], [[Vitamin D — Research Brief]]
+- Linked from: [[Cheese]]
 
 ### Apple (out:14 in:2)
-- Links to: [[2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[bacteria]], [[Carrot Salad]], [[endotoxin]], [[fiber]], [[Fruit]], [[Inflammation]], [[Orange Juice]], [[Osteoporosis]], [[pectin]], [[Serotonin]], [[vegetables]]
+- Links to: [[2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[bacteria]], [[Carrot Salad]], [[Endotoxin]], [[fiber]], [[fruit]], [[inflammation]], [[Orange Juice]], [[osteoporosis]], [[pectin]], [[Serotonin]], [[vegetables]]
 - Linked from: [[Cherries]], [[Mango]]
 
 ### Raw Milk (out:16 in:0)
-- Links to: [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[Butter]], [[Calcium]], [[carrageenan]], [[Cheese]], [[endotoxin]], [[Inflammation]], [[lactase]], [[Metabolism]], [[Milk]], [[parathyroid hormone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Vitamin A]]
+- Links to: [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[Butter]], [[Calcium]], [[carrageenan]], [[Cheese]], [[Endotoxin]], [[inflammation]], [[lactase]], [[metabolic rate]], [[Milk]], [[PUFA]], [[Saturated Fat]], [[Vitamin A]], [[Vitamin D — Research Brief]]
 
 ### Berries (out:14 in:1)
-- Links to: [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[bioflavonoids]], [[Carrot Salad]], [[endotoxin]], [[Estrogen]], [[Fruit]], [[mangoes]], [[Orange Juice]], [[Polyunsaturated Fats]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Sugar]], [[Thyroid]]
+- Links to: [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud]], [[bioflavonoids]], [[Carrot Salad]], [[Endotoxin]], [[Estrogen]], [[fruit]], [[mangoes]], [[Orange Juice]], [[Polyunsaturated Fats]], [[PUFA]], [[Serotonin]], [[Sugar]], [[Thyroid]]
 - Linked from: [[Cherries]]
 
 ### Watermelon (out:8 in:5)
-- Links to: [[carotenoids]], [[fructose]], [[Grapes]], [[Liver]], [[lycopene]], [[Orange Juice]], [[Sugar]], [[Thyroid]]
+- Links to: [[carotenoids]], [[Fructose]], [[Grapes]], [[Liver]], [[lycopene]], [[orange-juice]], [[Sugar]], [[Thyroid]]
 - Linked from: [[Cherries]], [[Dates]], [[Grapes]], [[Mango]], [[Papaya]]
+
+### Eggs — Research Brief (out:0 in:0)
+
+### Fructose — Research Brief (out:0 in:0)
+
+### Gelatin — Research Brief (out:0 in:0)
+
+### Liver (Beef/Organ Meat) — Research Brief (out:0 in:0)
+
+### Starch — Research Brief (out:0 in:0)
+
+### Sucrose — Research Brief (out:0 in:0)
 
 ## substances/hormones
 
-### Thyroid (out:26 in:168)
-- Mentions: 1520
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2013-09-20-ask-the-herb-doctor-ask-the-herb-doctor-learned-helplessness-nervous-system-and-thyroid-questionaire]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[Aging]], [[Broda Barnes]], [[carbohydrate]], [[carbon dioxide]], [[Cortisol]], [[endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[learned helplessness]], [[Magnesium]], [[Metabolism]], [[nitric oxide]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[T3]], [[Thyroid Supplement]]
-- Linked from: [[Activated Charcoal]], [[Adrenaline]], [[age pigment]], [[Aging]], [[Albumin]], [[Alcohol]], [[Alzheimer's Disease]], [[Antibiotic]], [[antioxidant]], [[Anxiety]], [[aspirin]], [[authoritarianism]], [[B Vitamins]], [[Bag Breathing]], [[Baking Soda]], [[Bamboo Shoots]], [[Banana]], [[Beans]], [[Beef]], [[Beer]], [[Berries]], [[bioenergetics]], [[Bone Broth]], [[Borax]], [[breast cancer]], [[Broccoli]], [[Broda Barnes]], [[Butter]], [[Caffeine]], [[Calcium]], [[Cancer]], [[carbon dioxide]], [[Carrot Salad]], [[Cascara Sagrada]], [[Chicken]], [[Chocolate]], [[Cholesterol]], [[circulation]], [[Coconut Oil]], [[Coffee]], [[consciousness]], [[Copper]], [[Cortisol]], [[Cream]], [[Cyproheptadine]], [[degenerative diseases]], [[dementia]], [[Depression]], [[detoxification]], [[DHEA]], [[Diabetes]], [[Digestion]], [[Edema]], [[endotoxin]], [[energy]], [[entropy]], [[estradiol]], [[Estrogen]], [[evolution]], [[exosomes]], [[Fatigue]], [[Fatty Acids]], [[fibrosis]], [[fish]], [[Fish Oil]], [[Free Fatty Acids]], [[free radicals]], [[genetic determinism]], [[genetics]], [[Ghee]], [[Glucose]], [[Glutamate]], [[grains]], [[Grapes]], [[Guava]], [[Heart Disease]], [[Hypertension]], [[Hypothyroidism]], [[Ice Cream]], [[Immune System]], [[Inflammation]], [[Insulin]], [[Iodine]], [[Iron]], [[Juice]], [[Kale]], [[Lactic Acid]], [[Lamb]], [[Lard]], [[learned helplessness]], [[Linoleic Acid]], [[linus pauling]], [[Lipid Peroxidation]], [[Liver]], [[longevity]], [[LSD]], [[Magnesium]], [[Mango]], [[Meat]], [[menopause]], [[Metabolism]], [[Milk]], [[Mushrooms]], [[Niacinamide]], [[nitric oxide]], [[nutrition]], [[Nuts]], [[Oats]], [[Obesity]], [[Orange Juice]], [[Oranges]], [[Osteoporosis]], [[Oxidation]], [[oxidative metabolism]], [[Oysters]], [[Papaya]], [[parathyroid hormone]], [[ph]], [[Phosphate]], [[Pork]], [[pregnancy]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[regeneration]], [[salt]], [[Saturated Fat]], [[Seed Oils]], [[Seeds]], [[Selenium]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[Sodium]], [[Spinach]], [[starch]], [[stem cells]], [[Stress]], [[Sugar]], [[T3]], [[Tea]], [[Testosterone]], [[Thyroid Hormone]], [[toxins]], [[Tryptophan]], [[tumor]], [[Unsaturated Fats]], [[Vaccine]], [[vegetables]], [[vernadsky]], [[Vitamin A]], [[Vitamin B1]], [[Vitamin B12]], [[Vitamin B6]], [[Vitamin C]], [[Vitamin D]], [[Vitamin E]], [[Warburg Effect]], [[water]], [[Watermelon]], [[White Rice]], [[william blake]], [[Wine]]
+### Thyroid (out:33 in:106)
+- Links to: [[2011-02-22-eastwest-healing-eastwest-healing-the-thyroid]], [[2019-06-01-other-jodellefit-jodellefit-cortisol-low-testosterone]], [[adrenaline]], [[Aromatase]], [[Broda Barnes]], [[Carbon Dioxide]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[denckla]], [[DHEA]], [[Estrogen]], [[goitrogens]], [[hashimotos]], [[Hypothyroidism]], [[Lactic Acid]], [[lipofuscin]], [[Liver]], [[Oranges]], [[otto-warburg]], [[oxidative-metabolism]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[PUFA]], [[reverse-t3]], [[selenium]], [[Serotonin]], [[thyroid-misconceptions]], [[thyroid-therapies-confusion-and-fraud]], [[TSH]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]], [[Vitamin A]]
+- Linked from: [[Activated Charcoal]], [[Age Pigment]], [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Bag Breathing]], [[Baking Soda]], [[Bamboo Shoots]], [[Beans]], [[Beef]], [[Berries]], [[Beverages Ranked]], [[Bone Broth]], [[Borax]], [[Broccoli]], [[Broda Barnes]], [[Butter]], [[Calcium]], [[Carbohydrate Sources Ranked]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cascara Sagrada]], [[Cheese]], [[Chicken]], [[Cholesterol]], [[Coffee]], [[Copper]], [[Cortisol]], [[Cream]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[Fish Oil]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Ghee]], [[Glucose]], [[Glycine]], [[Grapes]], [[Guava]], [[Histamine]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Iodine]], [[Iron]], [[Kale]], [[Lactic Acid]], [[Lamb]], [[Lard]], [[Learned Helplessness]], [[Linoleic Acid]], [[Liver]], [[Magnesium]], [[Mango]], [[Mead Acid]], [[Melatonin]], [[Milk]], [[Mushrooms]], [[Niacinamide]], [[Nuts]], [[Oats]], [[Oranges]], [[Oysters]], [[Papaya]], [[Phosphate]], [[Pork]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Protein Sources Ranked]], [[Randle Cycle]], [[Salt]], [[Seed Oils]], [[Seeds]], [[Serotonin]], [[Shellfish]], [[Shrimp]], [[Sleep]], [[Sleep Restoration]], [[Spinach]], [[Starch]], [[Sucrose]], [[Temperature and Pulse Tracking]], [[Testosterone]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Tryptophan]], [[TSH]], [[Vegetables Ranked]], [[Vitamin A]], [[Vitamin B12]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[Watermelon]], [[White Rice]], [[Wine]], [[Xenoestrogens]]
 
-### Estrogen (out:35 in:128)
-- Mentions: 3177
-- Links to: [[2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-04-20-ask-the-herb-doctor-ask-the-herb-doctor-hormone-replacement-therapy]], [[2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2015-10-16-ask-the-herb-doctor-ask-the-herb-doctor-current-trends-on-nitric-oxide]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2017-06-16-ask-the-herb-doctor-ask-the-herb-doctor-language-and-criticism-estrogen-part-1]], [[2017-07-21-ask-the-herb-doctor-ask-the-herb-doctor-language-and-criticism-estrogen-part-2]], [[2018-05-18-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-2]], [[2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses]], [[2019-04-19-ask-the-herb-doctor-ask-the-herb-doctor-particles]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[2025-11-28-ask-the-herb-doctor-lipofuscin]], [[2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Aging]], [[aromatase]], [[aspirin]], [[Cancer]], [[DHEA]], [[glycolysis]], [[Inflammation]], [[Lactic Acid]], [[Liver]], [[Otto Warburg]], [[oxidative metabolism]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Serotonin]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Aging]], [[Albumin]], [[Alcohol]], [[Alzheimer's Disease]], [[anti-inflammatory]], [[Antibiotic]], [[Anxiety]], [[aspirin]], [[Avocado]], [[Bag Breathing]], [[Bamboo Shoots]], [[Beans]], [[Beer]], [[Berries]], [[blood sugar]], [[Borax]], [[breast cancer]], [[Broda Barnes]], [[Calcium]], [[Cancer]], [[Carrot Salad]], [[cell division]], [[Cherries]], [[Cholesterol]], [[circulation]], [[Coffee]], [[Cream]], [[Cyproheptadine]], [[degenerative diseases]], [[dementia]], [[Depression]], [[detoxification]], [[DHEA]], [[Digestion]], [[Edema]], [[endotoxin]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[estradiol]], [[exosomes]], [[fibrosis]], [[fish]], [[Gelatin]], [[genetics]], [[Glucose]], [[glycolysis]], [[grains]], [[Grapefruit]], [[Grapes]], [[growth]], [[Guava]], [[Hans Selye]], [[Heart Disease]], [[hyperventilation]], [[Hypothyroidism]], [[Immune System]], [[Inflammation]], [[Iodine]], [[Iron]], [[Juice]], [[Kale]], [[lactic acid production]], [[Lipid Peroxidation]], [[Liver]], [[longevity]], [[LSD]], [[Magnesium]], [[Mango]], [[menopause]], [[metabolic rate]], [[Milk]], [[mitochondrial respiration]], [[Mushrooms]], [[Niacin]], [[Niacinamide]], [[nitric oxide]], [[Nuts]], [[Oats]], [[Obesity]], [[Oranges]], [[Osteoporosis]], [[Otto Warburg]], [[Oxidation]], [[oxidative metabolism]], [[oxidative stress]], [[oxygen consumption]], [[Oysters]], [[Papaya]], [[parathyroid hormone]], [[Phosphate]], [[pregnancy]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[regeneration]], [[respiration]], [[salt]], [[Seeds]], [[Serotonin]], [[Shellfish]], [[Soy]], [[Spinach]], [[starch]], [[stem cells]], [[Stress]], [[T3]], [[Tea]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Thyroid Supplement]], [[toxins]], [[Tryptophan]], [[Vaccine]], [[vegetables]], [[Vitamin A]], [[Vitamin B6]], [[Vitamin D]], [[Vitamin E]], [[Warburg Effect]], [[White Rice]], [[Whole Wheat]], [[Wine]], [[Yogurt]]
+### Estrogen (out:30 in:88)
+- Links to: [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2017-06-16-ask-the-herb-doctor-language-and-criticism-estrogen-part-1]], [[aging-estrogen-and-progesterone]], [[Aromatase]], [[Aspirin]], [[cancer]], [[Carbon Dioxide]], [[Collagen]], [[comparison-of-progesterone-and-estrogen]], [[Cortisol]], [[energy-entropy-and-estrogens-in-aging]], [[estrogen-and-brain-aging-in-men-and-women]], [[estrogen-progesterone-and-cancer-conflicts-of-interest]], [[fibrosis]], [[Histamine]], [[Hypothyroidism]], [[Lactic Acid]], [[lipofuscin]], [[nitric-oxide]], [[oxidative-metabolism]], [[Progesterone]], [[Prolactin]], [[PUFA]], [[Serotonin]], [[the-dire-effects-of-estrogen-pollution]], [[Thyroid]], [[tissue-bound-estrogen-in-aging]], [[Vitamin E]], [[warburg-effect]], [[Xenoestrogens]]
+- Linked from: [[Age Pigment]], [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Avocado]], [[Bag Breathing]], [[Bamboo Shoots]], [[Beans]], [[Berries]], [[Beverages Ranked]], [[Borax]], [[Broda Barnes]], [[Butter]], [[Calcium]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cheese]], [[Cherries]], [[Cholesterol]], [[Coffee]], [[Copper]], [[Cortisol]], [[Cream]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Estrogen Detox]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Grapefruit]], [[Grapes]], [[Guava]], [[Histamine]], [[Hypothyroidism]], [[Insulin]], [[Intermittent Fasting]], [[Iodine]], [[Iron]], [[Kale]], [[Learned Helplessness]], [[Linoleic Acid]], [[Liver]], [[Mango]], [[Mead Acid]], [[Melatonin]], [[Milk]], [[Mushrooms]], [[Niacinamide]], [[Nuts]], [[Oats]], [[Oranges]], [[Oysters]], [[Papaya]], [[Phosphate]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Randle Cycle]], [[Salt]], [[Seeds]], [[Serotonin]], [[Shellfish]], [[Sleep]], [[Sleep Restoration]], [[Soy]], [[Spinach]], [[Starch]], [[Sucrose]], [[Testosterone]], [[The Anti-Stress Diet]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vegetables Ranked]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[White Rice]], [[Whole Wheat]], [[Wine]], [[Xenoestrogens]], [[Yogurt]]
 
-### Progesterone (out:29 in:111)
-- Mentions: 2949
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2011-03-18-ask-the-herb-doctor-ask-the-herb-doctor-fukujima-i]], [[2012-01-22-politics-and-science-politics-science-progesterone-part-1]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2013-03-15-ask-the-herb-doctor-ask-the-herb-doctor-palpitations-and-cardiac-events]], [[2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2015-10-16-ask-the-herb-doctor-ask-the-herb-doctor-current-trends-on-nitric-oxide]], [[2016-03-18-ask-the-herb-doctor-ask-the-herb-doctor-allergy]], [[2017-01-20-ask-the-herb-doctor-ask-the-herb-doctor-the-precautionary-principle-part-1]], [[2018-01-19-ask-the-herb-doctor-ask-the-herb-doctor-female-hormones-progesterone]], [[2018-03-16-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1]], [[2018-05-18-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-2]], [[2018-06-15-ask-the-herb-doctor-ask-the-herb-doctor-positive-thinking-sleep-and-repair]], [[2019-04-19-ask-the-herb-doctor-ask-the-herb-doctor-particles]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation]], [[Cancer]], [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Estrogen]], [[Inflammation]], [[Pregnenolone]], [[Stress]], [[Testosterone]], [[Thyroid]]
-- Linked from: [[Activated Charcoal]], [[Aging]], [[Alcohol]], [[Alzheimer's Disease]], [[anti-inflammatory]], [[Antibiotic]], [[antioxidant]], [[Anxiety]], [[aspirin]], [[atp production]], [[authoritarianism]], [[B Vitamins]], [[Bag Breathing]], [[Bamboo Shoots]], [[Borax]], [[breast cancer]], [[Broccoli]], [[Broda Barnes]], [[Calcium]], [[Cancer]], [[Carrot Salad]], [[cell division]], [[Cherries]], [[Chocolate]], [[Cholesterol]], [[circulation]], [[Coffee]], [[consciousness]], [[Cortisol]], [[Cyproheptadine]], [[degenerative diseases]], [[dementia]], [[Depression]], [[detoxification]], [[DHEA]], [[Diabetes]], [[Digestion]], [[Edema]], [[endotoxin]], [[energy]], [[energy metabolism]], [[energy production]], [[entropy]], [[estradiol]], [[Estrogen]], [[exosomes]], [[fibrosis]], [[fish]], [[genetic determinism]], [[genetics]], [[glycolysis]], [[Grapefruit]], [[growth]], [[Hans Selye]], [[Heart Disease]], [[hyperventilation]], [[Ice Cream]], [[Immune System]], [[Inflammation]], [[Iron]], [[Lactic Acid]], [[lactic acid production]], [[learned helplessness]], [[Lipid Peroxidation]], [[longevity]], [[Magnesium]], [[Mango]], [[menopause]], [[metabolic rate]], [[mitochondrial respiration]], [[Mushrooms]], [[Niacinamide]], [[nutrition]], [[Oats]], [[Obesity]], [[Osteoporosis]], [[Oxidation]], [[oxidative metabolism]], [[oxidative stress]], [[oxygen consumption]], [[parathyroid hormone]], [[pregnancy]], [[Pregnenolone]], [[Progest-E]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[regeneration]], [[Seed Oils]], [[Selenium]], [[Serotonin]], [[Shrimp]], [[Spinach]], [[stem cells]], [[Stress]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Thyroid Supplement]], [[toxins]], [[Tryptophan]], [[tumor]], [[Vitamin A]], [[Vitamin B6]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[Warburg Effect]], [[william blake]], [[Wine]]
+### Progesterone (out:31 in:69)
+- Links to: [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2012-01-22-politics-science-progesterone-part-1]], [[aging-estrogen-and-progesterone]], [[allopregnanolone]], [[Aromatase]], [[Aspirin]], [[Cholesterol]], [[Coconut Oil]], [[comparison-of-progesterone-and-estrogen]], [[corpus-luteum]], [[Cortisol]], [[Estrogen]], [[estrogen-and-brain-aging-in-men-and-women]], [[gaba-receptor]], [[hans-selye]], [[katharina-dalton]], [[medroxyprogesterone-acetate]], [[nf-kappab]], [[origins-of-progesterone-therapy]], [[Pregnenolone]], [[preventing-and-treating-cancer-with-progesterone]], [[Progest-E]], [[progesterone-summaries]], [[Prolactin]], [[PUFA]], [[szent-gyorgyi]], [[the-progesterone-deceptions]], [[thymus]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]]
+- Linked from: [[Activated Charcoal]], [[Age Pigment]], [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Bag Breathing]], [[Bamboo Shoots]], [[Beverages Ranked]], [[Borax]], [[Broccoli]], [[Calcium]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cherries]], [[Chocolate]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Copper]], [[Cortisol]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[Estrogen Detox]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glycine]], [[Grapefruit]], [[Histamine]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Ice Cream]], [[Lactic Acid]], [[Learned Helplessness]], [[Linoleic Acid]], [[Liver]], [[Magnesium]], [[Mango]], [[Mead Acid]], [[Melatonin]], [[Milk]], [[Mushrooms]], [[Niacinamide]], [[Oats]], [[Pregnenolone]], [[Progest-E]], [[Prolactin]], [[Salt]], [[Seed Oils]], [[Serotonin]], [[Shrimp]], [[Sleep]], [[Sleep Restoration]], [[Spinach]], [[Sucrose]], [[Temperature and Pulse Tracking]], [[Testosterone]], [[The Peatmaxxing Cut]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]], [[Wine]], [[Xenoestrogens]]
 
-### Cortisol (out:20 in:76)
-- Mentions: 895
-- Links to: [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[2019-04-27-jodellefit-jodellefit-stress-and-your-health]], [[Adrenaline]], [[aspirin]], [[Cancer]], [[Cholesterol]], [[DHEA]], [[Hans Selye]], [[Inflammation]], [[Metabolism]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]]
-- Linked from: [[Adrenaline]], [[Antibiotic]], [[Bag Breathing]], [[blood sugar]], [[calcification]], [[Cancer]], [[Carrot Salad]], [[Chocolate]], [[Cholesterol]], [[Cream]], [[Dates]], [[Depression]], [[detoxification]], [[DHEA]], [[Diabetes]], [[Digestion]], [[endotoxin]], [[endotoxin absorption]], [[energy metabolism]], [[estradiol]], [[exosomes]], [[Fatty Acids]], [[fish]], [[Fish Oil]], [[Free Fatty Acids]], [[Fruit]], [[Glucose]], [[glycolysis]], [[grains]], [[Guava]], [[Hans Selye]], [[Hypertension]], [[hyperventilation]], [[Ice Cream]], [[Insulin]], [[Juice]], [[Lamb]], [[learned helplessness]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Mango]], [[Meat]], [[metabolic rate]], [[Metabolism]], [[Mexican Coke]], [[Milk]], [[Nuts]], [[Obesity]], [[Orange Juice]], [[Oranges]], [[Phosphate]], [[Potassium]], [[Powdered Milk]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Randle Cycle]], [[Ray Peat Encyclopedia]], [[salt]], [[Serotonin]], [[Sodium]], [[Soy]], [[starch]], [[stem cells]], [[Stress]], [[Sugar]], [[Thyroid]], [[thyroid function]], [[Thyroid Supplement]], [[Unsaturated Fats]], [[Vaccine]], [[Vitamin C]], [[water]], [[White Rice]], [[Yogurt]]
+### Cortisol (out:35 in:62)
+- Links to: [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[adrenaline]], [[aging-estrogen-and-progesterone]], [[Aspirin]], [[Calcium]], [[Cholesterol]], [[CRH]], [[DHEA]], [[Endotoxin]], [[endotoxin-stress-depression]], [[Estrogen]], [[Fructose]], [[gluconeogenesis]], [[glycemia-starch-and-sugar-in-context]], [[growth hormone]], [[Histamine]], [[Hypothyroidism]], [[Insulin]], [[Milk]], [[nitric oxide]], [[Orange Juice]], [[Pregnenolone]], [[Progesterone]], [[progesterone-summaries-progesterone-supplementation-dosage-of-progesterone]], [[Prolactin]], [[PUFA]], [[ray-peat-email-exchanges-cortisol]], [[reverse T3]], [[Serotonin]], [[solving-some-of-the-problems-of-aging]], [[Sugar]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[Vitamin D]]
+- Linked from: [[Alcohol]], [[Aromatase]], [[Bag Breathing]], [[Broda Barnes]], [[Calcium]], [[Carrot Salad]], [[Chocolate]], [[Cholesterol]], [[Coffee]], [[Cream]], [[Dates]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Energy Restoration]], [[Estrogen]], [[Fish Oil]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Guava]], [[Histamine]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Iron]], [[Lamb]], [[Linoleic Acid]], [[Mango]], [[Melatonin]], [[Mexican Coke]], [[Milk]], [[Nuts]], [[Oranges]], [[Powdered Milk]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Randle Cycle]], [[Salt]], [[Serotonin]], [[Sleep]], [[Sleep Restoration]], [[Soy]], [[Starch]], [[Sucrose]], [[Testosterone]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vitamin A]], [[White Rice]], [[Yogurt]]
 
-### Serotonin (out:22 in:66)
-- Mentions: 595
-- Links to: [[2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii]], [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-serotonin-and-melatonin]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2018-05-18-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-2]], [[2018-09-21-ask-the-herb-doctor-ask-the-herb-doctor-evidence-based-medicine]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[Cortisol]], [[Depression]], [[Edema]], [[endotoxin]], [[Estrogen]], [[Gelatin]], [[Inflammation]], [[learned helplessness]], [[melatonin]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[Alcohol]], [[Amino Acids]], [[anti-inflammatory]], [[Antibiotic]], [[Apple]], [[Bag Breathing]], [[Banana]], [[Beans]], [[Beer]], [[Berries]], [[Bone Broth]], [[Calcium]], [[Cancer]], [[circulation]], [[consciousness]], [[Cortisol]], [[Cyproheptadine]], [[Dates]], [[degenerative diseases]], [[dementia]], [[Depression]], [[DHEA]], [[Digestion]], [[endotoxin]], [[endotoxin absorption]], [[energy production]], [[Estrogen]], [[fibrosis]], [[Gelatin]], [[Glucose]], [[Glutamate]], [[glycolysis]], [[Hans Selye]], [[hyperventilation]], [[Inflammation]], [[Juice]], [[Kale]], [[lactic acid production]], [[learned helplessness]], [[LSD]], [[Mango]], [[menopause]], [[metabolic rate]], [[Metabolism]], [[Mushrooms]], [[Niacin]], [[Niacinamide]], [[nutrition]], [[Osteoporosis]], [[oxygen consumption]], [[Oysters]], [[Phosphate]], [[Protein]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Stress]], [[Tea]], [[Testosterone]], [[Thyroid Supplement]], [[Tryptophan]], [[Vaccine]], [[Vitamin B6]], [[Vitamin D]], [[Vitamin K]], [[White Rice]], [[Whole Wheat]]
+### Serotonin (out:29 in:47)
+- Links to: [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[aging-estrogen-and-progesterone]], [[Aspirin]], [[Carbon Dioxide]], [[Cholesterol]], [[Coffee]], [[Cortisol]], [[Dopamine]], [[Endotoxin]], [[endotoxin-stress-depression]], [[Estrogen]], [[Fish Oil]], [[Gelatin]], [[glycemia-starch-and-sugar-in-context]], [[Histamine]], [[Hypothyroidism]], [[Lactic Acid]], [[Learned Helplessness]], [[Linoleic Acid]], [[Melatonin]], [[oxidative-metabolism]], [[Progesterone]], [[Prolactin]], [[serotonin-depression-and-aggression-the-problem-of-brain-energy]], [[serotonin-effects-in-disease-aging-and-inflammation]], [[Thyroid]], [[Tryptophan]], [[tryptophan-serotonin-and-aging]]
+- Linked from: [[Alcohol]], [[Apple]], [[Aromatase]], [[Aspirin]], [[Bag Breathing]], [[Banana]], [[Beans]], [[Berries]], [[Bone Broth]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Cortisol]], [[Dates]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[Gelatin]], [[Glucose]], [[Glycine]], [[Histamine]], [[Intermittent Fasting]], [[Kale]], [[Learned Helplessness]], [[Mango]], [[Melatonin]], [[Mushrooms]], [[Niacinamide]], [[Oysters]], [[Phosphate]], [[Prolactin]], [[Protein Sources Ranked]], [[Salt]], [[Shellfish]], [[Sleep]], [[Sleep Restoration]], [[Starch]], [[The Anti-Stress Diet]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vitamin E]], [[White Rice]], [[Whole Wheat]]
 
-### Adrenaline (out:21 in:35)
-- Mentions: 327
-- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Calcium]], [[Coconut Oil]], [[Cortisol]], [[Free Fatty Acids]], [[Glucose]], [[Heart Disease]], [[Hypoglycemia]], [[Inflammation]], [[Lipid Peroxidation]], [[Milk]], [[oxygen]], [[parathyroid hormone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Saturated Fat]], [[Stress]], [[thymus]], [[Thyroid]]
-- Linked from: [[Anxiety]], [[blood sugar]], [[Broda Barnes]], [[Caffeine]], [[calcification]], [[Cortisol]], [[Cream]], [[Dates]], [[detoxification]], [[DHEA]], [[Free Fatty Acids]], [[Fruit]], [[Glucose]], [[glycolysis]], [[Hypertension]], [[hyperventilation]], [[Ice Cream]], [[Juice]], [[Linoleic Acid]], [[Lipid Peroxidation]], [[Mango]], [[metabolic rate]], [[Mexican Coke]], [[Obesity]], [[Orange Juice]], [[Oranges]], [[Potassium]], [[Randle Cycle]], [[salt]], [[Sodium]], [[Soy]], [[Stress]], [[Sugar]], [[water]], [[Yogurt]]
+### Prolactin (out:51 in:21)
+- Links to: [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[2011-07-15-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk]], [[2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin]], [[2013-04-20-ask-the-herb-doctor-ask-the-herb-doctor-hormone-replacement-therapy]], [[2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2018-03-16-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1]], [[2018-06-15-ask-the-herb-doctor-ask-the-herb-doctor-positive-thinking-sleep-and-repair]], [[2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-ranging-questions]], [[2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development]], [[adrenaline]], [[allopregnenolone]], [[arachidonic acid]], [[bromocriptine]], [[Calcium]], [[Carbon Dioxide]], [[Cheese]], [[comparison-of-progesterone-and-estrogen]], [[Cortisol]], [[darkness-water-osteoporosis]], [[Dopamine]], [[energy-entropy-and-estrogens-in-aging]], [[Estrogen]], [[Free Fatty Acids]], [[generative-energy-64-life-energy-estrogen-fibrosis-calcification]], [[growth hormone]], [[Growth-hormone]], [[gynecomastia]], [[hypophysectomy]], [[Hypothyroidism]], [[Lactic Acid]], [[menopause-and-its-causes]], [[Milk]], [[multiple-sclerosis-and-other-hormone-related-brain-syndromes]], [[osteoporosis-aging-tissue-renewal-and-product-science]], [[otosclerosis]], [[pituitary]], [[Progesterone]], [[prolactinoma]], [[prostate-cancer]], [[PUFA]], [[Serotonin]], [[Thyroid]], [[TRH]], [[Vitamin A]], [[Vitamin B6]], [[Vitamin D — Research Brief]], [[vitamin-b6]]
+- Linked from: [[Calcium]], [[Cortisol]], [[Dopamine]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Linoleic Acid]], [[Melatonin]], [[Milk]], [[Phosphate]], [[Progesterone]], [[Salt]], [[Serotonin]], [[Sleep]], [[Testosterone]], [[Thyroid]], [[Tryptophan]], [[TSH]], [[Vitamin D]]
 
-### Pregnenolone (out:20 in:27)
-- Mentions: 511
-- Links to: [[2012-01-22-politics-and-science-politics-and-science-progesterone-part-1]], [[2012-01-29-politics-and-science-politics-and-science-progesterone-part-2]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone]], [[2014-06-20-ask-the-herb-doctor-ask-the-herb-doctor-vaccination-i]], [[2017-06-16-ask-the-herb-doctor-ask-the-herb-doctor-language-and-criticism-estrogen-part-1]], [[Aging]], [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Estrogen]], [[Hans Selye]], [[Hypothyroidism]], [[nitric oxide]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Testosterone]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[Alzheimer's Disease]], [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Diabetes]], [[Estrogen]], [[Hans Selye]], [[Heart Disease]], [[Inflammation]], [[longevity]], [[menopause]], [[metabolic rate]], [[Oats]], [[oxidative metabolism]], [[pregnancy]], [[Progest-E]], [[Progesterone]], [[Ray Peat Encyclopedia]], [[regeneration]], [[Shrimp]], [[Stress]], [[Testosterone]], [[Thyroid]], [[thyroid function]], [[Vitamin A]], [[Vitamin B6]], [[Vitamin D]]
+### DHEA (out:36 in:18)
+- Links to: [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-02-22-politics-and-science-politics-science-two-hour-fundraiser-ii]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2017-01-20-ask-the-herb-doctor-ask-the-herb-doctor-the-precautionary-principle-part-1]], [[2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2]], [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[2020-09-18-ask-the-herb-doctor-ask-the-herb-doctor-september-2020-kmud]], [[aldosterone]], [[Aromatase]], [[Aspirin]], [[brain-aging]], [[Cholesterol]], [[Cortisol]], [[dehydroepiandrosterone-sulfate]], [[energy-entropy-and-estrogens-in-aging]], [[Estrogen]], [[etiocholanolone]], [[failures-of-immunity]], [[glial-cells]], [[Hypothyroidism]], [[iso-androsterone]], [[moles-dhea-etc.]], [[prednisone]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[progesterone-pregnenolone-dhea-three-youth-associated-hormones]], [[ray-peat-patent-1986]], [[steroids-thyroid]], [[Testosterone]], [[thymus]], [[Thyroid]], [[Vitamin E]]
+- Linked from: [[Alcohol]], [[Aromatase]], [[Cholesterol]], [[Cortisol]], [[Free Fatty Acids]], [[Hypothyroidism]], [[Insulin]], [[Learned Helplessness]], [[Liver]], [[Magnesium]], [[Mead Acid]], [[Oats]], [[Pregnenolone]], [[Progest-E]], [[Shrimp]], [[Testosterone]], [[Thyroid]], [[Vitamin E]]
 
-### parathyroid hormone (out:12 in:21)
-- Mentions: 283
-- Links to: [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars]], [[calcification]], [[Calcium]], [[Estrogen]], [[Milk]], [[Osteoporosis]], [[Phosphate]], [[Progesterone]], [[Thyroid]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[Adrenaline]], [[Beef]], [[calcification]], [[Calcium]], [[Cheese]], [[Cream]], [[estradiol]], [[Heart Disease]], [[Hypertension]], [[Ice Cream]], [[Meat]], [[Mexican Coke]], [[Milk]], [[Osteoporosis]], [[Phosphate]], [[Powdered Milk]], [[Raw Milk]], [[Sodium]], [[Spinach]], [[Vitamin D]], [[Whole Wheat]]
+### Pregnenolone (out:29 in:24)
+- Links to: [[2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances]], [[2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone]], [[allopregnanolone]], [[Aromatase]], [[Aspirin]], [[brain-aging]], [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Endotoxin]], [[Estrogen]], [[Hypothyroidism]], [[lactic-acid-metabolism]], [[multiple-sclerosis-and-other-hormone-related-brain-syndromes]], [[oligodendrocytes]], [[p450scc]], [[pregnenolone-emails]], [[Progesterone]], [[progesterone-pregnenolone-dhea-three-youth-associated-hormones]], [[solving-some-of-the-problems-of-aging]], [[steroids-thyroid]], [[syntex]], [[Testosterone]], [[Thyroid]], [[Vitamin A]], [[Vitamin E]]
+- Linked from: [[Alcohol]], [[Aromatase]], [[Beverages Ranked]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Free Fatty Acids]], [[Fructose]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Insulin]], [[Magnesium]], [[Mead Acid]], [[Oats]], [[Progest-E]], [[Progesterone]], [[Shrimp]], [[Sucrose]], [[Testosterone]], [[Thyroid]], [[Vitamin A]]
 
-### Testosterone (out:13 in:19)
-- Mentions: 476
-- Links to: [[aromatase]], [[aspirin]], [[DHEA]], [[Estrogen]], [[Inflammation]], [[Metabolism]], [[Orange Juice]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Stress]], [[Thyroid]]
-- Linked from: [[aspirin]], [[Borax]], [[Carrot Salad]], [[Chocolate]], [[Cholesterol]], [[DHEA]], [[endotoxin]], [[estradiol]], [[Grapefruit]], [[Guava]], [[Mushrooms]], [[Oranges]], [[Oysters]], [[Pregnenolone]], [[Progesterone]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Shrimp]], [[Vitamin A]]
+### Dopamine (out:41 in:4)
+- Links to: [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress]], [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics]], [[2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1]], [[2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[2019-09-17-one-radio-network-one-radio-network-fascinating-insights-into-mr-thyroid]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[2019-10-15-one-radio-network-one-radio-network-plethora-of-wide-ranging-questions]], [[2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021]], [[allopregnenolone]], [[alpha-synuclein]], [[Aspirin]], [[aspirin-brain-and-cancer]], [[bromocriptine]], [[Carbon Dioxide]], [[Coffee]], [[Cortisol]], [[Estrogen]], [[Gelatin]], [[Hypothyroidism]], [[irons-dangers]], [[l-dopa]], [[Learned Helplessness]], [[meat-physiology-stress-and-degenerative-physiology]], [[Melatonin]], [[multiple-sclerosis-and-other-hormone-related-brain-syndromes]], [[nitric-oxide]], [[Pregnenolone]], [[Progesterone]], [[Prolactin]], [[Serotonin]], [[serotonin-depression-and-aggression-the-problem-of-brain-energy]], [[substantia-nigra]], [[Thyroid]], [[thyroid-insomnia-and-the-insanities-commonalities-in-disease]], [[Tryptophan]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]], [[tyrosine]], [[Vitamin E]]
+- Linked from: [[Oysters]], [[Prolactin]], [[Serotonin]], [[TSH]]
 
-### DHEA (out:9 in:18)
-- Mentions: 330
-- Links to: [[Adrenaline]], [[Cholesterol]], [[Cortisol]], [[Estrogen]], [[Pregnenolone]], [[Progesterone]], [[Serotonin]], [[Testosterone]], [[Thyroid]]
-- Linked from: [[Cholesterol]], [[Cortisol]], [[entropy]], [[Estrogen]], [[Heart Disease]], [[longevity]], [[metabolic rate]], [[Oats]], [[oxidative metabolism]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[regeneration]], [[Shrimp]], [[Testosterone]], [[Vitamin A]], [[Vitamin D]], [[william blake]]
+### Testosterone (out:25 in:18)
+- Links to: [[armour-thyroid]], [[Aromatase]], [[Aspirin]], [[benign-prostatic-hyperplasia]], [[brown-sequard]], [[Cholesterol]], [[cholesterol-longevity-intelligence-and-health]], [[Cortisol]], [[DHEA]], [[dihydrotestosterone]], [[Estrogen]], [[eugen-steinach]], [[heart-and-hormones]], [[Hypothyroidism]], [[luteinizing-hormone]], [[macdonald]], [[Pregnenolone]], [[Progesterone]], [[progesterone-pregnenolone-dhea-three-youth-associated-hormones]], [[Prolactin]], [[prostate-cancer]], [[sex-hormone-binding-globulin]], [[siiteri]], [[Thyroid]], [[Vitamin E]]
+- Linked from: [[Aromatase]], [[Borax]], [[Carrot Salad]], [[Chocolate]], [[Cholesterol]], [[Cortisol]], [[DHEA]], [[Endotoxin]], [[Grapefruit]], [[Guava]], [[Iron]], [[Mushrooms]], [[Oranges]], [[Oysters]], [[Pregnenolone]], [[Shellfish]], [[Shrimp]], [[Vitamin A]]
 
-### Insulin (out:17 in:7)
-- Mentions: 364
-- Links to: [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers]], [[2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-nerve-protection]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2020-02-19-butter-living-podcast-butter-living-podcast-fertility-and-pregnancy]], [[aspirin]], [[Cortisol]], [[Diabetes]], [[Free Fatty Acids]], [[fructose]], [[Glucose]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Sugar]], [[Thyroid]]
-- Linked from: [[blood sugar]], [[Diabetes]], [[Fruit]], [[Orange Juice]], [[Potassium]], [[Ray Peat Encyclopedia]], [[Sugar]]
+### Melatonin (out:33 in:9)
+- Links to: [[2011-04-15-ask-the-herb-doctor-ask-the-herb-doctor-fukushima-ii-serotonin]], [[2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin]], [[2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-and-stress]], [[2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats]], [[2013-04-20-ask-the-herb-doctor-ask-the-herb-doctor-hormone-replacement-therapy]], [[2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more]], [[2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation]], [[2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas]], [[acetylcholine]], [[adrenaline]], [[aging-eyes-infant-eyes-and-excitable-tissues]], [[Cortisol]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[Gelatin]], [[hibernation]], [[inflammation]], [[light]], [[nitric-oxide]], [[pineal-gland]], [[Progesterone]], [[Prolactin]], [[Randle Cycle]], [[seasonal-affective-disorder]], [[seizures]], [[Serotonin]], [[Starch]], [[thymus]], [[Thyroid]], [[thyroid-function]], [[Tryptophan]], [[using-sunlight-to-sustain-life]]
+- Linked from: [[Carbon Dioxide]], [[Cherries]], [[Dopamine]], [[Histamine]], [[Intermittent Fasting]], [[Serotonin]], [[Sleep]], [[Sleep Restoration]], [[Tryptophan]]
 
-### Prolactin (out:16 in:7)
-- Mentions: 294
-- Links to: [[2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone]], [[2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer]], [[2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-hormones-and-more]], [[2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[Aging]], [[aspirin]], [[breast cancer]], [[Cancer]], [[Cortisol]], [[Estrogen]], [[Inflammation]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Calcium]], [[Cancer]], [[Inflammation]], [[LSD]], [[Osteoporosis]], [[Phosphate]], [[Stress]]
-
-### Thyroid Hormone (out:5 in:17)
-- Mentions: 520
-- Links to: [[Broda Barnes]], [[Hypothyroidism]], [[Metabolism]], [[T3]], [[Thyroid]]
-- Linked from: [[absorption]], [[anti-inflammatory]], [[atp production]], [[Broccoli]], [[cell division]], [[circulation]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[growth]], [[hyperventilation]], [[Kale]], [[lactic acid production]], [[mitochondrial respiration]], [[oxidative stress]], [[oxygen consumption]], [[Thyroid Supplement]]
-
-### estradiol (out:18 in:3)
-- Mentions: 272
-- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars]], [[aromatase]], [[Calcium]], [[Cancer]], [[Cortisol]], [[Estrogen]], [[Inflammation]], [[Metabolism]], [[Milk]], [[parathyroid hormone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Testosterone]], [[Thyroid]], [[Vitamin E]], [[Vitamin K]]
-- Linked from: [[Alcohol]], [[Beer]], [[Wine]]
-
-### T3 (out:7 in:10)
-- Mentions: 664
-- Links to: [[Estrogen]], [[Hypothyroidism]], [[Metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[Broccoli]], [[Hypothyroidism]], [[Iodine]], [[Oysters]], [[Ray Peat Encyclopedia]], [[Shrimp]], [[Thyroid]], [[thyroid function]], [[Thyroid Hormone]], [[Thyroid Supplement]]
+### Insulin (out:29 in:6)
+- Links to: [[Aspirin]], [[beta-cells]], [[Calcium]], [[Cholesterol]], [[Coconut Oil]], [[Cortisol]], [[DHEA]], [[diabetes]], [[diabetes-scleroderma-oils-and-hormones]], [[Endotoxin]], [[Estrogen]], [[Fish Oil]], [[Free Fatty Acids]], [[Fructose]], [[glucagon]], [[Glucose]], [[glucose-and-sucrose-for-diabetes]], [[GLUT5]], [[glycemia-starch-and-sugar-in-context]], [[Hypothyroidism]], [[Linoleic Acid]], [[Magnesium]], [[Niacinamide]], [[Pregnenolone]], [[protein-kinase-c]], [[pyruvate-dehydrogenase]], [[Randle Cycle]], [[thiamine]], [[Thyroid]]
+- Linked from: [[Cortisol]], [[Fructose]], [[Intermittent Fasting]], [[Randle Cycle]], [[Starch]], [[Sucrose]]
 
 ## substances/minerals
 
-### Calcium (out:19 in:54)
-- Mentions: 1370
-- Links to: [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[carbon dioxide]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[Magnesium]], [[Metabolism]], [[Milk]], [[mitochondria]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[Progesterone]], [[Prolactin]], [[Serotonin]], [[Thyroid]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[absorption]], [[Adrenaline]], [[Alzheimer's Disease]], [[Antibiotic]], [[Anxiety]], [[Banana]], [[Beef]], [[Borax]], [[calcification]], [[Cheese]], [[Chocolate]], [[Cream]], [[detoxification]], [[estradiol]], [[Heart Disease]], [[Hypertension]], [[Ice Cream]], [[Kale]], [[Lamb]], [[longevity]], [[Magnesium]], [[Meat]], [[Mexican Coke]], [[Milk]], [[nutrition]], [[Nuts]], [[Oats]], [[Obesity]], [[Orange Juice]], [[Oranges]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[Potatoes]], [[Powdered Milk]], [[Protein]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[salt]], [[Seeds]], [[Shrimp]], [[Sodium]], [[Soy]], [[Spinach]], [[Tea]], [[Thyroid Supplement]], [[Tryptophan]], [[Vitamin D]], [[Vitamin K]], [[water]], [[White Rice]], [[Whole Wheat]], [[Wine]], [[Yogurt]]
+### Calcium (out:45 in:42)
+- Links to: [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[adele-davis]], [[Aspirin]], [[Baking Soda]], [[bisphosphonates]], [[calcium-and-disease-hypertension-organ-calcification-shock-vs-respiratory-energy]], [[calcium-carbonate]], [[calcium-citrate]], [[cancer]], [[Carbon Dioxide]], [[Cortisol]], [[david-mccarron]], [[dementia]], [[diabetes]], [[Estrogen]], [[fatty-acid-synthase]], [[fibrosis]], [[generative-energy-34]], [[generative-energy-36]], [[Histamine]], [[Hypothyroidism]], [[interleukin-6]], [[Lactic Acid]], [[Magnesium]], [[Milk]], [[milk-in-context-allergies-ecology-and-some-myths]], [[obesity]], [[Oranges]], [[osteoporosis]], [[oxidative-metabolism]], [[parathyroid-hormone]], [[parathyroid-hormone-pth]], [[Phosphate]], [[phosphate-activation-and-aging]], [[Progesterone]], [[Prolactin]], [[Serotonin]], [[Thyroid]], [[thyroid-function]], [[uncoupling-proteins]], [[Vitamin D]], [[Vitamin D — Research Brief]], [[Vitamin K]]
+- Linked from: [[Banana]], [[Beef]], [[Beverages Ranked]], [[Borax]], [[Broda Barnes]], [[Carbon Dioxide]], [[Cheese]], [[Chocolate]], [[Coffee]], [[Copper]], [[Cortisol]], [[Cream]], [[Endotoxin]], [[Ice Cream]], [[Insulin]], [[Iodine]], [[Iron]], [[Kale]], [[Lamb]], [[Magnesium]], [[Mexican Coke]], [[Milk]], [[Nuts]], [[Oats]], [[Oranges]], [[Phosphate]], [[Potatoes]], [[Powdered Milk]], [[Prolactin]], [[Raw Milk]], [[Salt]], [[Seeds]], [[Shrimp]], [[Soy]], [[Spinach]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[White Rice]], [[Whole Wheat]], [[Wine]], [[Yogurt]]
 
-### Iron (out:15 in:39)
-- Mentions: 405
-- Links to: [[2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021]], [[Aging]], [[aspirin]], [[Cancer]], [[Coffee]], [[Copper]], [[Estrogen]], [[Hypothyroidism]], [[Lipid Peroxidation]], [[Metabolism]], [[mitochondria]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[absorption]], [[age pigment]], [[Alcohol]], [[Alzheimer's Disease]], [[Bone Broth]], [[Cherries]], [[Chocolate]], [[Cocoa Butter]], [[Copper]], [[Dates]], [[energy production]], [[entropy]], [[free radicals]], [[Hans Selye]], [[lactic acid production]], [[Liver]], [[longevity]], [[Mexican Coke]], [[mitochondrial respiration]], [[nutrition]], [[Nuts]], [[Oats]], [[oxidative stress]], [[oxygen consumption]], [[Oysters]], [[Pork]], [[Ray Peat Encyclopedia]], [[Seeds]], [[Spinach]], [[Tea]], [[toxins]], [[vernadsky]], [[Vitamin A]], [[Vitamin C]], [[Vitamin E]], [[water]], [[White Rice]], [[Whole Wheat]], [[Wine]]
+### Magnesium (out:48 in:28)
+- Links to: [[#36：-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events]], [[2012-03-16-ask-the-herb-doctor-ask-the-herb-doctor-acidity-x-alkalinity]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2019-07-18-one-radio-network-one-radio-network-milk]], [[2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway]], [[adrenaline]], [[aldosterone]], [[anxiety]], [[Aspirin]], [[ATP]], [[Baking Soda]], [[caffeine]], [[Calcium]], [[calcium-and-disease-hypertension-organ-calcification-shock-vs-respiratory-energy]], [[Carbon Dioxide]], [[Chocolate]], [[Coffee]], [[darkness-water-osteoporosis]], [[DHEA]], [[Eggs]], [[Endotoxin]], [[epilepsy]], [[georgi-dinkov]], [[Histamine]], [[Hypothyroidism]], [[inflammation]], [[Lactic Acid]], [[magnesium-email]], [[Milk]], [[multiple-sclerosis-protein-fats-and-progesterone]], [[nitric-oxide]], [[orange-juice]], [[osteoporosis]], [[osteoporosis-harmful-calcification-and-nerve-muscle-malfunctions]], [[parathyroid-hormone]], [[potassium]], [[Pregnenolone]], [[Progesterone]], [[salicylic-acid]], [[seafood]], [[Sleep — Verbatim Research Brief]], [[sodium]], [[t3]], [[Thyroid]], [[Vitamin A]]
+- Linked from: [[Alcohol]], [[Aspirin]], [[Banana]], [[Borax]], [[Broccoli]], [[Broda Barnes]], [[Calcium]], [[Chocolate]], [[Cholesterol]], [[Cocoa Butter]], [[Coffee]], [[Copper]], [[Grapefruit]], [[Insulin]], [[Kale]], [[Milk]], [[Nuts]], [[Oats]], [[Papaya]], [[Phosphate]], [[Salt]], [[Seeds]], [[Spinach]], [[Temperature and Pulse Tracking]], [[Vitamin D]], [[Vitamin K]], [[White Rice]], [[Whole Wheat]]
 
-### Magnesium (out:10 in:38)
-- Mentions: 508
-- Links to: [[2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-april-2016]], [[2019-07-18-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar]], [[Calcium]], [[carbon dioxide]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[Progesterone]], [[Stress]], [[Thyroid]]
-- Linked from: [[Anxiety]], [[atp production]], [[Banana]], [[Borax]], [[Broccoli]], [[Caffeine]], [[calcification]], [[Calcium]], [[Chocolate]], [[Cocoa Butter]], [[Coffee]], [[degenerative diseases]], [[Edema]], [[Fruit]], [[Grapefruit]], [[Heart Disease]], [[Kale]], [[longevity]], [[nutrition]], [[Nuts]], [[Oats]], [[Orange Juice]], [[Papaya]], [[Phosphate]], [[Potassium]], [[pregnancy]], [[Ray Peat Encyclopedia]], [[salt]], [[Seeds]], [[Sodium]], [[Spinach]], [[Tea]], [[Thyroid]], [[tumor]], [[Vitamin K]], [[water]], [[White Rice]], [[Whole Wheat]]
+### Iron (out:43 in:23)
+- Links to: [[#43-body-temperature-inflammation-and-aging-copper-and-thyroid-mrna-vaccines-and-infertility]], [[#67-weaponized-art-and-language-iron-overload-ant-physiology-pth-lactic-acid-with-ray-peat]], [[2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud]], [[Age Pigment]], [[age-pigment-cause-and-effect-of-aging-and-stress]], [[Aromatase]], [[Aspirin]], [[bilirubin]], [[Calcium]], [[cancer]], [[Carbon Dioxide]], [[ceruloplasmin]], [[Coffee]], [[Copper]], [[Cortisol]], [[cytochrome-c-oxidase]], [[Estrogen]], [[ferritin]], [[ferrous-sulfate]], [[Free Fatty Acids]], [[heart-disease]], [[heme-oxygenase]], [[hepcidin]], [[Hypothyroidism]], [[iron-cumulative-danger]], [[irons-dangers]], [[Lactic Acid]], [[lipid-peroxidation]], [[lipofuscin]], [[Milk]], [[mitochondria]], [[Niacinamide]], [[Oranges]], [[parathyroid-hormone]], [[prostaglandins]], [[PUFA]], [[selenium]], [[Testosterone]], [[Thyroid]], [[transferrin]], [[Vitamin D]], [[Vitamin E]], [[vitamin-c]]
+- Linked from: [[Age Pigment]], [[Alcohol]], [[Bone Broth]], [[Cherries]], [[Chocolate]], [[Cocoa Butter]], [[Coffee]], [[Copper]], [[Dates]], [[Eggs]], [[Liver]], [[Mexican Coke]], [[Nuts]], [[Oats]], [[Oysters]], [[Phosphate]], [[Pork]], [[Seeds]], [[Spinach]], [[Vitamin E]], [[White Rice]], [[Whole Wheat]], [[Wine]]
 
-### Phosphate (out:21 in:18)
-- Mentions: 313
-- Links to: [[2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers]], [[2020-07-17-jodellefit-jodellefit-insulin-resistance-vegans-and-iron-overload]], [[Calcium]], [[carbon dioxide]], [[Cheese]], [[Cortisol]], [[Estrogen]], [[Hypothyroidism]], [[Inflammation]], [[Lactic Acid]], [[Magnesium]], [[Metabolism]], [[Milk]], [[Osteoporosis]], [[parathyroid hormone]], [[Prolactin]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[Beef]], [[calcification]], [[Calcium]], [[Cheese]], [[Cream]], [[Lamb]], [[Meat]], [[Mexican Coke]], [[Oats]], [[Osteoporosis]], [[parathyroid hormone]], [[Powdered Milk]], [[Ray Peat Encyclopedia]], [[Spinach]], [[Vitamin D]], [[White Rice]], [[Whole Wheat]], [[Yogurt]]
+### Phosphate (out:48 in:14)
+- Links to: [[1-25-dihydroxycholecalciferol]], [[2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics]], [[2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-vitamin-d]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2019-12-17-one-radio-network-one-radio-network-top-contrarian-on-health]], [[2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud]], [[acetazolamide]], [[Aspirin]], [[Calcium]], [[calcium-and-disease-hypertension-organ-calcification-shock-vs-respiratory-energy]], [[calcium-phosphate-authoritarianism-eugenics-cia-spymaster-allen-dulles-with-ray-peat-ge-34]], [[calcium-phosphate-crystals]], [[cancer]], [[Carbon Dioxide]], [[Estrogen]], [[fibroblast-growth-factor-23]], [[Fructose]], [[glomerulonephritis]], [[hyperphosphatemia]], [[interleukin-6]], [[Iron]], [[Lactic Acid]], [[Magnesium]], [[meat-organ-meat]], [[Milk]], [[Niacinamide]], [[Oranges]], [[osteopontin]], [[osteoporosis]], [[parathyroid-hormone]], [[parathyroid-hormone-pth]], [[phosphate-activation-and-aging]], [[phosphate-food-additives]], [[phosphoric-acid]], [[Prolactin]], [[protein-kinase-b]], [[PUFA]], [[Salt]], [[Serotonin]], [[stress]], [[Thyroid]], [[uremic-toxins]], [[Vitamin D]], [[Vitamin D — Research Brief]], [[Vitamin K]], [[william-brown-experiment]]
+- Linked from: [[Beef]], [[Calcium]], [[Cream]], [[Lamb]], [[Learned Helplessness]], [[Mexican Coke]], [[Oats]], [[Powdered Milk]], [[Salt]], [[Spinach]], [[Vitamin D]], [[White Rice]], [[Whole Wheat]], [[Yogurt]]
 
-### Potassium (out:16 in:16)
-- Mentions: 241
-- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[2009-10-01-ask-the-herb-doctor-ask-the-herb-doctor-food-additives]], [[2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers]], [[2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials]], [[Adrenaline]], [[Cortisol]], [[endotoxin]], [[Fruit]], [[Insulin]], [[Magnesium]], [[Metabolism]], [[Orange Juice]], [[Sodium]], [[starch]], [[Sugar]]
-- Linked from: [[Banana]], [[Dates]], [[Edema]], [[Fruit]], [[Gilbert Ling]], [[Grapefruit]], [[Hypertension]], [[Juice]], [[Mango]], [[Orange Juice]], [[Papaya]], [[Ray Peat Encyclopedia]], [[salt]], [[Sodium]], [[Vitamin C]], [[water]]
+### Iodine (out:37 in:9)
+- Links to: [["Diet General"]], [["diet-general"]], [["Endemic goiter in Austria. Is iodine deficiency the primary cause of goiter?"]], [["Iodine Injections"]], [["Iodine"]], [["Natural Estrogens"]], [["The effects on the thyroid gland of soybeans administered experimentally in healthy subjects"]], [["Thyroid Therapies, Confusion and Fraud"]], [["Thyroid: Misconceptions"]], [[alpha-iodohexadecanal]], [[Calcium]], [[david-brownstein]], [[deiodinase]], [[desiccated-thyroid-usp]], [[Estrogen]], [[goiter-belt]], [[guy-abraham]], [[hashimotos]], [[Hypothyroidism]], [[iodide]], [[iodinated-casein]], [[iodized-salt]], [[iodolactones]], [[iodolactones-iodoaldehydes]], [[kelp]], [[lugols-solution]], [[Oysters]], [[protein-bound-iodine-test]], [[PUFA]], [[Salt]], [[selenium]], [[Soy]], [[Thyroid]], [[thyroid-therapies-confusion-and-fraud]], [[TSH]], [[Vitamin A]], [[wolff-chaikoff-effect]]
+- Linked from: [[Borax]], [[Broccoli]], [[Hypothyroid Recovery]], [[Kale]], [[Oysters]], [[Salt]], [[Shellfish]], [[Shrimp]], [[Soy]]
 
-### Sodium (out:13 in:15)
-- Mentions: 479
-- Links to: [[Adrenaline]], [[aldosterone]], [[Calcium]], [[Cortisol]], [[Edema]], [[Hypothyroidism]], [[Inflammation]], [[Magnesium]], [[Metabolism]], [[parathyroid hormone]], [[Potassium]], [[Stress]], [[Thyroid]]
-- Linked from: [[Anxiety]], [[Baking Soda]], [[Banana]], [[Cheese]], [[Edema]], [[Gilbert Ling]], [[Hypertension]], [[Juice]], [[nutrition]], [[Orange Juice]], [[Potassium]], [[Potatoes]], [[Ray Peat Encyclopedia]], [[salt]], [[water]]
+### Salt (out:35 in:8)
+- Links to: [[albumin]], [[aldosterone]], [[angiotensin]], [[Calcium]], [[Cortisol]], [[email-on-salt]], [[email-on-sodium]], [[Estrogen]], [[Fructose]], [[hans-selye]], [[hypertension]], [[Hypothyroidism]], [[Iodine]], [[Magnesium]], [[PAI-1]], [[parathyroid-hormone]], [[Phosphate]], [[preeclampsia]], [[Progesterone]], [[Prolactin]], [[renin]], [[salt-energy-metabolic-rate-and-longevity]], [[Serotonin]], [[serum-osmolarity]], [[sharks-salmon-and-osmotic-therapies]], [[Sleep]], [[sodium-potassium-atpase]], [[the-edema-of-stress]], [[Thyroid]], [[Tom-Brewer]], [[tryptophan-serotonin-and-aging]], [[VEGF]], [[Walter-Kempner]], [[water-swelling-tension-pain-fatigue-aging]], [[when-energy-fails-edema-heart-failure-hypertension-sarcopenia-etc]]
+- Linked from: [[Free Fatty Acids]], [[Iodine]], [[Phosphate]], [[Potatoes]], [[Sleep]], [[Sleep Restoration]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]]
 
-### Selenium (out:12 in:13)
-- Mentions: 76
-- Links to: [[brazil nuts]], [[Cancer]], [[Copper]], [[deiodinase]], [[Eggs]], [[Hypothyroidism]], [[mercury]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[seafood]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Copper]], [[detoxification]], [[entropy]], [[free radicals]], [[Iodine]], [[nutrition]], [[Nuts]], [[Oysters]], [[Ray Peat Encyclopedia]], [[Shellfish]], [[Shrimp]], [[T3]], [[thyroid function]]
-
-### salt (out:21 in:0)
-- Mentions: 275
-- Links to: [[Adrenaline]], [[aldosterone]], [[Calcium]], [[carbon dioxide]], [[Cheese]], [[Cortisol]], [[Eggs]], [[Estrogen]], [[Fruit]], [[Hypothyroidism]], [[Iodine]], [[Lactic Acid]], [[Magnesium]], [[Milk]], [[Orange Juice]], [[Potassium]], [[Shellfish]], [[Sodium]], [[Sugar]], [[Thyroid]], [[water]]
-
-### Copper (out:11 in:9)
-- Mentions: 147
-- Links to: [[ceruloplasmin]], [[Chocolate]], [[Iron]], [[Liver]], [[mercury]], [[Metabolism]], [[Oysters]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[Thyroid]], [[zinc]]
-- Linked from: [[Beef]], [[Iodine]], [[Iron]], [[Liver]], [[Oysters]], [[Ray Peat Encyclopedia]], [[Selenium]], [[Shellfish]], [[Shrimp]]
-
-### Iodine (out:9 in:10)
-- Mentions: 170
-- Links to: [[2008-10-31-other-hope-for-health-hope-for-health-thyroid]], [[Copper]], [[Estrogen]], [[Hypothyroidism]], [[Metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Selenium]], [[T3]], [[Thyroid]]
-- Linked from: [[Borax]], [[Broccoli]], [[detoxification]], [[Kale]], [[Oysters]], [[Ray Peat Encyclopedia]], [[salt]], [[Shellfish]], [[Shrimp]], [[Soy]]
+### Copper (out:31 in:6)
+- Links to: [[adaptive-substance-creative-regeneration-mainstream-science-repression-and-creativity]], [[Age Pigment]], [[anemia-of-chronic-disease-and-leukemia]], [[Calcium]], [[ceruloplasmin]], [[copper-iud]], [[cytochrome-c-oxidase]], [[elastin]], [[Estrogen]], [[hepcidin]], [[Hypothyroidism]], [[Iron]], [[irons-dangers]], [[Liver]], [[Magnesium]], [[melanin]], [[mitonchondria-and-mortality]], [[multiple-sclerosis-and-other-hormone-related-brain-syndromes-1993]], [[osteoporosis-aging-tissue-renewal-and-product-science]], [[osteoporosis-harmful-calcification-and-nerve-muscle-malfunctions]], [[Progesterone]], [[PUFA]], [[substantia-nigra]], [[superoxide-dismutase]], [[the-edema-of-stress]], [[Thyroid]], [[tyrosinase]], [[Vitamin A]], [[vitiligo]], [[when-energy-fails-edema-heart-failure-hypertension-sarcopenia-etc]], [[wilsons-disease]]
+- Linked from: [[Beef]], [[Iron]], [[Liver]], [[Oysters]], [[Shellfish]], [[Shrimp]]
 
 ## substances/vitamins
 
-### Vitamin E (out:17 in:43)
-- Mentions: 506
-- Links to: [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2013-07-17-east-west-healing-east-west-healing-ray-peat-on-metabolism-cancer-exercise]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[Aging]], [[aspirin]], [[Coffee]], [[Estrogen]], [[Iron]], [[Lipid Peroxidation]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Thyroid]], [[Vitamin A]], [[Vitamin D]], [[Vitamin K]]
-- Linked from: [[Activated Charcoal]], [[age pigment]], [[Aging]], [[antioxidant]], [[aspirin]], [[Beef]], [[breast cancer]], [[Cancer]], [[Cortisol]], [[degenerative diseases]], [[dementia]], [[endotoxin]], [[energy]], [[entropy]], [[estradiol]], [[Estrogen]], [[fibrosis]], [[free radicals]], [[Heart Disease]], [[Inflammation]], [[Iron]], [[Lamb]], [[Lipid Peroxidation]], [[Liver]], [[longevity]], [[menopause]], [[Niacin]], [[nutrition]], [[pregnancy]], [[Progest-E]], [[Prolactin]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[Seed Oils]], [[Selenium]], [[Shrimp]], [[Tea]], [[tumor]], [[Vitamin A]], [[Vitamin C]], [[Vitamin K]]
+### Vitamin A (out:31 in:26)
+- Links to: [[beta-carotene]], [[blocking-tissue-destruction]], [[Carotene]], [[cholesterol-longevity-intelligence-and-health]], [[cod-liver-oil]], [[Cortisol]], [[Estrogen]], [[fats-and-degeneration]], [[halibut-liver-oil]], [[hormonal-imprinting]], [[Hypothyroidism]], [[iron-s-dangers]], [[keratinization]], [[leukoplakia]], [[Liver]], [[lysosomal-enzymes]], [[oils-in-context]], [[Pregnenolone]], [[Progesterone]], [[prostate-cancer]], [[PUFA]], [[repairing-immunodeficiencies]], [[retinoic-acid]], [[retinol]], [[retinyl-palmitate]], [[Testosterone]], [[Thyroid]], [[transthyretin]], [[tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism]], [[Vitamin E]], [[vitamin-a-toxicity]]
+- Linked from: [[Activated Charcoal]], [[Avocado]], [[Beef]], [[Butter]], [[Cheese]], [[Cholesterol]], [[Copper]], [[Cream]], [[Eggs]], [[Ghee]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Iodine]], [[Liver]], [[Magnesium]], [[Mango]], [[Milk]], [[Papaya]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Raw Milk]], [[Thyroid]], [[Vitamin B12]], [[Vitamin E]]
 
-### Vitamin A (out:18 in:31)
-- Mentions: 357
-- Links to: [[2008-09-11-politics-and-science-politics-and-science-september-2008]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2012-11-23-world-puja-world-puja-november-2012]], [[2019-05-21-one-radio-network-one-radio-network-may-2019]], [[aspirin]], [[Cancer]], [[Cholesterol]], [[DHEA]], [[Estrogen]], [[Iron]], [[Liver]], [[Pregnenolone]], [[Progesterone]], [[Testosterone]], [[Thyroid]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]]
-- Linked from: [[Activated Charcoal]], [[Avocado]], [[Beef]], [[Butter]], [[Cholesterol]], [[Cream]], [[detoxification]], [[fibrosis]], [[genetics]], [[Ghee]], [[Heart Disease]], [[Hypothyroidism]], [[Immune System]], [[Liver]], [[Mango]], [[nutrition]], [[Papaya]], [[Pregnenolone]], [[Progest-E]], [[Protein]], [[Raw Milk]], [[Ray Peat Encyclopedia]], [[regeneration]], [[stem cells]], [[T3]], [[Vaccine]], [[Vitamin B12]], [[Vitamin B6]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]]
-
-### Vitamin D (out:24 in:24)
-- Mentions: 753
-- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-july-2011]], [[2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2016]], [[2019-12-17-one-radio-network-one-radio-network-december-2019]], [[2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021]], [[Aging]], [[Calcium]], [[Cancer]], [[Cholesterol]], [[DHEA]], [[endotoxin]], [[Estrogen]], [[Lactic Acid]], [[Lipid Peroxidation]], [[Metabolism]], [[Milk]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[Pregnenolone]], [[Progesterone]], [[Serotonin]], [[Thyroid]], [[Vitamin A]], [[Vitamin K]]
-- Linked from: [[absorption]], [[Activated Charcoal]], [[authoritarianism]], [[Borax]], [[breast cancer]], [[calcification]], [[Calcium]], [[Cream]], [[genetics]], [[Heart Disease]], [[Hypertension]], [[Immune System]], [[nutrition]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[Ray Peat Encyclopedia]], [[Seed Oils]], [[Thyroid Supplement]], [[tumor]], [[Vaccine]], [[Vitamin A]], [[Vitamin E]], [[Vitamin K]]
-
-### Vitamin K (out:18 in:19)
-- Mentions: 204
-- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-july-2011]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-september-2012]], [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-january-2014]], [[aspirin]], [[Calcium]], [[carbon dioxide]], [[Inflammation]], [[Lactic Acid]], [[Magnesium]], [[Metabolism]], [[Osteoporosis]], [[Progesterone]], [[prostaglandins]], [[Serotonin]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]]
-- Linked from: [[Activated Charcoal]], [[Antibiotic]], [[aspirin]], [[Calcium]], [[Cascara Sagrada]], [[Cream]], [[estradiol]], [[Inflammation]], [[Kale]], [[Liver]], [[Osteoporosis]], [[parathyroid hormone]], [[Phosphate]], [[Ray Peat Encyclopedia]], [[Thyroid Supplement]], [[tumor]], [[Vitamin A]], [[Vitamin D]], [[Vitamin E]]
+### Vitamin K (out:37 in:18)
+- Links to: [[2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis]], [[2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-heart-failure-and-muscle-atrophy]], [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers]], [[2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud]], [[Aspirin]], [[aspirin-email]], [[bone-density-first-do-no-harm]], [[Calcium]], [[Carbon Dioxide]], [[Cholesterol]], [[coenzyme-q10]], [[Estrogen]], [[heart-and-hormones]], [[hypertension]], [[Kale]], [[Lactic Acid]], [[Liver]], [[Magnesium]], [[osteonectin]], [[osteoporosis]], [[osteoporosis-aging-tissue-renewal-and-product-science]], [[parathyroid-hormone]], [[phylloquinone]], [[Progesterone]], [[prostaglandin-e2]], [[protein-c]], [[protein-s]], [[sodium-bicarbonate]], [[Thyroid]], [[Vitamin E]], [[Vitamin K — Research Brief]], [[vitamin-k-email]], [[warfarin]]
+- Linked from: [[Activated Charcoal]], [[Aspirin]], [[Butter]], [[Calcium]], [[Cascara Sagrada]], [[Cheese]], [[Cream]], [[Eggs]], [[Endotoxin]], [[Kale]], [[Liver]], [[Milk]], [[Phosphate]], [[PUFA Depletion]], [[Sleep]], [[The Peatmaxxing Cut]], [[Vitamin D]], [[Vitamin E]]
 
 ### Niacinamide (out:15 in:15)
-- Links to: [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[aspirin]], [[B Vitamins]], [[Diabetes]], [[Estrogen]], [[Inflammation]], [[Metabolism]], [[nad]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Tryptophan]]
-- Linked from: [[aspirin]], [[atp production]], [[B Vitamins]], [[breast cancer]], [[degenerative diseases]], [[dementia]], [[endotoxin]], [[energy metabolism]], [[energy production]], [[lactic acid production]], [[menopause]], [[mitochondrial respiration]], [[tumor]], [[Vitamin B1]], [[Wine]]
+- Links to: [[2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal]], [[2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[Aspirin]], [[B vitamins]], [[diabetes]], [[Estrogen]], [[inflammation]], [[metabolism]], [[NAD]], [[Progesterone]], [[PUFA]], [[Serotonin]], [[Thyroid]], [[Tryptophan]]
+- Linked from: [[Aspirin]], [[Coconut Oil]], [[Coffee]], [[Free Fatty Acids]], [[Insulin]], [[Intermittent Fasting]], [[Iron]], [[Learned Helplessness]], [[Linoleic Acid]], [[Phosphate]], [[Randle Cycle]], [[Sleep Restoration]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Wine]]
 
-### Vitamin C (out:14 in:14)
-- Mentions: 187
-- Links to: [[2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide]], [[Collagen]], [[Cortisol]], [[Hypothyroidism]], [[Inflammation]], [[Iron]], [[Orange Juice]], [[oxalate]], [[Polyunsaturated Fats]], [[Potassium]], [[Stress]], [[Sugar]], [[Thyroid]], [[Vitamin E]]
-- Linked from: [[Ascorbic Acid]], [[Collagen]], [[Dates]], [[Grapefruit]], [[Guava]], [[Honey]], [[Juice]], [[linus pauling]], [[Mango]], [[Oranges]], [[Papaya]], [[Ray Peat Encyclopedia]], [[reductive stress]], [[water]]
-
-### Vitamin B1 (out:14 in:8)
-- Mentions: 44
-- Links to: [[Alcohol]], [[B Vitamins]], [[beriberi]], [[Glucose]], [[Hypothyroidism]], [[Lactic Acid]], [[Liver]], [[Metabolism]], [[Niacinamide]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Stress]], [[Sugar]], [[Thyroid]], [[Vitamin B2]]
-- Linked from: [[atp production]], [[B Vitamins]], [[energy metabolism]], [[energy production]], [[Lactic Acid]], [[mitochondrial respiration]], [[Ray Peat Encyclopedia]], [[regeneration]]
-
-### B Vitamins (out:13 in:6)
-- Mentions: 108
-- Links to: [[Eggs]], [[Lactic Acid]], [[Liver]], [[Metabolism]], [[Milk]], [[Niacinamide]], [[Progesterone]], [[Stress]], [[Thyroid]], [[Vitamin B1]], [[Vitamin B12]], [[Vitamin B2]], [[Vitamin B6]]
-- Linked from: [[Niacinamide]], [[Potatoes]], [[Ray Peat Encyclopedia]], [[Vitamin B1]], [[Vitamin B12]], [[Vitamin B6]]
-
-### Vitamin B6 (out:13 in:3)
-- Mentions: 66
-- Links to: [[B Vitamins]], [[Cholesterol]], [[Estrogen]], [[Liver]], [[neuropathy]], [[PMS]], [[Pregnenolone]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Thyroid]], [[Tryptophan]], [[Vitamin A]]
-- Linked from: [[B Vitamins]], [[pregnancy]], [[Ray Peat Encyclopedia]]
-
-### Niacin (out:9 in:3)
-- Mentions: 40
-- Links to: [[2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die]], [[2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity]], [[aspirin]], [[Estrogen]], [[Inflammation]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Serotonin]], [[Tryptophan]], [[Vitamin E]]
-- Linked from: [[Randle Cycle]], [[Ray Peat Encyclopedia]], [[Tryptophan]]
-
-### Vitamin B12 (out:11 in:1)
-- Links to: [[B Vitamins]], [[Eggs]], [[intestinal bacteria]], [[Liver]], [[methylation]], [[Milk]], [[nervous system]], [[pernicious anemia]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Thyroid]], [[Vitamin A]]
-- Linked from: [[B Vitamins]]
+### Vitamin B12 (out:11 in:0)
+- Links to: [[B vitamins]], [[Eggs]], [[intestinal bacteria]], [[Liver]], [[methylation]], [[Milk]], [[nervous system]], [[pernicious anemia]], [[PUFA]], [[Thyroid]], [[Vitamin A]]
 
 ## uncategorized
 
-### Ray Peat Encyclopedia (out:107 in:0)
-- Links to: [[Aging]], [[Albumin]], [[Alcohol]], [[Amino Acids]], [[anti-inflammatory]], [[Antibiotic]], [[Antibiotics]], [[antioxidant]], [[aspirin]], [[B Vitamins]], [[Beer]], [[breast cancer]], [[Broda Barnes]], [[Butter]], [[Caffeine]], [[Calcium]], [[Cancer]], [[Cheese]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[consciousness]], [[Copper]], [[Cortisol]], [[Cyproheptadine]], [[Cysteine]], [[darwin]], [[Diabetes]], [[Digestion]], [[Eggs]], [[endotoxin]], [[energy]], [[energy production]], [[Estrogen]], [[exosomes]], [[Fatty Acids]], [[fish]], [[Free Fatty Acids]], [[free radicals]], [[Fruit]], [[Gilbert Ling]], [[Glutamate]], [[Glutamic Acid]], [[Glycine]], [[Hans Selye]], [[Heart Disease]], [[Hypothyroidism]], [[Immune System]], [[Inflammation]], [[Insulin]], [[Iodine]], [[Iron]], [[Juice]], [[lamarck]], [[learned helplessness]], [[linus pauling]], [[Lipid Peroxidation]], [[LSD]], [[Magnesium]], [[Meat]], [[Metabolism]], [[Methionine]], [[Milk]], [[Niacin]], [[nutrition]], [[Obesity]], [[Orange Juice]], [[Osteoporosis]], [[Otto Warburg]], [[Oxidation]], [[oxidative metabolism]], [[ph]], [[Phosphate]], [[Polyunsaturated Fats]], [[Potassium]], [[precautionary principle]], [[Pregnenolone]], [[Progesterone]], [[Protein]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Saturated Fat]], [[Selenium]], [[Serotonin]], [[Sodium]], [[starch]], [[Stress]], [[Sugar]], [[T3]], [[Tea]], [[Testosterone]], [[Thyroid]], [[Thyroid Supplement]], [[Tryptophan]], [[Unsaturated Fats]], [[Vaccine]], [[Vaccines]], [[vegetables]], [[vernadsky]], [[Vitamin A]], [[Vitamin B1]], [[Vitamin B6]], [[Vitamin C]], [[Vitamin D]], [[Vitamin E]], [[Vitamin K]], [[water]], [[william blake]]
+### Vitamin E (out:46 in:32)
+- Links to: [[2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more]], [[2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer]], [[2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2]], [[2025-11-28-ask-the-herb-doctor-lipofuscin]], [[64-life-energy-estrogen-fibrosis-calcification-process-theology-altruism-with-ray-peat]], [[acne-email]], [[age-pigment-cause-and-effect-of-aging-and-stress]], [[Aspirin]], [[Calcium]], [[Carbon Dioxide]], [[Coconut Oil]], [[coenzyme-q10]], [[concerns-about-progesterone-cream-and-yam-extracts]], [[DHEA]], [[Estrogen]], [[fertility]], [[fibrosis]], [[Free Fatty Acids]], [[Histamine]], [[Hypothyroidism]], [[Iron]], [[irons-dangers]], [[Lactic Acid]], [[lipid-peroxidation]], [[lipofuscin]], [[lysosomes]], [[Mead Acid]], [[moles-email]], [[multiple-sclerosis-protein-fats-and-progesterone]], [[octacosanol]], [[origins-of-progesterone-therapy]], [[oxidative-metabolism]], [[Progesterone]], [[prostaglandins]], [[PUFA]], [[scleroderma]], [[Serotonin]], [[Thyroid]], [[Vitamin A]], [[Vitamin K]], [[vitamin-c]], [[vitamin-e-email]], [[vitamin-e-estrogen-antagonist-energy-promoter-and-anti-inflammatory]]
+- Linked from: [[Activated Charcoal]], [[Age Pigment]], [[Alcohol]], [[Aspirin]], [[Beef]], [[Butter]], [[Cholesterol]], [[Coconut Oil]], [[DHEA]], [[Dopamine]], [[Eggs]], [[Endotoxin]], [[Estrogen]], [[Fish Oil]], [[Histamine]], [[Iron]], [[Lamb]], [[Linoleic Acid]], [[Liver]], [[Mead Acid]], [[Pregnenolone]], [[Progest-E]], [[Progesterone]], [[PUFA Depletion]], [[Seed Oils]], [[Shrimp]], [[Testosterone]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Vitamin A]], [[Vitamin D]], [[Vitamin K]]
 
-### Lactic Acid (out:24 in:33)
-- Links to: [[2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[2014-09-19-ask-the-herb-doctor-ask-the-herb-doctor-field-biology]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas]], [[2025-11-28-ask-the-herb-doctor-acidity-x-alkalinity]], [[Aging]], [[aspirin]], [[Cancer]], [[carbon dioxide]], [[energy metabolism]], [[Glucose]], [[glycolysis]], [[hyperventilation]], [[Inflammation]], [[lactic acid production]], [[Otto Warburg]], [[oxidative metabolism]], [[Progesterone]], [[prostaglandins]], [[Randle Cycle]], [[Thyroid]], [[Vitamin B1]], [[Warburg Effect]]
-- Linked from: [[Aging]], [[B Vitamins]], [[Bag Breathing]], [[blood sugar]], [[Calcium]], [[Cancer]], [[Coconut Oil]], [[Edema]], [[Estrogen]], [[Fatigue]], [[Fish Oil]], [[Free Fatty Acids]], [[glycolysis]], [[Linoleic Acid]], [[metabolic rate]], [[Mexican Coke]], [[Osteoporosis]], [[Otto Warburg]], [[Oxidation]], [[oxidative metabolism]], [[Phosphate]], [[Randle Cycle]], [[regeneration]], [[respiration]], [[salt]], [[Stress]], [[thyroid function]], [[Unsaturated Fats]], [[Vitamin B1]], [[Vitamin D]], [[Vitamin K]], [[Warburg Effect]], [[Yogurt]]
+### Coconut Oil (out:26 in:45)
+- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2008-09-18-eluv-eluv-good-fats]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2011-07-04-its-rainmaking-time-its-rainmaking-time-july-2011]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[Age Pigment]], [[aging]], [[Aspirin]], [[cancer]], [[carnitine]], [[coconut-oil-newsletter]], [[hypoglycemia]], [[Lactic Acid]], [[Linoleic Acid]], [[lipid-peroxidation]], [[Niacinamide]], [[oxidative-metabolism]], [[polyunsaturated-fats]], [[Pregnenolone]], [[Progesterone]], [[Randle Cycle]], [[Seed Oils]], [[Serotonin]], [[stress]], [[Vitamin E]], [[warburg-effect]]
+- Linked from: [[Aspirin]], [[Avocado]], [[Banana]], [[Beef]], [[Butter]], [[Carbon Dioxide]], [[Carrot Salad]], [[Cheese]], [[Chocolate]], [[Cocoa Butter]], [[Cream]], [[Dietary Fats Ranked]], [[Eggs]], [[Fish Oil]], [[Free Fatty Acids]], [[Fructose]], [[Ghee]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Ice Cream]], [[Insulin]], [[Intermittent Fasting]], [[Lamb]], [[Lard]], [[Linoleic Acid]], [[Linoleic Acid — Research Brief]], [[Mead Acid]], [[Olive Oil]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[Progesterone]], [[PUFA Depletion]], [[Randle Cycle]], [[Seed Oils]], [[Shellfish]], [[Shrimp]], [[Tallow]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[The Peatmaxxing Morning Routine]], [[Thyroid]], [[Tryptophan]], [[Vitamin E]], [[White Rice]]
 
-### Polyunsaturated Fats (out:1 in:20)
-- Links to: [[PUFA (Polyunsaturated Fatty Acids)]]
-- Linked from: [[Alcohol]], [[aspirin]], [[Avocado]], [[Berries]], [[Chocolate]], [[Fatty Acids]], [[Fish Oil]], [[Free Fatty Acids]], [[Juice]], [[Linoleic Acid]], [[Mushrooms]], [[Nuts]], [[Ray Peat Encyclopedia]], [[Seeds]], [[Shellfish]], [[Soy]], [[Unsaturated Fats]], [[Vitamin C]], [[Whole Wheat]], [[Wine]]
+### Lactic Acid (out:24 in:29)
+- Links to: [[2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism]], [[2014-09-19-ask-the-herb-doctor-ask-the-herb-doctor-field-biology]], [[2015-03-11-politics-and-science-politics-science-biochemical-health]], [[2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer]], [[2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas]], [[2025-11-28-ask-the-herb-doctor-acidity-x-alkalinity]], [[aging]], [[Aspirin]], [[cancer]], [[Carbon Dioxide]], [[energy-metabolism]], [[Glucose]], [[glycolysis]], [[hyperventilation]], [[inflammation]], [[lactic-acid-production]], [[Otto Warburg]], [[oxidative-metabolism]], [[Progesterone]], [[prostaglandins]], [[Randle Cycle]], [[Thyroid]], [[Vitamin B1]], [[warburg-effect]]
+- Linked from: [[Aspirin]], [[Bag Breathing]], [[Beverages Ranked]], [[Calcium]], [[Carbon Dioxide]], [[Coconut Oil]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[Fructose]], [[Histamine]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Iron]], [[Learned Helplessness]], [[Magnesium]], [[Mexican Coke]], [[Phosphate]], [[Prolactin]], [[Randle Cycle]], [[Serotonin]], [[Sleep]], [[Starch]], [[The Anti-Stress Diet]], [[Thyroid]], [[TSH]], [[Vitamin E]], [[Vitamin K]], [[Yogurt]]
 
-### Antibiotics (out:1 in:5)
-- Links to: [[Antibiotic]]
-- Linked from: [[Activated Charcoal]], [[Cascara Sagrada]], [[detoxification]], [[endotoxin absorption]], [[Ray Peat Encyclopedia]]
+### Fish Oil (out:40 in:12)
+- Links to: [[2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids]], [[2008-07-21-politics-and-science-politics-science-fats]], [[2008-09-18-eluv-eluv-good-fats]], [[2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils]], [[2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats]], [[2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats]], [[2012-11-23-world-puja-world-puja-foundational-hormones]], [[2015-02-20-ask-the-herb-doctor-ask-the-herb-doctor-uses-of-urea]], [[2019-01-24-one-radio-network-one-radio-network-fats-and-questions]], [[2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin]], [[acrolein]], [[Aspirin]], [[Coconut Oil]], [[cod-liver-oil]], [[Cortisol]], [[cytochrome-oxidase]], [[dementia]], [[essential-fatty-acids]], [[Estrogen]], [[fats-and-degeneration]], [[immunosuppression]], [[Linoleic Acid]], [[lipid-peroxidation]], [[lipofuscin]], [[malondialdehyde]], [[Mead Acid]], [[natural-killer-cells]], [[neuroprostanes]], [[oils-in-context]], [[PUFA]], [[sales-pitch-for-linseed-oil]], [[Seed Oils]], [[steatitis]], [[suitable-fats-unsuitable-fats-issues-in-nutrition]], [[the-great-fish-oil-experiment]], [[Thyroid]], [[thyroid-function]], [[unsaturated-vegetable-oils-toxic]], [[Vitamin E]], [[yellow-fat-disease]]
+- Linked from: [[Butter]], [[Dietary Fats Ranked]], [[Free Fatty Acids]], [[Hypothyroid Recovery]], [[Insulin]], [[Linoleic Acid]], [[Mead Acid]], [[Olive Oil]], [[PUFA Depletion]], [[Seed Oils]], [[Serotonin]], [[The Peatmaxxing Cut]]
 
-### Antioxidants (out:1 in:2)
-- Links to: [[antioxidant]]
-- Linked from: [[Grapes]], [[oxidative stress]]
+### Seed Oils (out:26 in:16)
+- Links to: [[2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil]], [[2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii]], [[2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair]], [[2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body]], [[Aspirin]], [[cancer]], [[Cholesterol]], [[Coconut Oil]], [[Fish Oil]], [[inflammation]], [[lactic-acid-production]], [[Linoleic Acid]], [[lipofuscin]], [[lipolysis]], [[metabolic-rate]], [[oxidative-metabolism]], [[oxidative-stress]], [[Progesterone]], [[PUFA]], [[Randle Cycle]], [[Saturated Fat]], [[stress]], [[Thyroid]], [[thyroid-function]], [[Vitamin D]], [[Vitamin E]]
+- Linked from: [[Avocado]], [[Butter]], [[Cocoa Butter]], [[Coconut Oil]], [[Dietary Fats Ranked]], [[Fish Oil]], [[Free Fatty Acids]], [[Ghee]], [[Hypothyroid Recovery]], [[Lard]], [[Linoleic Acid]], [[Linoleic Acid — Research Brief]], [[Mead Acid]], [[Olive Oil]], [[Randle Cycle]], [[Tallow]]
 
-### Vaccines (out:1 in:2)
-- Links to: [[Vaccine]]
-- Linked from: [[precautionary principle]], [[Ray Peat Encyclopedia]]
+### Vitamin D (out:29 in:11)
+- Links to: [[2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism]], [[2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-vitamin-d]], [[2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud]], [[25-hydroxycholesterol]], [[25-hydroxyvitamin-d]], [[36-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events]], [[Calcium]], [[calcium-and-disease-hypertension-organ-calcification-shock-vs-respiratory-energy]], [[Cholesterol]], [[cholesterol-longevity-intelligence-and-health]], [[Estrogen]], [[hmg-coa-reductase]], [[Hypothyroidism]], [[Magnesium]], [[Milk]], [[milk-in-context-allergies-ecology-and-some-myths]], [[osteoporosis-aging-tissue-renewal-and-product-science]], [[parathyroid-hormone]], [[Phosphate]], [[Prolactin]], [[safe-supplements-with-ray-peat-generative-energy-31]], [[Sleep]], [[Thyroid]], [[Vitamin D — Research Brief]], [[Vitamin E]], [[Vitamin K]], [[vitamin-d-email]]
+- Linked from: [[Activated Charcoal]], [[Borax]], [[Calcium]], [[Cholesterol]], [[Cortisol]], [[Cream]], [[Eggs]], [[Iron]], [[Milk]], [[Phosphate]], [[Seed Oils]]
 
-### Glutamic Acid (out:1 in:1)
-- Links to: [[Glutamate]]
-- Linked from: [[Ray Peat Encyclopedia]]
+### Bone Broth (out:23 in:5)
+- Links to: [[2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die]], [[2019-04-29-one-radio-network-one-radio-network-natural-healing]], [[2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously]], [[2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut]], [[aging]], [[amino acids]], [[Carrot Salad]], [[Cheese]], [[cysteine]], [[detoxification]], [[Eggs]], [[Gelatin]], [[Glycine]], [[inflammation]], [[Iron]], [[meat]], [[methionine]], [[Milk]], [[oxidative stress]], [[protein]], [[Serotonin]], [[Thyroid]], [[Tryptophan]]
+- Linked from: [[Chicken]], [[Collagen]], [[Gelatin]], [[Lamb]], [[Oysters]]
 
-### Ascorbic Acid (out:1 in:0)
-- Links to: [[Vitamin C]]
+### Nitric Oxide — Ray Peat Research Brief (out:22 in:0)
+- Links to: [[10]], [[11]], [[12]], [[13]], [[14]], [[15]], [[16]], [[17]], [[18]], [[19]], [[20]], [[21]], [[22]], [[23]], [[24]], [[25]], [[26]], [[27]], [[28]], [[29]], [[30]], [[31]]
 
-### Fruits (out:1 in:0)
-- Links to: [[Fruit]]
+### Orange Juice (out:1 in:17)
+- Links to: [[orange-juice]]
+- Linked from: [[Alcohol]], [[Apple]], [[Banana]], [[Berries]], [[Cortisol]], [[Gelatin]], [[Grapefruit]], [[Grapes]], [[Honey]], [[Ice Cream]], [[Mexican Coke]], [[Oats]], [[Potatoes]], [[Powdered Milk]], [[Shrimp]], [[White Rice]], [[Wine]]
 
-### Low Thyroid (out:1 in:0)
-- Links to: [[Hypothyroidism]]
+### Saturated Fat (out:1 in:17)
+- Links to: [[saturated-fat]]
+- Linked from: [[Avocado]], [[Banana]], [[Beef]], [[Chicken]], [[Chocolate]], [[Cream]], [[Ice Cream]], [[Lamb]], [[Oats]], [[Olive Oil]], [[Pork]], [[Potatoes]], [[Raw Milk]], [[Seed Oils]], [[Shrimp]], [[White Rice]], [[Wine]]
+
+### Polyunsaturated Fats (out:1 in:12)
+- Links to: [[PUFA]]
+- Linked from: [[Avocado]], [[Berries]], [[Chocolate]], [[Hypothyroid Recovery]], [[Mushrooms]], [[Nuts]], [[Seeds]], [[Shellfish]], [[Soy]], [[The Peatmaxxing Morning Routine]], [[Whole Wheat]], [[Wine]]
+
+### Vitamin D — Research Brief (out:0 in:13)
+- Linked from: [[Beef]], [[Calcium]], [[Cream]], [[Fructose]], [[Ice Cream]], [[Intermittent Fasting]], [[Mexican Coke]], [[Phosphate]], [[Powdered Milk]], [[Prolactin]], [[Raw Milk]], [[Vitamin D]], [[Whole Wheat]]
+
+### Lipid Peroxidation (out:1 in:7)
+- Links to: [[lipid-peroxidation]]
+- Linked from: [[Alcohol]], [[Avocado]], [[Chocolate]], [[Seeds]], [[Soy]], [[Whole Wheat]], [[Wine]]
+
+### Warburg Effect — Ray Peat Research Brief (out:4 in:0)
+- Links to: [[100_Years_Cancer_Metabolism_Glucose_Therapy_Snippet_002]], [[100_Years_Cancer_Metabolism_Oxidative_Protection_Snippet_003]], [[100_Years_Cancer_Metabolism_Warburg_Metabolic_Engine_Snippet_001]], [[100_Years_of_Cancer_Metabolism_Notes]]
+
+### Vitamin K — Research Brief (out:0 in:3)
+- Linked from: [[Cheese]], [[Protein Sources Ranked]], [[Vitamin K]]
+
+### xenoestrogens.research (out:0 in:3)
+- Linked from: [[Alcohol]], [[Wine]], [[Xenoestrogens]]
+
+### Alcohol — Verbatim Research Brief (out:0 in:2)
+- Linked from: [[Alcohol]], [[Wine]]
+
+### Core Diet Protocol — Verbatim Research Brief (out:0 in:2)
+- Linked from: [[Temperature and Pulse Tracking]], [[The Peatmaxxing Morning Routine]]
+
+### Endotoxin (LPS) — Verbatim Research Brief (out:0 in:1)
+- Linked from: [[Starch]]
+
+### Free Radicals (out:1 in:0)
+- Links to: [[free-radicals]]
+
+### Intermittent Fasting — Verbatim Research Brief (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
+
+### lipid-peroxidation.research (out:0 in:1)
+- Linked from: [[PUFA Depletion]]
+
+### Sleep — Verbatim Research Brief (out:0 in:1)
+- Linked from: [[Magnesium]]
+
+### albert-szent-gyorgyi.research (out:0 in:0)
+
+### altitude.research (out:0 in:0)
+
+### Anxiety / Depression — Ray Peat Research Brief (out:0 in:0)
+
+### arachidonic-acid.research (out:0 in:0)
+
+### aromatase.research (out:0 in:0)
+
+### bioenergetics.research (out:0 in:0)
+
+### broda-barnes.research (out:0 in:0)
+
+### Calcium — Verbatim Research Brief (out:0 in:0)
+
+### Cancer — Ray Peat Research Brief (out:0 in:0)
+
+### carbon-dioxide.research (out:0 in:0)
+
+### cholesterol.research (out:0 in:0)
+
+### coffee.research (out:0 in:0)
+
+### consciousness.research (out:0 in:0)
+
+### Copper — Verbatim Research Brief (out:0 in:0)
+
+### cortisol.research (out:0 in:0)
+
+### Dementia / Alzheimer's — Ray Peat Research Brief (out:0 in:0)
+
+### Diabetes — Ray Peat Research Brief (out:0 in:0)
+
+### dopamine.research (out:0 in:0)
+
+### estrogen.research (out:0 in:0)
+
+### Fibrosis — Ray Peat Research Brief (out:0 in:0)
+
+### genetic-determinism.research (out:0 in:0)
+
+### gilbert-ling.research (out:0 in:0)
+
+### glycine.research (out:0 in:0)
+
+### hans-selye.research (out:0 in:0)
+
+### Heart Disease — Ray Peat Research Brief (out:0 in:0)
+
+### histamine.research (out:0 in:0)
+
+### hypothyroidism.research (out:0 in:0)
+
+### Inflammation — Ray Peat Research Brief (out:0 in:0)
+
+### iron.research (out:0 in:0)
+
+### Learned Helplessness — Ray Peat Research Brief (out:0 in:0)
+
+### magnesium.research (out:0 in:0)
+
+### melatonin.research (out:0 in:0)
+
+### milk.research (out:0 in:0)
+
+### mitochondria.research (out:0 in:0)
+
+### Obesity — Ray Peat Research Brief (out:0 in:0)
+
+### otto-warburg.research (out:0 in:0)
+
+### Phosphate — Verbatim Research Brief (out:0 in:0)
+
+### Progest-E — Verbatim Research Brief (out:0 in:0)
+
+### progesterone.research (out:0 in:0)
+
+### Prolactin — Verbatim Research Brief (out:0 in:0)
+
+### prostaglandins.research (out:0 in:0)
+
+### pufa.research (out:0 in:0)
+
+### Salt (Sodium Chloride) — Verbatim Research Brief (out:0 in:0)
+
+### Seed Oils — Research Brief (out:0 in:0)
+
+### serotonin.research (out:0 in:0)
+
+### Stress — Verbatim Research Brief (out:0 in:0)
+
+### thyroid.research (out:0 in:0)
+
+### tsh.research (out:0 in:0)
+
+### Vitamin A (Retinol) — Verbatim Research Brief (out:0 in:0)
+
+### Vitamin C (Ascorbic Acid) — Verbatim Research Brief (out:0 in:0)
+
+### vitamin-e.research (out:0 in:0)
 
 ## unresolved
 
-### 2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats [stub] (out:0 in:21)
-- Linked from: [[Adrenaline]], [[Beef]], [[Butter]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Fatty Acids]], [[Fish Oil]], [[Ghee]], [[Lamb]], [[Lard]], [[Linoleic Acid]], [[Obesity]], [[Oysters]], [[Pork]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Randle Cycle]], [[Shellfish]], [[Shrimp]], [[Tallow]], [[Unsaturated Fats]]
+### PUFA [stub] (out:0 in:74)
+- Linked from: [[Activated Charcoal]], [[Age Pigment]], [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Avocado]], [[Bag Breathing]], [[Baking Soda]], [[Beef]], [[Berries]], [[Borax]], [[Broccoli]], [[Broda Barnes]], [[Carbohydrate Sources Ranked]], [[Carbon Dioxide]], [[Cherries]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Copper]], [[Cortisol]], [[Cream]], [[Dates]], [[Endotoxin]], [[Estrogen]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[Ghee]], [[Glucose]], [[Glycine]], [[Grapes]], [[Guava]], [[Histamine]], [[Honey]], [[Hypothyroidism]], [[Ice Cream]], [[Intermittent Fasting]], [[Iodine]], [[Iron]], [[Kale]], [[Lamb]], [[Lard]], [[Learned Helplessness]], [[Linoleic Acid]], [[Liver]], [[Niacinamide]], [[Olive Oil]], [[Oranges]], [[Oysters]], [[Phosphate]], [[Polyunsaturated Fats]], [[Pork]], [[Progest-E]], [[Progesterone]], [[Prolactin]], [[Randle Cycle]], [[Raw Milk]], [[Seed Oils]], [[Shellfish]], [[Shrimp]], [[Spinach]], [[Tallow]], [[Temperature and Pulse Tracking]], [[Thyroid]], [[Tryptophan]], [[Vegetables Ranked]], [[Vitamin A]], [[Vitamin B12]], [[Vitamin E]], [[White Rice]], [[Whole Wheat]], [[Wine]], [[Xenoestrogens]]
 
-### fructose [stub] (out:0 in:17)
-- Linked from: [[Alcohol]], [[Banana]], [[Beer]], [[blood sugar]], [[Fruit]], [[Glucose]], [[Grapes]], [[Guava]], [[Honey]], [[Insulin]], [[Juice]], [[Mexican Coke]], [[Oranges]], [[Sugar]], [[Watermelon]], [[White Rice]], [[Whole Wheat]]
+### inflammation [stub] (out:0 in:37)
+- Linked from: [[Apple]], [[Aspirin]], [[Bamboo Shoots]], [[Banana]], [[Beans]], [[Beef]], [[Bone Broth]], [[Carrot Salad]], [[Chicken]], [[Chocolate]], [[Cream]], [[Dates]], [[Honey]], [[Ice Cream]], [[Kale]], [[Lactic Acid]], [[Lamb]], [[Magnesium]], [[Mead Acid]], [[Melatonin]], [[Mushrooms]], [[Niacinamide]], [[Nuts]], [[Oats]], [[Oysters]], [[Pork]], [[Potatoes]], [[Powdered Milk]], [[Raw Milk]], [[Seed Oils]], [[Shellfish]], [[Sleep]], [[Soy]], [[Spinach]], [[Tryptophan]], [[Whole Wheat]], [[Xenoestrogens]]
 
-### mitochondria [stub] (out:0 in:16)
-- Linked from: [[aspirin]], [[Calcium]], [[Cascara Sagrada]], [[Cocoa Butter]], [[Coconut Oil]], [[energy production]], [[Fatigue]], [[glycolysis]], [[Iron]], [[Lipid Peroxidation]], [[LSD]], [[Otto Warburg]], [[oxidative metabolism]], [[Randle Cycle]], [[respiration]], [[Warburg Effect]]
+### cancer [stub] (out:0 in:34)
+- Linked from: [[Alcohol]], [[Aromatase]], [[Aspirin]], [[Broda Barnes]], [[Calcium]], [[Chicken]], [[Chocolate]], [[Cholesterol]], [[Coconut Oil]], [[Coffee]], [[Dates]], [[Endotoxin]], [[Estrogen]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glucose]], [[Grapefruit]], [[Guava]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Iron]], [[Lactic Acid]], [[Linoleic Acid]], [[Olive Oil]], [[Oranges]], [[Phosphate]], [[Pork]], [[Randle Cycle]], [[Seed Oils]], [[Soy]], [[Tryptophan]], [[Xenoestrogens]]
 
-### 2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone [stub] (out:0 in:15)
-- Linked from: [[Alzheimer's Disease]], [[Cherries]], [[Dates]], [[Estrogen]], [[Grapefruit]], [[Guava]], [[Mango]], [[Nuts]], [[Olive Oil]], [[Oranges]], [[Oxidation]], [[Pregnenolone]], [[Progesterone]], [[Seeds]], [[Soy]]
+### Sugar [stub] (out:0 in:29)
+- Linked from: [[Alcohol]], [[Avocado]], [[Baking Soda]], [[Banana]], [[Berries]], [[Cascara Sagrada]], [[Cherries]], [[Chocolate]], [[Coffee]], [[Cortisol]], [[Dates]], [[Free Fatty Acids]], [[Glucose]], [[Glycine]], [[Grapes]], [[Guava]], [[Honey]], [[Ice Cream]], [[Intermittent Fasting]], [[Mead Acid]], [[Mexican Coke]], [[Oranges]], [[Papaya]], [[Potatoes]], [[Powdered Milk]], [[Soy]], [[Watermelon]], [[White Rice]], [[Whole Wheat]]
 
-### 2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body [stub] (out:0 in:14)
-- Linked from: [[Adrenaline]], [[Apple]], [[Banana]], [[Beef]], [[Carrot Salad]], [[Cortisol]], [[Hans Selye]], [[Lamb]], [[Liver]], [[metabolic rate]], [[Pork]], [[Potatoes]], [[Seed Oils]], [[Stress]]
+### adrenaline [stub] (out:0 in:28)
+- Linked from: [[Broda Barnes]], [[Coffee]], [[Cortisol]], [[Cream]], [[Dates]], [[Eggs]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glucose]], [[Hypothyroidism]], [[Ice Cream]], [[Intermittent Fasting]], [[Magnesium]], [[Mango]], [[Melatonin]], [[Mexican Coke]], [[Oranges]], [[Prolactin]], [[Randle Cycle]], [[Sleep]], [[Sleep Restoration]], [[Soy]], [[Sucrose]], [[Temperature and Pulse Tracking]], [[Thyroid]], [[TSH]], [[Yogurt]]
 
-### generative-energy-podcast [stub] (out:0 in:14)
-- Linked from: [[absorption]], [[anti-inflammatory]], [[atp production]], [[cell division]], [[circulation]], [[endotoxin absorption]], [[energy metabolism]], [[energy production]], [[growth]], [[hyperventilation]], [[lactic acid production]], [[mitochondrial respiration]], [[oxidative stress]], [[oxygen consumption]]
+### fruit [stub] (out:0 in:24)
+- Linked from: [[Apple]], [[Avocado]], [[Banana]], [[Beans]], [[Beef]], [[Berries]], [[Cherries]], [[Dates]], [[Endotoxin]], [[Grapefruit]], [[Guava]], [[Honey]], [[Kale]], [[Lamb]], [[Mango]], [[Oats]], [[Oranges]], [[Papaya]], [[Potatoes]], [[Powdered Milk]], [[Shellfish]], [[Soy]], [[White Rice]], [[Whole Wheat]]
 
-### Hypoglycemia [stub] (out:0 in:12)
-- Linked from: [[Adrenaline]], [[Alcohol]], [[Anxiety]], [[blood sugar]], [[Caffeine]], [[Chocolate]], [[Depression]], [[Fatigue]], [[Fruit]], [[Mexican Coke]], [[Oranges]], [[Wine]]
+### oxidative-metabolism [stub] (out:0 in:20)
+- Linked from: [[Aspirin]], [[Calcium]], [[Coconut Oil]], [[Coffee]], [[Estrogen]], [[Fructose]], [[Ghee]], [[Hypothyroidism]], [[Lactic Acid]], [[Learned Helplessness]], [[Linoleic Acid]], [[Nuts]], [[Oranges]], [[Seed Oils]], [[Seeds]], [[Serotonin]], [[Soy]], [[Thyroid]], [[Vitamin E]], [[Xenoestrogens]]
+
+### protein [stub] (out:0 in:20)
+- Linked from: [[Beans]], [[Bone Broth]], [[Coffee]], [[Collagen]], [[Honey]], [[Ice Cream]], [[Mushrooms]], [[Nuts]], [[Oats]], [[Oranges]], [[Papaya]], [[Potatoes]], [[Seeds]], [[Soy]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Tryptophan]], [[White Rice]], [[Whole Wheat]], [[Xenoestrogens]]
+
+### aging [stub] (out:0 in:19)
+- Linked from: [[Bone Broth]], [[Chicken]], [[Chocolate]], [[Coconut Oil]], [[Coffee]], [[Endotoxin]], [[Free Fatty Acids]], [[Glucose]], [[Lactic Acid]], [[Linoleic Acid]], [[Liver]], [[Mushrooms]], [[Oranges]], [[Oysters]], [[Pork]], [[Randle Cycle]], [[Shellfish]], [[Shrimp]], [[Tryptophan]]
+
+### thyroid-function [stub] (out:0 in:17)
+- Linked from: [[Calcium]], [[Cheese]], [[Cholesterol]], [[Eggs]], [[Endotoxin]], [[Fish Oil]], [[Free Fatty Acids]], [[Gelatin]], [[Intermittent Fasting]], [[Linoleic Acid]], [[Melatonin]], [[Nuts]], [[Olive Oil]], [[Oranges]], [[Seed Oils]], [[Seeds]], [[Soy]]
+
+### 2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats [stub] (out:0 in:16)
+- Linked from: [[Beef]], [[Chicken]], [[Chocolate]], [[Cocoa Butter]], [[Fish Oil]], [[Free Fatty Acids]], [[Ghee]], [[Lamb]], [[Lard]], [[Linoleic Acid]], [[Oysters]], [[Pork]], [[Randle Cycle]], [[Shellfish]], [[Shrimp]], [[Tallow]]
+
+### parathyroid-hormone [stub] (out:0 in:16)
+- Linked from: [[Aromatase]], [[Calcium]], [[Coffee]], [[Hypothyroid Recovery]], [[Iron]], [[Liver]], [[Magnesium]], [[Milk]], [[Phosphate]], [[Protein Sources Ranked]], [[Salt]], [[Spinach]], [[The Anti-Stress Diet]], [[TSH]], [[Vitamin D]], [[Vitamin K]]
+
+### bioflavonoids [stub] (out:0 in:15)
+- Linked from: [[Alcohol]], [[Berries]], [[Cheese]], [[Cherries]], [[Coffee]], [[Dates]], [[Fructose]], [[Grapefruit]], [[Grapes]], [[Guava]], [[Mango]], [[Oranges]], [[Sucrose]], [[The Anti-Stress Diet]], [[The Peatmaxxing Morning Routine]]
+
+### oxidative metabolism [stub] (out:0 in:15)
+- Linked from: [[Avocado]], [[Beef]], [[Broccoli]], [[Chicken]], [[Chocolate]], [[Dates]], [[Grapefruit]], [[Guava]], [[Honey]], [[Lamb]], [[Mexican Coke]], [[Shellfish]], [[Shrimp]], [[Whole Wheat]], [[Yogurt]]
+
+### diabetes [stub] (out:0 in:14)
+- Linked from: [[Alcohol]], [[Aspirin]], [[Calcium]], [[Free Fatty Acids]], [[Fructose]], [[Gelatin]], [[Glucose]], [[Honey]], [[Hypothyroidism]], [[Insulin]], [[Niacinamide]], [[Pork]], [[Randle Cycle]], [[Sucrose]]
+
+### methionine [stub] (out:0 in:14)
+- Linked from: [[Beef]], [[Bone Broth]], [[Broda Barnes]], [[Chicken]], [[Collagen]], [[Gelatin]], [[Lamb]], [[Mushrooms]], [[Oysters]], [[Protein Sources Ranked]], [[Shellfish]], [[Shrimp]], [[Temperature and Pulse Tracking]], [[Tryptophan]]
+
+### orange-juice [stub] (out:0 in:14)
+- Linked from: [[Cherries]], [[Dates]], [[Fructose]], [[Glucose]], [[Intermittent Fasting]], [[Kale]], [[Magnesium]], [[Mango]], [[Orange Juice]], [[Papaya]], [[Randle Cycle]], [[Spinach]], [[Sucrose]], [[Watermelon]]
+
+### mitochondria [stub] (out:0 in:13)
+- Linked from: [[Age Pigment]], [[Alcohol]], [[Aromatase]], [[Carbon Dioxide]], [[Cascara Sagrada]], [[Cholesterol]], [[Cocoa Butter]], [[Free Fatty Acids]], [[Glycine]], [[Intermittent Fasting]], [[Iron]], [[Randle Cycle]], [[Tryptophan]]
+
+### caffeine [stub] (out:0 in:12)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Bag Breathing]], [[Chocolate]], [[Coffee]], [[Cream]], [[Hypothyroidism]], [[Magnesium]], [[Mexican Coke]], [[Tryptophan]], [[TSH]], [[Xenoestrogens]]
+
+### cysteine [stub] (out:0 in:12)
+- Linked from: [[Beef]], [[Bone Broth]], [[Broda Barnes]], [[Collagen]], [[Gelatin]], [[Intermittent Fasting]], [[Lamb]], [[Protein Sources Ranked]], [[Shellfish]], [[Shrimp]], [[Temperature and Pulse Tracking]], [[Tryptophan]]
+
+### lipid-peroxidation [stub] (out:0 in:12)
+- Linked from: [[Cocoa Butter]], [[Coconut Oil]], [[Fish Oil]], [[Free Fatty Acids]], [[Ghee]], [[Iron]], [[Lard]], [[Lipid Peroxidation]], [[Mead Acid]], [[Starch]], [[Tallow]], [[Vitamin E]]
+
+### stress [stub] (out:0 in:12)
+- Linked from: [[Bag Breathing]], [[Beans]], [[Coconut Oil]], [[Free Fatty Acids]], [[Fructose]], [[Guava]], [[Oats]], [[Olive Oil]], [[Oranges]], [[Phosphate]], [[Seed Oils]], [[Sleep]]
+
+### 2012-12-21-ask-the-herb-doctor-ask-the-herb-doctor-dementia-and-progesterone [stub] (out:0 in:11)
+- Linked from: [[Aromatase]], [[Cherries]], [[Dates]], [[Grapefruit]], [[Guava]], [[Mango]], [[Nuts]], [[Olive Oil]], [[Oranges]], [[Seeds]], [[Soy]]
 
 ### 2013-12-20-ask-the-herb-doctor-ask-the-herb-doctor-aging-and-energy-reversal [stub] (out:0 in:11)
-- Linked from: [[Aging]], [[Cherries]], [[Dates]], [[Estrogen]], [[Grapefruit]], [[Guava]], [[Mango]], [[Niacinamide]], [[Oranges]], [[Papaya]], [[Progesterone]]
+- Linked from: [[Aromatase]], [[Cherries]], [[Dates]], [[DHEA]], [[Grapefruit]], [[Guava]], [[Mango]], [[Niacinamide]], [[Oranges]], [[Papaya]], [[Pregnenolone]]
 
-### aromatase [stub] (out:0 in:11)
-- Linked from: [[aspirin]], [[breast cancer]], [[estradiol]], [[Estrogen]], [[Grapefruit]], [[Guava]], [[Nuts]], [[Oranges]], [[Seeds]], [[Soy]], [[Testosterone]]
+### fibrosis [stub] (out:0 in:11)
+- Linked from: [[Aspirin]], [[Banana]], [[Calcium]], [[Estrogen]], [[Gelatin]], [[Glycine]], [[Histamine]], [[Linoleic Acid]], [[Vitamin E]], [[Xenoestrogens]], [[Yogurt]]
 
-### 2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids [stub] (out:0 in:10)
-- Linked from: [[Adrenaline]], [[Chicken]], [[Free Fatty Acids]], [[Inflammation]], [[Oysters]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Shellfish]], [[Shrimp]], [[Thyroid]]
+### gelatin-stress-longevity [stub] (out:0 in:11)
+- Linked from: [[Gelatin]], [[Glycine]], [[Intermittent Fasting]], [[Mead Acid]], [[Randle Cycle]], [[Sleep]], [[Sleep Restoration]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]], [[Tryptophan]], [[Xenoestrogens]]
 
-### zinc [stub] (out:0 in:10)
-- Linked from: [[Copper]], [[fibrosis]], [[Nuts]], [[Oats]], [[Oysters]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[White Rice]], [[Whole Wheat]]
+### hypoglycemia [stub] (out:0 in:11)
+- Linked from: [[Aromatase]], [[Broda Barnes]], [[Chocolate]], [[Coconut Oil]], [[Coffee]], [[Fructose]], [[Gelatin]], [[Hypothyroidism]], [[Mexican Coke]], [[Oranges]], [[Wine]]
 
-### 2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil [stub] (out:0 in:9)
-- Linked from: [[Broccoli]], [[Butter]], [[Hypothyroidism]], [[Kale]], [[Linoleic Acid]], [[Obesity]], [[Saturated Fat]], [[Seed Oils]], [[Thyroid]]
+### meat [stub] (out:0 in:11)
+- Linked from: [[Beef]], [[Bone Broth]], [[Chicken]], [[Lamb]], [[Papaya]], [[Pork]], [[Powdered Milk]], [[Seeds]], [[Soy]], [[Spinach]], [[White Rice]]
 
-### 2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii [stub] (out:0 in:9)
-- Linked from: [[Diabetes]], [[Fruit]], [[Honey]], [[Insulin]], [[Metabolism]], [[Mexican Coke]], [[Progesterone]], [[Seed Oils]], [[White Rice]]
+### prostaglandins [stub] (out:0 in:11)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Endotoxin]], [[Free Fatty Acids]], [[Iron]], [[Lactic Acid]], [[Linoleic Acid]], [[Mead Acid]], [[Randle Cycle]], [[Vitamin E]], [[Xenoestrogens]]
 
-### 2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation [stub] (out:0 in:9)
-- Linked from: [[Beef]], [[Chicken]], [[Lamb]], [[Lard]], [[Meat]], [[Methionine]], [[Pork]], [[Protein]], [[Tryptophan]]
+### selenium [stub] (out:0 in:11)
+- Linked from: [[Age Pigment]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Iodine]], [[Iron]], [[Nuts]], [[Oysters]], [[Shellfish]], [[Shrimp]], [[Temperature and Pulse Tracking]], [[Thyroid]]
 
-### carbohydrates [stub] (out:0 in:9)
-- Linked from: [[atp production]], [[cell division]], [[circulation]], [[energy metabolism]], [[energy production]], [[growth]], [[hyperventilation]], [[lactic acid production]], [[oxygen consumption]]
+### 2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food [stub] (out:0 in:10)
+- Linked from: [[Beans]], [[Eggs]], [[Intermittent Fasting]], [[Liver]], [[Mushrooms]], [[Nuts]], [[Potatoes]], [[Seeds]], [[Starch]], [[Sucrose]]
 
-### 2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context [stub] (out:0 in:8)
-- Linked from: [[blood sugar]], [[Cortisol]], [[Diabetes]], [[Free Fatty Acids]], [[Fruit]], [[Potassium]], [[Potatoes]], [[Stress]]
+### nitric-oxide [stub] (out:0 in:10)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Dopamine]], [[Endotoxin]], [[Estrogen]], [[Histamine]], [[Learned Helplessness]], [[Magnesium]], [[Melatonin]], [[Sleep]]
 
-### bioflavonoids [stub] (out:0 in:8)
-- Linked from: [[Berries]], [[Cherries]], [[Dates]], [[Grapefruit]], [[Grapes]], [[Guava]], [[Mango]], [[Oranges]]
+### arachidonic-acid [stub] (out:0 in:9)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Dietary Fats Ranked]], [[Endotoxin]], [[Free Fatty Acids]], [[Linoleic Acid]], [[Linoleic Acid — Research Brief]], [[Mead Acid]], [[Randle Cycle]]
 
-### carbohydrate [stub] (out:0 in:8)
-- Linked from: [[energy]], [[entropy]], [[free radicals]], [[genetic determinism]], [[learned helplessness]], [[longevity]], [[nutrition]], [[Thyroid]]
+### t3 [stub] (out:0 in:9)
+- Linked from: [[Broccoli]], [[Broda Barnes]], [[Hypothyroid Recovery]], [[Liver]], [[Magnesium]], [[Oysters]], [[Shrimp]], [[Temperature and Pulse Tracking]], [[TSH]]
 
-### 2008-09-18-eluv-eluv-good-fats [stub] (out:0 in:7)
-- Linked from: [[Beef]], [[Fatty Acids]], [[Ice Cream]], [[Lamb]], [[Saturated Fat]], [[Tallow]], [[Unsaturated Fats]]
+### 2014-01-01-eluv-eluv-effects-of-stress-and-trauma-on-the-body [stub] (out:0 in:8)
+- Linked from: [[Apple]], [[Banana]], [[Beef]], [[Carrot Salad]], [[Lamb]], [[Pork]], [[Potatoes]], [[Seed Oils]]
 
-### 2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress [stub] (out:0 in:7)
-- Linked from: [[Cortisol]], [[Inflammation]], [[LSD]], [[Metabolism]], [[Serotonin]], [[Stress]], [[Sugar]]
+### glycemia-starch-and-sugar-in-context [stub] (out:0 in:8)
+- Linked from: [[Aspirin]], [[Cortisol]], [[Insulin]], [[Intermittent Fasting]], [[Randle Cycle]], [[Serotonin]], [[Starch]], [[Sucrose]]
+
+### metabolic rate [stub] (out:0 in:8)
+- Linked from: [[Bamboo Shoots]], [[Cherries]], [[Cream]], [[Grapefruit]], [[Honey]], [[Oysters]], [[Raw Milk]], [[Shellfish]]
+
+### tsh-temperature-pulse-rate-and-other-indicators-in-hypothyroidism [stub] (out:0 in:8)
+- Linked from: [[Broda Barnes]], [[Dopamine]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Temperature and Pulse Tracking]], [[Thyroid]], [[TSH]], [[Vitamin A]]
+
+### zinc [stub] (out:0 in:8)
+- Linked from: [[Nuts]], [[Oats]], [[Oysters]], [[Seeds]], [[Shellfish]], [[Shrimp]], [[White Rice]], [[Whole Wheat]]
+
+### 2008-07-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-and-polyunsaturated-fatty-acids [stub] (out:0 in:7)
+- Linked from: [[Age Pigment]], [[Chicken]], [[Eggs]], [[Fish Oil]], [[Oysters]], [[Shellfish]], [[Shrimp]]
+
+### 2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food [stub] (out:0 in:7)
+- Linked from: [[Chocolate]], [[Cocoa Butter]], [[Eggs]], [[Gelatin]], [[Ice Cream]], [[Linoleic Acid]], [[Tryptophan]]
+
+### 2011-02-22-eastwest-healing-eastwest-healing-the-thyroid [stub] (out:0 in:7)
+- Linked from: [[Broda Barnes]], [[Carrot Salad]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Liver]], [[Thyroid]], [[TSH]]
+
+### 2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context [stub] (out:0 in:7)
+- Linked from: [[Free Fatty Acids]], [[Fructose]], [[Potatoes]], [[Randle Cycle]], [[Starch]], [[Sucrose]], [[Tryptophan]]
 
 ### 2014-12-19-ask-the-herb-doctor-ask-the-herb-doctor-you-are-what-you-eat-2014 [stub] (out:0 in:7)
-- Linked from: [[Antibiotic]], [[Bamboo Shoots]], [[Carrot Salad]], [[Cascara Sagrada]], [[Chocolate]], [[Mushrooms]], [[Wine]]
+- Linked from: [[Bamboo Shoots]], [[Carrot Salad]], [[Cascara Sagrada]], [[Chocolate]], [[Mushrooms]], [[Vitamin K]], [[Wine]]
 
-### 2015-03-11-politics-and-science-politics-science-biochemical-health [stub] (out:0 in:7)
-- Linked from: [[Cocoa Butter]], [[Glucose]], [[glycolysis]], [[Insulin]], [[Lactic Acid]], [[Oxidation]], [[Sugar]]
-
-### 2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer [stub] (out:0 in:7)
-- Linked from: [[breast cancer]], [[Cancer]], [[Estrogen]], [[glycolysis]], [[Lactic Acid]], [[Metabolism]], [[tumor]]
+### 2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin [stub] (out:0 in:7)
+- Linked from: [[Age Pigment]], [[Coconut Oil]], [[Fish Oil]], [[Grapefruit]], [[Linoleic Acid]], [[Mead Acid]], [[Oranges]]
 
 ### 2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud [stub] (out:0 in:7)
-- Linked from: [[Avocado]], [[Beans]], [[Glucose]], [[Nuts]], [[Oats]], [[Seeds]], [[Unsaturated Fats]]
+- Linked from: [[Avocado]], [[Beans]], [[Glucose]], [[Nuts]], [[Oats]], [[Seeds]], [[Starch]]
 
-### bacteria [stub] (out:0 in:7)
-- Linked from: [[Apple]], [[Cherries]], [[Dates]], [[endotoxin]], [[grains]], [[starch]], [[vegetables]]
+### aging-estrogen-and-progesterone [stub] (out:0 in:7)
+- Linked from: [[Age Pigment]], [[Cortisol]], [[Estrogen]], [[Progesterone]], [[Serotonin]], [[Sleep]], [[Sleep Restoration]]
+
+### aldosterone [stub] (out:0 in:7)
+- Linked from: [[DHEA]], [[Free Fatty Acids]], [[Hypothyroid Recovery]], [[Magnesium]], [[Salt]], [[The Peatmaxxing Morning Routine]], [[Tryptophan]]
 
 ### glycogen [stub] (out:0 in:7)
-- Linked from: [[blood sugar]], [[detoxification]], [[Juice]], [[LSD]], [[Mexican Coke]], [[thyroid function]], [[Yogurt]]
+- Linked from: [[Fructose]], [[Hypothyroid Recovery]], [[Liver]], [[Mexican Coke]], [[Sleep]], [[Sleep Restoration]], [[Yogurt]]
 
-### phytic acid [stub] (out:0 in:7)
-- Linked from: [[Beans]], [[grains]], [[Nuts]], [[Oats]], [[Seeds]], [[White Rice]], [[Whole Wheat]]
+### lipofuscin [stub] (out:0 in:7)
+- Linked from: [[Age Pigment]], [[Estrogen]], [[Fish Oil]], [[Iron]], [[Seed Oils]], [[Thyroid]], [[Vitamin E]]
 
-### prostaglandins [stub] (out:0 in:7)
-- Linked from: [[anti-inflammatory]], [[aspirin]], [[fibrosis]], [[Lactic Acid]], [[Lipid Peroxidation]], [[Osteoporosis]], [[Vitamin K]]
+### stearic-acid [stub] (out:0 in:7)
+- Linked from: [[Cocoa Butter]], [[Dietary Fats Ranked]], [[Free Fatty Acids]], [[Ghee]], [[Lard]], [[Linoleic Acid]], [[Tallow]]
 
-### 2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis [stub] (out:0 in:6)
-- Linked from: [[Beer]], [[Edema]], [[estradiol]], [[Inflammation]], [[Osteoporosis]], [[Wine]]
+### thyroid-therapies-confusion-and-fraud [stub] (out:0 in:7)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Iodine]], [[Temperature and Pulse Tracking]], [[Thyroid]], [[TSH]]
 
-### 2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i [stub] (out:0 in:6)
-- Linked from: [[Bamboo Shoots]], [[Carrot Salad]], [[Cholesterol]], [[Cyproheptadine]], [[Heart Disease]], [[Progesterone]]
+### vitamin C [stub] (out:0 in:7)
+- Linked from: [[Collagen]], [[Dates]], [[Grapefruit]], [[Guava]], [[Honey]], [[Mango]], [[Papaya]]
 
-### 2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity [stub] (out:0 in:6)
-- Linked from: [[Free Fatty Acids]], [[Glycine]], [[Lard]], [[Linoleic Acid]], [[Niacin]], [[Tallow]]
+### 2008-09-18-eluv-eluv-good-fats [stub] (out:0 in:6)
+- Linked from: [[Beef]], [[Coconut Oil]], [[Fish Oil]], [[Ice Cream]], [[Lamb]], [[Tallow]]
 
-### 2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer [stub] (out:0 in:6)
-- Linked from: [[Cancer]], [[Estrogen]], [[Grapefruit]], [[Guava]], [[Progesterone]], [[Prolactin]]
+### 2010-10-15-ask-the-herb-doctor-ask-the-herb-doctor-sugar-ii [stub] (out:0 in:6)
+- Linked from: [[Fructose]], [[Honey]], [[Mexican Coke]], [[Seed Oils]], [[Sucrose]], [[White Rice]]
+
+### 2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-radiation [stub] (out:0 in:6)
+- Linked from: [[Beef]], [[Chicken]], [[Lamb]], [[Lard]], [[Pork]], [[Tryptophan]]
+
+### 2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone [stub] (out:0 in:6)
+- Linked from: [[Estrogen]], [[Glucose]], [[Liver]], [[Progesterone]], [[Prolactin]], [[Serotonin]]
+
+### 2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones [stub] (out:0 in:6)
+- Linked from: [[Calcium]], [[Cream]], [[Milk]], [[Phosphate]], [[Raw Milk]], [[Yogurt]]
+
+### 2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin [stub] (out:0 in:6)
+- Linked from: [[Apple]], [[Berries]], [[Broda Barnes]], [[Endotoxin]], [[Prolactin]], [[Tryptophan]]
+
+### 2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i [stub] (out:0 in:6)
+- Linked from: [[Beans]], [[Fructose]], [[Honey]], [[Mexican Coke]], [[Sucrose]], [[White Rice]]
+
+### 2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii [stub] (out:0 in:6)
+- Linked from: [[Coffee]], [[Fructose]], [[Glucose]], [[Randle Cycle]], [[Starch]], [[Sucrose]]
+
+### 2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse [stub] (out:0 in:6)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Intermittent Fasting]], [[Temperature and Pulse Tracking]], [[TSH]]
+
+### 2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves [stub] (out:0 in:6)
+- Linked from: [[Eggs]], [[Free Fatty Acids]], [[Fructose]], [[Magnesium]], [[Niacinamide]], [[Randle Cycle]]
+
+### 2019-01-24-one-radio-network-one-radio-network-fats-and-questions [stub] (out:0 in:6)
+- Linked from: [[Avocado]], [[Broda Barnes]], [[Fish Oil]], [[Free Fatty Acids]], [[Intermittent Fasting]], [[Mead Acid]]
 
 ### 2019-04-29-one-radio-network-one-radio-network-natural-healing [stub] (out:0 in:6)
-- Linked from: [[Aging]], [[Bone Broth]], [[Glycine]], [[Niacinamide]], [[Prolactin]], [[Whole Wheat]]
+- Linked from: [[Aromatase]], [[Bone Broth]], [[Eggs]], [[Gelatin]], [[Niacinamide]], [[Whole Wheat]]
 
-### 2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition [stub] (out:0 in:6)
-- Linked from: [[breast cancer]], [[Cancer]], [[Randle Cycle]], [[Sugar]], [[tumor]], [[Warburg Effect]]
+### 2019-07-18-one-radio-network-one-radio-network-milk [stub] (out:0 in:6)
+- Linked from: [[Dopamine]], [[Gelatin]], [[Intermittent Fasting]], [[Magnesium]], [[Raw Milk]], [[Tryptophan]]
 
-### 2022-08-19-ask-the-herb-doctor-ask-the-herb-doctor-lipofuscin [stub] (out:0 in:6)
-- Linked from: [[age pigment]], [[Grapefruit]], [[Linoleic Acid]], [[Oranges]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Vitamin E]]
+### 2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously [stub] (out:0 in:6)
+- Linked from: [[Bone Broth]], [[Broda Barnes]], [[Eggs]], [[Phosphate]], [[TSH]], [[Vitamin D]]
 
-### cascara [stub] (out:0 in:6)
-- Linked from: [[absorption]], [[anti-inflammatory]], [[endotoxin]], [[endotoxin absorption]], [[energy production]], [[oxygen consumption]]
+### aspirin-brain-and-cancer [stub] (out:0 in:6)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Dopamine]], [[Histamine]], [[Linoleic Acid]], [[Mead Acid]]
 
-### Saturated-fats [stub] (out:0 in:6)
-- Linked from: [[absorption]], [[anti-inflammatory]], [[energy production]], [[mitochondrial respiration]], [[oxidative stress]], [[oxygen consumption]]
+### calcification [stub] (out:0 in:6)
+- Linked from: [[Beef]], [[Cream]], [[Mexican Coke]], [[Powdered Milk]], [[White Rice]], [[Whole Wheat]]
 
-### 2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils [stub] (out:0 in:5)
-- Linked from: [[Fatigue]], [[Hypothyroidism]], [[Metabolism]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Vitamin A]]
+### cholesterol-longevity-intelligence-and-health [stub] (out:0 in:6)
+- Linked from: [[Age Pigment]], [[Cholesterol]], [[Eggs]], [[Testosterone]], [[Vitamin A]], [[Vitamin D]]
+
+### dementia [stub] (out:0 in:6)
+- Linked from: [[Aromatase]], [[Aspirin]], [[Calcium]], [[Endotoxin]], [[Fish Oil]], [[Hypothyroidism]]
+
+### diabetes-scleroderma-oils-and-hormones [stub] (out:0 in:6)
+- Linked from: [[Age Pigment]], [[Cheese]], [[Eggs]], [[Insulin]], [[Randle Cycle]], [[Starch]]
+
+### grains [stub] (out:0 in:6)
+- Linked from: [[Dates]], [[Oats]], [[Potatoes]], [[Powdered Milk]], [[White Rice]], [[Whole Wheat]]
+
+### lipolysis [stub] (out:0 in:6)
+- Linked from: [[Free Fatty Acids]], [[Gelatin]], [[Guava]], [[Honey]], [[Oranges]], [[Seed Oils]]
+
+### metabolic-rate [stub] (out:0 in:6)
+- Linked from: [[Intermittent Fasting]], [[Learned Helplessness]], [[Nuts]], [[Olive Oil]], [[Seed Oils]], [[The Anti-Stress Diet]]
+
+### oxidative-stress [stub] (out:0 in:6)
+- Linked from: [[Age Pigment]], [[Cholesterol]], [[Cocoa Butter]], [[Olive Oil]], [[Oranges]], [[Seed Oils]]
+
+### phytic acid [stub] (out:0 in:6)
+- Linked from: [[Beans]], [[Nuts]], [[Oats]], [[Seeds]], [[White Rice]], [[Whole Wheat]]
+
+### polyunsaturated-fats [stub] (out:0 in:6)
+- Linked from: [[Cholesterol]], [[Coconut Oil]], [[Fructose]], [[Starch]], [[Sucrose]], [[The Anti-Stress Diet]]
+
+### potassium [stub] (out:0 in:6)
+- Linked from: [[Banana]], [[Dates]], [[Grapefruit]], [[Magnesium]], [[Mango]], [[Papaya]]
+
+### sugar-issues [stub] (out:0 in:6)
+- Linked from: [[Cheese]], [[Fructose]], [[Mead Acid]], [[Randle Cycle]], [[Starch]], [[Sucrose]]
+
+### thyroid-misconceptions [stub] (out:0 in:6)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Randle Cycle]], [[Thyroid]], [[TSH]]
+
+### vitamin-c [stub] (out:0 in:6)
+- Linked from: [[Age Pigment]], [[Beverages Ranked]], [[Iron]], [[Liver]], [[Oranges]], [[Vitamin E]]
+
+### warburg-effect [stub] (out:0 in:6)
+- Linked from: [[Aspirin]], [[Coconut Oil]], [[Estrogen]], [[Glucose]], [[Lactic Acid]], [[Randle Cycle]]
 
 ### 2009-07-01-ask-the-herb-doctor-ask-the-herb-doctor-bowel-endotoxin [stub] (out:0 in:5)
-- Linked from: [[Bamboo Shoots]], [[Chicken]], [[Inflammation]], [[Pork]], [[Whole Wheat]]
+- Linked from: [[Bamboo Shoots]], [[Chicken]], [[Endotoxin]], [[Pork]], [[Whole Wheat]]
 
-### 2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-the-ten-most-toxic-things-in-our-food [stub] (out:0 in:5)
-- Linked from: [[Alcohol]], [[Chocolate]], [[Cocoa Butter]], [[Ice Cream]], [[Linoleic Acid]]
+### 2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i [stub] (out:0 in:5)
+- Linked from: [[Honey]], [[Liver]], [[Randle Cycle]], [[Starch]], [[Sucrose]]
 
-### 2011-02-18-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-ii [stub] (out:0 in:5)
-- Linked from: [[Depression]], [[Estrogen]], [[Inflammation]], [[Osteoporosis]], [[Serotonin]]
+### 2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats [stub] (out:0 in:5)
+- Linked from: [[Fish Oil]], [[Linoleic Acid]], [[Mead Acid]], [[Randle Cycle]], [[Vitamin E]]
 
-### 2011-08-25-eastwest-healing-eastwest-healing-serotonin-and-endotoxin [stub] (out:0 in:5)
-- Linked from: [[Apple]], [[Berries]], [[LSD]], [[Serotonin]], [[Tryptophan]]
+### 2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis [stub] (out:0 in:5)
+- Linked from: [[Alcohol]], [[Calcium]], [[DHEA]], [[Vitamin K]], [[Wine]]
 
-### 2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm [stub] (out:0 in:5)
-- Linked from: [[Lard]], [[menopause]], [[Obesity]], [[Stress]], [[Tallow]]
+### 2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism [stub] (out:0 in:5)
+- Linked from: [[Calcium]], [[Phosphate]], [[Vitamin D]], [[Vitamin K]], [[White Rice]]
 
 ### 2012-11-23-world-puja-world-puja-foundational-hormones [stub] (out:0 in:5)
-- Linked from: [[Cholesterol]], [[dementia]], [[Eggs]], [[Fish Oil]], [[Pregnenolone]]
+- Linked from: [[DHEA]], [[Eggs]], [[Fish Oil]], [[Pregnenolone]], [[Vitamin E]]
 
-### 2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide [stub] (out:0 in:5)
-- Linked from: [[Anxiety]], [[Cysteine]], [[nitric oxide]], [[reductive stress]], [[Vitamin C]]
+### 2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply [stub] (out:0 in:5)
+- Linked from: [[Beans]], [[Potatoes]], [[Starch]], [[White Rice]], [[Whole Wheat]]
 
-### 2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion [stub] (out:0 in:5)
-- Linked from: [[Antibiotic]], [[Beans]], [[Digestion]], [[Glucose]], [[Protein]]
+### 2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3 [stub] (out:0 in:5)
+- Linked from: [[Alcohol]], [[Dopamine]], [[Eggs]], [[Intermittent Fasting]], [[Prolactin]]
 
-### 2016-12-16-ask-the-herb-doctor-ask-the-herb-doctor-food [stub] (out:0 in:5)
-- Linked from: [[Beans]], [[Mushrooms]], [[Nuts]], [[Potatoes]], [[Seeds]]
+### 2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar [stub] (out:0 in:5)
+- Linked from: [[Broda Barnes]], [[Liver]], [[Mead Acid]], [[Oranges]], [[TSH]]
 
-### 2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers [stub] (out:0 in:5)
-- Linked from: [[Broda Barnes]], [[Calcium]], [[Depression]], [[Hypothyroidism]], [[Phosphate]]
+### 2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone [stub] (out:0 in:5)
+- Linked from: [[Cortisol]], [[DHEA]], [[Intermittent Fasting]], [[Pregnenolone]], [[Sucrose]]
 
-### 2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2 [stub] (out:0 in:5)
-- Linked from: [[Estrogen]], [[Milk]], [[Progesterone]], [[PUFA (Polyunsaturated Fatty Acids)]], [[Vitamin E]]
+### carrageenan [stub] (out:0 in:5)
+- Linked from: [[Beverages Ranked]], [[Cream]], [[Endotoxin]], [[Milk]], [[Raw Milk]]
 
-### Albert Szent-Gyorgyi [stub] (out:0 in:5)
-- Linked from: [[Gilbert Ling]], [[Hans Selye]], [[LSD]], [[Otto Warburg]], [[Warburg Effect]]
+### Growth-hormone [stub] (out:0 in:5)
+- Linked from: [[Free Fatty Acids]], [[Intermittent Fasting]], [[Prolactin]], [[Sleep]], [[TSH]]
 
-### aldosterone [stub] (out:0 in:5)
-- Linked from: [[fibrosis]], [[Hypertension]], [[salt]], [[Sodium]], [[water]]
+### hashimotos [stub] (out:0 in:5)
+- Linked from: [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Iodine]], [[Thyroid]], [[TSH]]
 
-### ATP [stub] (out:0 in:5)
-- Linked from: [[bioenergetics]], [[consciousness]], [[energy]], [[entropy]], [[regeneration]]
+### lactose [stub] (out:0 in:5)
+- Linked from: [[Cheese]], [[Cream]], [[Ghee]], [[Honey]], [[Milk]]
 
-### fiber [stub] (out:0 in:5)
-- Linked from: [[Apple]], [[Juice]], [[Papaya]], [[starch]], [[vegetables]]
+### oils-in-context [stub] (out:0 in:5)
+- Linked from: [[Age Pigment]], [[Broda Barnes]], [[Fish Oil]], [[Linoleic Acid]], [[Vitamin A]]
+
+### osteoporosis [stub] (out:0 in:5)
+- Linked from: [[Apple]], [[Calcium]], [[Magnesium]], [[Phosphate]], [[Vitamin K]]
+
+### pyruvate-dehydrogenase [stub] (out:0 in:5)
+- Linked from: [[Free Fatty Acids]], [[Fructose]], [[Insulin]], [[Randle Cycle]], [[Sucrose]]
+
+### serotonin-depression-and-aggression-the-problem-of-brain-energy [stub] (out:0 in:5)
+- Linked from: [[Dopamine]], [[Histamine]], [[Learned Helplessness]], [[Serotonin]], [[Tryptophan]]
+
+### solving-some-of-the-problems-of-aging [stub] (out:0 in:5)
+- Linked from: [[Cortisol]], [[Glycine]], [[Pregnenolone]], [[Sleep]], [[Sleep Restoration]]
+
+### tryptophan-serotonin-and-aging [stub] (out:0 in:5)
+- Linked from: [[Gelatin]], [[Glycine]], [[Salt]], [[Serotonin]], [[Tryptophan]]
 
 ### 2008-07-21-politics-and-science-politics-science-fats [stub] (out:0 in:4)
-- Linked from: [[Butter]], [[Cocoa Butter]], [[Cream]], [[Linoleic Acid]]
+- Linked from: [[Cocoa Butter]], [[Cream]], [[Fish Oil]], [[Linoleic Acid]]
 
-### 2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i [stub] (out:0 in:4)
-- Linked from: [[Honey]], [[Orange Juice]], [[Randle Cycle]], [[Sugar]]
+### 2008-08-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-metabolism-and-coconut-oil [stub] (out:0 in:4)
+- Linked from: [[Broccoli]], [[Coconut Oil]], [[Kale]], [[Seed Oils]]
 
-### 2011-06-03-eastwest-healing-eastwest-healing-milk-calcium-and-hormones [stub] (out:0 in:4)
-- Linked from: [[Cream]], [[Milk]], [[Raw Milk]], [[Yogurt]]
+### 2008-10-31-other-hope-for-health-hope-for-health-thyroid [stub] (out:0 in:4)
+- Linked from: [[Broda Barnes]], [[Glucose]], [[Hypothyroid Recovery]], [[Hypothyroidism]]
 
-### 2011-09-16-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-i [stub] (out:0 in:4)
-- Linked from: [[Beans]], [[Honey]], [[Mexican Coke]], [[White Rice]]
+### 2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule [stub] (out:0 in:4)
+- Linked from: [[Cholesterol]], [[Eggs]], [[Milk]], [[Randle Cycle]]
+
+### 2009-04-01-ask-the-herb-doctor-ask-the-herb-doctor-thyroid-polyunsaturated-fats-and-oils [stub] (out:0 in:4)
+- Linked from: [[Coconut Oil]], [[Fish Oil]], [[Hypothyroidism]], [[TSH]]
+
+### 2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin [stub] (out:0 in:4)
+- Linked from: [[Banana]], [[Melatonin]], [[Prolactin]], [[Serotonin]]
+
+### 2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk [stub] (out:0 in:4)
+- Linked from: [[Milk]], [[Prolactin]], [[Raw Milk]], [[Yogurt]]
 
 ### 2011-09-29-eastwest-healing-eastwest-healing-cholesterol-and-saturated-fats [stub] (out:0 in:4)
-- Linked from: [[Cholesterol]], [[Eggs]], [[Fatty Acids]], [[Free Fatty Acids]]
+- Linked from: [[Cholesterol]], [[Eggs]], [[Milk]], [[Pregnenolone]]
 
-### 2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants [stub] (out:0 in:4)
-- Linked from: [[Insulin]], [[Sugar]], [[Vitamin E]], [[Vitamin K]]
+### 2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism [stub] (out:0 in:4)
+- Linked from: [[Aromatase]], [[Free Fatty Acids]], [[Lactic Acid]], [[Randle Cycle]]
 
-### 2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor-heart-ii [stub] (out:0 in:4)
-- Linked from: [[Cholesterol]], [[Fatigue]], [[Heart Disease]], [[Saturated Fat]]
+### 2015-03-11-politics-and-science-politics-science-biochemical-health [stub] (out:0 in:4)
+- Linked from: [[Cocoa Butter]], [[DHEA]], [[Glucose]], [[Lactic Acid]]
 
-### 2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimoto-s-antibodies-temperature-and-pulse [stub] (out:0 in:4)
-- Linked from: [[Estrogen]], [[metabolic rate]], [[Metabolism]], [[Thyroid]]
+### 2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer [stub] (out:0 in:4)
+- Linked from: [[Glucose]], [[Magnesium]], [[Mead Acid]], [[Vitamin E]]
 
-### 2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers [stub] (out:0 in:4)
-- Linked from: [[Hypertension]], [[Insulin]], [[LSD]], [[Potassium]]
+### 2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop [stub] (out:0 in:4)
+- Linked from: [[Alcohol]], [[Carrot Salad]], [[Endotoxin]], [[Mushrooms]]
 
-### 2015-05-15-ask-the-herb-doctor-ask-the-herb-doctor-california-sb-277-degradation-of-the-food-supply [stub] (out:0 in:4)
-- Linked from: [[Beans]], [[Potatoes]], [[White Rice]], [[Whole Wheat]]
+### 2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-randing-questions [stub] (out:0 in:4)
+- Linked from: [[Gelatin]], [[Learned Helplessness]], [[Sucrose]], [[Tryptophan]]
 
-### 2015-10-16-ask-the-herb-doctor-ask-the-herb-doctor-current-trends-on-nitric-oxide [stub] (out:0 in:4)
-- Linked from: [[Estrogen]], [[Metabolism]], [[nitric oxide]], [[Progesterone]]
+### 2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development [stub] (out:0 in:4)
+- Linked from: [[Eggs]], [[Liver]], [[Prolactin]], [[Soy]]
 
-### 2016-03-18-ask-the-herb-doctor-ask-the-herb-doctor-allergy [stub] (out:0 in:4)
-- Linked from: [[Cyproheptadine]], [[Immune System]], [[Progesterone]], [[Randle Cycle]]
+### 2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud [stub] (out:0 in:4)
+- Linked from: [[Berries]], [[Eggs]], [[Grapes]], [[Spinach]]
 
-### 2017-05-19-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-3 [stub] (out:0 in:4)
-- Linked from: [[Beer]], [[Immune System]], [[Prolactin]], [[Thyroid]]
+### albumin [stub] (out:0 in:4)
+- Linked from: [[Endotoxin]], [[Free Fatty Acids]], [[Salt]], [[TSH]]
 
-### 2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses [stub] (out:0 in:4)
-- Linked from: [[Estrogen]], [[Grapefruit]], [[Oranges]], [[PUFA (Polyunsaturated Fatty Acids)]]
+### allopregnanolone [stub] (out:0 in:4)
+- Linked from: [[Pregnenolone]], [[Progesterone]], [[Sleep]], [[Sleep Restoration]]
 
-### 2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation [stub] (out:0 in:4)
-- Linked from: [[Depression]], [[LSD]], [[Serotonin]], [[Stress]]
+### apigenin [stub] (out:0 in:4)
+- Linked from: [[Aromatase]], [[Beverages Ranked]], [[Grapefruit]], [[Guava]]
 
-### 2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan [stub] (out:0 in:4)
-- Linked from: [[Cheese]], [[Meat]], [[Serotonin]], [[Tryptophan]]
+### armour-thyroid [stub] (out:0 in:4)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Temperature and Pulse Tracking]], [[Testosterone]]
 
-### 2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut [stub] (out:0 in:4)
-- Linked from: [[Bone Broth]], [[Carrot Salad]], [[Fish Oil]], [[Olive Oil]]
+### calcium-and-disease-hypertension-organ-calcification-shock-vs-respiratory-energy [stub] (out:0 in:4)
+- Linked from: [[Calcium]], [[Magnesium]], [[Phosphate]], [[Vitamin D]]
 
-### 2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation [stub] (out:0 in:4)
-- Linked from: [[Digestion]], [[Estrogen]], [[Immune System]], [[Whole Wheat]]
+### diet-general [stub] (out:0 in:4)
+- Linked from: [[Cheese]], [[Liver]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
-### body-temperature [stub] (out:0 in:4)
-- Linked from: [[blood sugar]], [[metabolic rate]], [[oxidative metabolism]], [[thyroid function]]
+### endotoxin-stress-depression [stub] (out:0 in:4)
+- Linked from: [[Cortisol]], [[Endotoxin]], [[Histamine]], [[Serotonin]]
 
-### cardiolipin [stub] (out:0 in:4)
-- Linked from: [[atp production]], [[energy production]], [[mitochondrial respiration]], [[oxygen consumption]]
+### energy-entropy-and-estrogens-in-aging [stub] (out:0 in:4)
+- Linked from: [[DHEA]], [[Endotoxin]], [[Estrogen]], [[Prolactin]]
 
-### electron-transport-chain [stub] (out:0 in:4)
-- Linked from: [[mitochondrial respiration]], [[oxidative stress]], [[oxygen consumption]], [[reductive stress]]
+### fats-and-degeneration [stub] (out:0 in:4)
+- Linked from: [[Fish Oil]], [[Linoleic Acid]], [[Liver]], [[Vitamin A]]
 
-### gaba [stub] (out:0 in:4)
-- Linked from: [[Glutamate]], [[glycolysis]], [[oxidative metabolism]], [[respiration]]
+### fiber [stub] (out:0 in:4)
+- Linked from: [[Apple]], [[Papaya]], [[Vegetables Ranked]], [[Xenoestrogens]]
 
-### gluten [stub] (out:0 in:4)
-- Linked from: [[grains]], [[Oats]], [[White Rice]], [[Whole Wheat]]
+### GABA [stub] (out:0 in:4)
+- Linked from: [[Gelatin]], [[Glycine]], [[Sleep]], [[Sleep Restoration]]
 
-### histamine [stub] (out:0 in:4)
-- Linked from: [[anti-inflammatory]], [[endotoxin absorption]], [[lactic acid production]], [[Wine]]
+### glucagon [stub] (out:0 in:4)
+- Linked from: [[Cream]], [[Free Fatty Acids]], [[Insulin]], [[Randle Cycle]]
 
-### lipolysis [stub] (out:0 in:4)
-- Linked from: [[Guava]], [[Honey]], [[Oranges]], [[Seed Oils]]
+### glucose-and-sucrose-for-diabetes [stub] (out:0 in:4)
+- Linked from: [[Fructose]], [[Insulin]], [[Randle Cycle]], [[Sucrose]]
 
-### MDA [stub] (out:0 in:4)
-- Linked from: [[age pigment]], [[free radicals]], [[longevity]], [[nutrition]]
+### heart-and-hormones [stub] (out:0 in:4)
+- Linked from: [[Intermittent Fasting]], [[Randle Cycle]], [[Testosterone]], [[Vitamin K]]
 
-### stearic-acid [stub] (out:0 in:4)
-- Linked from: [[Cocoa Butter]], [[Ghee]], [[Lard]], [[Tallow]]
+### heart-disease [stub] (out:0 in:4)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]], [[Hypothyroidism]], [[Iron]]
 
-### 2008-10-31-other-hope-for-health-hope-for-health-thyroid [stub] (out:0 in:3)
-- Linked from: [[Glucose]], [[Iodine]], [[Potassium]]
+### hyperventilation [stub] (out:0 in:4)
+- Linked from: [[Bag Breathing]], [[Baking Soda]], [[Lactic Acid]], [[Mexican Coke]]
 
-### 2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule [stub] (out:0 in:3)
-- Linked from: [[Heart Disease]], [[Hypertension]], [[Randle Cycle]]
+### irons-dangers [stub] (out:0 in:4)
+- Linked from: [[Copper]], [[Dopamine]], [[Iron]], [[Vitamin E]]
+
+### metabolism [stub] (out:0 in:4)
+- Linked from: [[Grapes]], [[Ice Cream]], [[Lamb]], [[Niacinamide]]
+
+### milk-in-context-allergies-ecology-and-some-myths [stub] (out:0 in:4)
+- Linked from: [[Calcium]], [[Cheese]], [[Milk]], [[Vitamin D]]
+
+### oleic-acid [stub] (out:0 in:4)
+- Linked from: [[Cocoa Butter]], [[Ghee]], [[Lard]], [[Mead Acid]]
+
+### osteoporosis-aging-tissue-renewal-and-product-science [stub] (out:0 in:4)
+- Linked from: [[Copper]], [[Prolactin]], [[Vitamin D]], [[Vitamin K]]
+
+### oxidative stress [stub] (out:0 in:4)
+- Linked from: [[Beef]], [[Bone Broth]], [[Guava]], [[Lamb]]
+
+### saturated-fat [stub] (out:0 in:4)
+- Linked from: [[Cocoa Butter]], [[Ghee]], [[Saturated Fat]], [[Tallow]]
+
+### saturated-fats [stub] (out:0 in:4)
+- Linked from: [[Age Pigment]], [[Aromatase]], [[Endotoxin]], [[Glycine]]
+
+### sodium [stub] (out:0 in:4)
+- Linked from: [[Baking Soda]], [[Banana]], [[Magnesium]], [[TSH]]
+
+### steroids-thyroid [stub] (out:0 in:4)
+- Linked from: [[DHEA]], [[Hypothyroidism]], [[Liver]], [[Pregnenolone]]
+
+### thymus [stub] (out:0 in:4)
+- Linked from: [[DHEA]], [[Intermittent Fasting]], [[Melatonin]], [[Progesterone]]
+
+### transthyretin [stub] (out:0 in:4)
+- Linked from: [[Dietary Fats Ranked]], [[Linoleic Acid]], [[TSH]], [[Vitamin A]]
+
+### using-sunlight-to-sustain-life [stub] (out:0 in:4)
+- Linked from: [[Intermittent Fasting]], [[Melatonin]], [[Sleep]], [[Sleep Restoration]]
+
+### vegetables [stub] (out:0 in:4)
+- Linked from: [[Apple]], [[Bamboo Shoots]], [[Carrot Salad]], [[Vegetables Ranked]]
+
+### #43-body-temperature-inflammation-and-aging-copper-and-thyroid-mrna-vaccines-and-infertility [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Iron]], [[Temperature and Pulse Tracking]]
+
+### #67-weaponized-art-and-language-iron-overload-ant-physiology-pth-lactic-acid-with-ray-peat [stub] (out:0 in:3)
+- Linked from: [[Age Pigment]], [[Aromatase]], [[Iron]]
+
+### 2010-04-26-politics-and-science-released-2019-politics-science-digestion [stub] (out:0 in:3)
+- Linked from: [[Bamboo Shoots]], [[Cascara Sagrada]], [[Endotoxin]]
 
 ### 2010-11-19-ask-the-herb-doctor-ask-the-herb-doctor-endotoxins [stub] (out:0 in:3)
-- Linked from: [[Antibiotic]], [[Cascara Sagrada]], [[Digestion]]
+- Linked from: [[Cascara Sagrada]], [[Endotoxin]], [[Starch]]
 
-### 2011-03-15-east-west-healing-east-west-healing-estrogen-vs-progesterone-and-the-warburg-effect [stub] (out:0 in:3)
-- Linked from: [[Coconut Oil]], [[Edema]], [[Osteoporosis]]
+### 2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-stress [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Endotoxin]], [[Starch]]
 
-### 2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii [stub] (out:0 in:3)
-- Linked from: [[Fruit]], [[Glucose]], [[Sugar]]
+### 2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances [stub] (out:0 in:3)
+- Linked from: [[DHEA]], [[Linoleic Acid]], [[Pregnenolone]]
 
-### 2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair [stub] (out:0 in:3)
-- Linked from: [[Hypertension]], [[Milk]], [[Seed Oils]]
+### 2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i [stub] (out:0 in:3)
+- Linked from: [[Apple]], [[Intermittent Fasting]], [[Tryptophan]]
 
-### 2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-phosphate-and-calcium-metabolism [stub] (out:0 in:3)
-- Linked from: [[calcification]], [[parathyroid hormone]], [[White Rice]]
+### 2012-08-17-ask-the-herb-doctor-hot-flashes-night-sweats [stub] (out:0 in:3)
+- Linked from: [[Sleep]], [[Sleep Restoration]], [[Xenoestrogens]]
 
-### 2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die [stub] (out:0 in:3)
-- Linked from: [[Bone Broth]], [[Fruit]], [[Niacin]]
+### 2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Randle Cycle]], [[Starch]]
 
-### 2014-06-02-its-rainmaking-time-its-rainmaking-time-june-2014 [stub] (out:0 in:3)
-- Linked from: [[Edema]], [[Orange Juice]], [[Osteoporosis]]
+### 2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials [stub] (out:0 in:3)
+- Linked from: [[Aromatase]], [[Broda Barnes]], [[Coffee]]
 
-### 2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more [stub] (out:0 in:3)
-- Linked from: [[Fatigue]], [[Metabolism]], [[oxidative metabolism]]
+### 2014-10-17-ask-the-herb-doctor-ask-the-herb-doctor-longevity [stub] (out:0 in:3)
+- Linked from: [[Intermittent Fasting]], [[Lard]], [[Tallow]]
 
-### 2016-08-19-ask-the-herb-doctor-ask-the-herb-doctor-cancer [stub] (out:0 in:3)
-- Linked from: [[Amino Acids]], [[Cysteine]], [[Glutamate]]
+### 2015-01-16-ask-the-herb-doctor-ask-the-herb-doctor-digestion-and-emotion [stub] (out:0 in:3)
+- Linked from: [[Beans]], [[Endotoxin]], [[Glucose]]
 
-### 2018-05-18-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-2 [stub] (out:0 in:3)
-- Linked from: [[Estrogen]], [[Progesterone]], [[Serotonin]]
+### 2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-breast-cancer [stub] (out:0 in:3)
+- Linked from: [[Aromatase]], [[Grapefruit]], [[Guava]]
 
-### 2019-01-24-one-radio-network-one-radio-network-fats-and-questions [stub] (out:0 in:3)
-- Linked from: [[Avocado]], [[Saturated Fat]], [[Unsaturated Fats]]
+### 2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Gelatin]], [[Phosphate]]
 
-### 2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars [stub] (out:0 in:3)
-- Linked from: [[estradiol]], [[menopause]], [[parathyroid hormone]]
+### 2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more [stub] (out:0 in:3)
+- Linked from: [[Magnesium]], [[Soy]], [[Vitamin E]]
+
+### 2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2 [stub] (out:0 in:3)
+- Linked from: [[DHEA]], [[Dopamine]], [[Prolactin]]
+
+### 2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Randle Cycle]], [[Vitamin D]]
+
+### 2019-03-19-one-radio-network-one-radio-network-health-of-the-human-body [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Coffee]], [[Temperature and Pulse Tracking]]
+
+### 2019-09-17-one-radio-network-one-radio-network-fascinating-insights-into-mr-thyroid [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Hypothyroidism]], [[TSH]]
+
+### 2019-09-20-ask-the-herb-doctor-ask-the-herb-doctor-education-and-reeducation [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Learned Helplessness]], [[Melatonin]]
+
+### 2019-11-15-ask-the-herb-doctor-ask-the-herb-doctor-tryptophan [stub] (out:0 in:3)
+- Linked from: [[Gelatin]], [[Prolactin]], [[Tryptophan]]
+
+### 2020-01-16-jodellefit-jodellefit-insulin-resistance-vegans-low-cortisol-bone-broth-and-coconut [stub] (out:0 in:3)
+- Linked from: [[Bone Broth]], [[Carrot Salad]], [[Olive Oil]]
+
+### 2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas [stub] (out:0 in:3)
+- Linked from: [[Eggs]], [[Lactic Acid]], [[Melatonin]]
+
+### 2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway [stub] (out:0 in:3)
+- Linked from: [[Magnesium]], [[Potatoes]], [[White Rice]]
 
 ### 2020-11-20-ask-the-herb-doctor-ask-the-herb-doctor-november-2020-kmud [stub] (out:0 in:3)
 - Linked from: [[Bamboo Shoots]], [[Carrot Salad]], [[Mushrooms]]
 
-### 2021-05-21-ask-the-herb-doctor-ask-the-herb-doctor-may-2021-kmud [stub] (out:0 in:3)
-- Linked from: [[Berries]], [[Grapes]], [[Spinach]]
+### 2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud [stub] (out:0 in:3)
+- Linked from: [[Coffee]], [[Iron]], [[Vitamin K]]
 
-### 2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body [stub] (out:0 in:3)
-- Linked from: [[Cancer]], [[Honey]], [[Oxidation]]
+### 2021-12-17-ask-the-herb-doctor-ask-the-herb-doctor-the-hormones-behind-inflammation [stub] (out:0 in:3)
+- Linked from: [[Endotoxin]], [[Tryptophan]], [[Whole Wheat]]
 
-### 2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation [stub] (out:0 in:3)
-- Linked from: [[Bamboo Shoots]], [[Estrogen]], [[Progesterone]]
+### 55-bioenergetic-nutrition-basics-the-ray-peat-diet-appetite-and-metabolism-with-ray-peat [stub] (out:0 in:3)
+- Linked from: [[Gelatin]], [[Liver]], [[Tryptophan]]
 
-### bohr-effect [stub] (out:0 in:3)
-- Linked from: [[hyperventilation]], [[oxygen consumption]], [[respiration]]
+### age-pigment-cause-and-effect-of-aging-and-stress [stub] (out:0 in:3)
+- Linked from: [[Age Pigment]], [[Iron]], [[Vitamin E]]
 
-### dopamine [stub] (out:0 in:3)
-- Linked from: [[Amino Acids]], [[LSD]], [[Oysters]]
+### amino acids [stub] (out:0 in:3)
+- Linked from: [[Bone Broth]], [[Chicken]], [[Collagen]]
 
-### lactose [stub] (out:0 in:3)
-- Linked from: [[Cream]], [[Ghee]], [[Honey]]
+### B vitamins [stub] (out:0 in:3)
+- Linked from: [[Niacinamide]], [[Potatoes]], [[Vitamin B12]]
 
-### melatonin [stub] (out:0 in:3)
-- Linked from: [[Cherries]], [[Serotonin]], [[Tryptophan]]
+### bacteria [stub] (out:0 in:3)
+- Linked from: [[Apple]], [[Cherries]], [[Dates]]
 
-### Migraine [stub] (out:0 in:3)
-- Linked from: [[Bag Breathing]], [[endotoxin]], [[LSD]]
+### basal-metabolic-rate [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Temperature and Pulse Tracking]], [[TSH]]
 
-### oleic-acid [stub] (out:0 in:3)
-- Linked from: [[Cocoa Butter]], [[Ghee]], [[Lard]]
+### coenzyme-q10 [stub] (out:0 in:3)
+- Linked from: [[Cholesterol]], [[Vitamin E]], [[Vitamin K]]
+
+### comparison-of-progesterone-and-estrogen [stub] (out:0 in:3)
+- Linked from: [[Estrogen]], [[Progesterone]], [[Prolactin]]
+
+### conjugated-linoleic-acid [stub] (out:0 in:3)
+- Linked from: [[Ghee]], [[Linoleic Acid]], [[Protein Sources Ranked]]
+
+### cytochrome-oxidase [stub] (out:0 in:3)
+- Linked from: [[Fish Oil]], [[Liver]], [[Randle Cycle]]
+
+### darkness-water-osteoporosis [stub] (out:0 in:3)
+- Linked from: [[Magnesium]], [[Prolactin]], [[Sleep]]
+
+### endorphins [stub] (out:0 in:3)
+- Linked from: [[Aromatase]], [[Free Fatty Acids]], [[Randle Cycle]]
+
+### energy-metabolism [stub] (out:0 in:3)
+- Linked from: [[Glucose]], [[Lactic Acid]], [[Nuts]]
+
+### estradiol [stub] (out:0 in:3)
+- Linked from: [[Alcohol]], [[Beverages Ranked]], [[Wine]]
+
+### fats-functions-malfunctions [stub] (out:0 in:3)
+- Linked from: [[Intermittent Fasting]], [[Linoleic Acid]], [[Liver]]
+
+### food-junk-and-some-mystery-ailments-fatigue-alzheimers-colitis-immunodeficiency [stub] (out:0 in:3)
+- Linked from: [[Endotoxin]], [[Histamine]], [[Starch]]
+
+### gluten [stub] (out:0 in:3)
+- Linked from: [[Oats]], [[White Rice]], [[Whole Wheat]]
+
+### glycolysis [stub] (out:0 in:3)
+- Linked from: [[Glucose]], [[Lactic Acid]], [[Soy]]
+
+### hans-selye [stub] (out:0 in:3)
+- Linked from: [[Cocoa Butter]], [[Progesterone]], [[Salt]]
+
+### hypertension [stub] (out:0 in:3)
+- Linked from: [[Hypothyroidism]], [[Salt]], [[Vitamin K]]
+
+### lactic-acid-production [stub] (out:0 in:3)
+- Linked from: [[Glucose]], [[Lactic Acid]], [[Seed Oils]]
+
+### leakiness-aging-and-cancer [stub] (out:0 in:3)
+- Linked from: [[Gelatin]], [[Glycine]], [[Histamine]]
+
+### lectins [stub] (out:0 in:3)
+- Linked from: [[Beans]], [[Protein Sources Ranked]], [[Vegetables Ranked]]
+
+### multiple-sclerosis-and-other-hormone-related-brain-syndromes [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Pregnenolone]], [[Prolactin]]
+
+### naringenin [stub] (out:0 in:3)
+- Linked from: [[Aromatase]], [[Beverages Ranked]], [[Grapefruit]]
+
+### otto-warburg [stub] (out:0 in:3)
+- Linked from: [[Broda Barnes]], [[Carbon Dioxide]], [[Thyroid]]
 
 ### pectin [stub] (out:0 in:3)
 - Linked from: [[Apple]], [[Cherries]], [[Dates]]
 
-### phytoestrogens [stub] (out:0 in:3)
-- Linked from: [[Alcohol]], [[Beer]], [[Wine]]
+### progesterone-pregnenolone-dhea-three-youth-associated-hormones [stub] (out:0 in:3)
+- Linked from: [[DHEA]], [[Pregnenolone]], [[Testosterone]]
 
-### sucrose [stub] (out:0 in:3)
-- Linked from: [[blood sugar]], [[Chocolate]], [[Mexican Coke]]
+### proline [stub] (out:0 in:3)
+- Linked from: [[Gelatin]], [[Glycine]], [[Protein Sources Ranked]]
 
-### temperature [stub] (out:0 in:3)
-- Linked from: [[Broda Barnes]], [[oxygen consumption]], [[Thyroid Supplement]]
+### prostate-cancer [stub] (out:0 in:3)
+- Linked from: [[Prolactin]], [[Testosterone]], [[Vitamin A]]
 
-### Vitamin-K2 [stub] (out:0 in:3)
-- Linked from: [[calcification]], [[Ghee]], [[nutrition]]
+### substantia-nigra [stub] (out:0 in:3)
+- Linked from: [[Aspirin]], [[Copper]], [[Dopamine]]
 
-### 19-philosophy-and-physiology [stub] (out:0 in:2)
-- Linked from: [[Antibiotic]], [[LSD]]
+### suitable-fats-unsuitable-fats-issues-in-nutrition [stub] (out:0 in:3)
+- Linked from: [[Fish Oil]], [[Linoleic Acid]], [[Mead Acid]]
 
-### 2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol [stub] (out:0 in:2)
-- Linked from: [[Cholesterol]], [[Diabetes]]
+### t4 [stub] (out:0 in:3)
+- Linked from: [[Hypothyroid Recovery]], [[Liver]], [[Temperature and Pulse Tracking]]
 
-### 2009-10-01-ask-the-herb-doctor-ask-the-herb-doctor-food-additives [stub] (out:0 in:2)
-- Linked from: [[Olive Oil]], [[Potassium]]
+### the-dark-side-of-stress-learned-helplessness [stub] (out:0 in:3)
+- Linked from: [[Histamine]], [[Learned Helplessness]], [[Sleep]]
 
-### 2010-04-26-politics-and-science-released-2019-politics-science-digestion [stub] (out:0 in:2)
-- Linked from: [[Bamboo Shoots]], [[Cascara Sagrada]]
+### the-great-fish-oil-experiment [stub] (out:0 in:3)
+- Linked from: [[Fish Oil]], [[Linoleic Acid]], [[Randle Cycle]]
+
+### thyroid-insomnia-and-the-insanities-commonalities-in-disease [stub] (out:0 in:3)
+- Linked from: [[Dopamine]], [[Sleep]], [[Sleep Restoration]]
+
+### tissue-bound-estrogen-in-aging [stub] (out:0 in:3)
+- Linked from: [[Aromatase]], [[Estrogen]], [[Liver]]
+
+### unsaturated-fatty-acids-nutritionally-essential-or-toxic [stub] (out:0 in:3)
+- Linked from: [[Intermittent Fasting]], [[Linoleic Acid]], [[Mead Acid]]
+
+### weight-loss [stub] (out:0 in:3)
+- Linked from: [[Intermittent Fasting]], [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
+
+### when-energy-fails-edema-heart-failure-hypertension-sarcopenia-etc [stub] (out:0 in:3)
+- Linked from: [[Copper]], [[Randle Cycle]], [[Salt]]
+
+### 2008-09-11-politics-and-science-politics-science-thyroid-and-regeneration [stub] (out:0 in:2)
+- Linked from: [[Hypothyroidism]], [[Tryptophan]]
+
+### 2010-09-17-sugar-i [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
 ### 2011-01-18-eastwest-healing-eastwest-healing-inflammation [stub] (out:0 in:2)
-- Linked from: [[Immune System]], [[Tryptophan]]
+- Linked from: [[Endotoxin]], [[Tryptophan]]
 
-### 2011-01-21-ask-the-herb-doctor-ask-the-herb-doctor-inflammation-i [stub] (out:0 in:2)
-- Linked from: [[Coffee]], [[Inflammation]]
-
-### 2011-02-22-eastwest-healing-eastwest-healing-the-thyroid [stub] (out:0 in:2)
-- Linked from: [[Carrot Salad]], [[thyroid function]]
-
-### 2011-03-15-eastwest-healing-eastwest-healing-estrogen-vs-progesterone [stub] (out:0 in:2)
-- Linked from: [[Glucose]], [[Prolactin]]
-
-### 2011-03-18-ask-the-herb-doctor-ask-the-herb-doctor-fukushima-radiation [stub] (out:0 in:2)
-- Linked from: [[Coffee]], [[Milk]]
-
-### 2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-relating-to-serotonin-and-melatonin [stub] (out:0 in:2)
-- Linked from: [[Anxiety]], [[Banana]]
-
-### 2011-07-04-its-rainmaking-time-it-s-rainmaking-time-life-supporting-substances [stub] (out:0 in:2)
-- Linked from: [[Coffee]], [[Fish Oil]]
-
-### 2011-07-04-its-rainmaking-time-its-rainmaking-time-july-2011 [stub] (out:0 in:2)
-- Linked from: [[Alzheimer's Disease]], [[Coconut Oil]]
-
-### 2011-07-12-eastwest-healing-eastwest-healing-qa-i [stub] (out:0 in:2)
-- Linked from: [[Hypothyroidism]], [[Sugar]]
-
-### 2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-july-2011 [stub] (out:0 in:2)
-- Linked from: [[Vitamin D]], [[Vitamin K]]
-
-### 2011-08-19-ask-the-herb-doctor-ask-the-herb-doctor-milk [stub] (out:0 in:2)
-- Linked from: [[Raw Milk]], [[Yogurt]]
-
-### 2011-11-16-kmud-generative-energy [stub] (out:0 in:2)
-- Linked from: [[age pigment]], [[bioenergetics]]
+### 2011-07-15-ask-the-herb-doctor-hair-loss-inflammation-osteoporosis [stub] (out:0 in:2)
+- Linked from: [[Prolactin]], [[Xenoestrogens]]
 
 ### 2011-12-15-eastwest-healing-eastwest-healing-questions-and-answers-ii [stub] (out:0 in:2)
-- Linked from: [[Fatigue]], [[Immune System]]
+- Linked from: [[Aromatase]], [[Intermittent Fasting]]
 
-### 2012-01-22-politics-and-science-politics-science-progesterone-part-1 [stub] (out:0 in:2)
-- Linked from: [[Alzheimer's Disease]], [[Progesterone]]
+### 2012-01-07-politics-and-science-politics-science-food-quality [stub] (out:0 in:2)
+- Linked from: [[Eggs]], [[Yogurt]]
 
-### 2012-02-17-ask-the-herb-doctor-ask-the-herb-doctor-cancer-treatment [stub] (out:0 in:2)
-- Linked from: [[Cancer]], [[Otto Warburg]]
+### 2012-02-22-politics-and-science-politics-science-two-hour-fundraiser-ii [stub] (out:0 in:2)
+- Linked from: [[Broda Barnes]], [[DHEA]]
 
 ### 2012-03-16-ask-the-herb-doctor-ask-the-herb-doctor-acidity-x-alkalinity [stub] (out:0 in:2)
-- Linked from: [[Oxidation]], [[Yogurt]]
+- Linked from: [[Magnesium]], [[Yogurt]]
 
-### 2012-05-18-politics-and-science-politics-science-autoimmune-and-movement-disorders [stub] (out:0 in:2)
-- Linked from: [[Aging]], [[Hypothyroidism]]
+### 2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Melatonin]]
 
-### 2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-and-diabetes [stub] (out:0 in:2)
-- Linked from: [[Edema]], [[Liver]]
+### 2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats-the-relationship-to-stress-aging-pm [stub] (out:0 in:2)
+- Linked from: [[Lard]], [[Tallow]]
 
-### 2013-02-20-politics-and-science-politics-science-questions-and-answers-i [stub] (out:0 in:2)
-- Linked from: [[Antibiotic]], [[Ice Cream]]
+### 2012-10-19-ask-the-herb-doctor-ask-the-herb-doctor-antioxidants [stub] (out:0 in:2)
+- Linked from: [[Vitamin E]], [[Vitamin K]]
 
-### 2013-07-17-east-west-healing-east-west-healing-ray-peat-on-metabolism-cancer-exercise [stub] (out:0 in:2)
-- Linked from: [[Vitamin E]], [[Warburg Effect]]
+### 2013-02-15-ask-the-herb-doctor-weight-gain [stub] (out:0 in:2)
+- Linked from: [[Sleep]], [[Sleep Restoration]]
 
-### 2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i [stub] (out:0 in:2)
-- Linked from: [[Insulin]], [[Randle Cycle]]
+### 2013-02-15-weight-gain [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
-### 2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-and-the-gut-part-1 [stub] (out:0 in:2)
-- Linked from: [[Gelatin]], [[Warburg Effect]]
+### 2013-04-20-ask-the-herb-doctor-ask-the-herb-doctor-hormone-replacement-therapy [stub] (out:0 in:2)
+- Linked from: [[Melatonin]], [[Prolactin]]
 
-### 2016-09-16-ask-the-herb-doctor-ask-the-herb-doctor-antioxidant-theory-and-the-continued-war-on-cancer [stub] (out:0 in:2)
-- Linked from: [[Cancer]], [[Glucose]]
+### 2013-05-17-ask-the-herb-doctor-ask-the-herb-doctor-heart-i [stub] (out:0 in:2)
+- Linked from: [[Bamboo Shoots]], [[Carrot Salad]]
 
-### 2017-06-16-ask-the-herb-doctor-ask-the-herb-doctor-language-and-criticism-estrogen-part-1 [stub] (out:0 in:2)
-- Linked from: [[Estrogen]], [[Pregnenolone]]
+### 2013-09-20-ask-the-herb-doctor-ask-the-herb-doctor-learned-helplessness-nervous-system-and-thyroid-questionaire [stub] (out:0 in:2)
+- Linked from: [[Eggs]], [[Learned Helplessness]]
 
-### 2017-09-15-ask-the-herb-doctor-ask-the-herb-doctor-california-proposition-65 [stub] (out:0 in:2)
-- Linked from: [[Cancer]], [[PUFA (Polyunsaturated Fatty Acids)]]
+### 2013-11-15-ask-the-herb-doctor-hashimotos [stub] (out:0 in:2)
+- Linked from: [[Sleep]], [[Sleep Restoration]]
 
-### 2018-03-16-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1 [stub] (out:0 in:2)
-- Linked from: [[Mushrooms]], [[Progesterone]]
+### 2013-11-15-hashimotos-temperature-pulse [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
-### 2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-2 [stub] (out:0 in:2)
-- Linked from: [[Broda Barnes]], [[Otto Warburg]]
+### 2014-11-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide [stub] (out:0 in:2)
+- Linked from: [[Dopamine]], [[Magnesium]]
 
-### 2019-03-19-one-radio-network-one-radio-network-march-2019 [stub] (out:0 in:2)
-- Linked from: [[Heart Disease]], [[Orange Juice]]
+### 2015-02-20-ask-the-herb-doctor-ask-the-herb-doctor-uses-of-urea [stub] (out:0 in:2)
+- Linked from: [[Fish Oil]], [[Intermittent Fasting]]
 
-### 2019-04-19-ask-the-herb-doctor-ask-the-herb-doctor-particles [stub] (out:0 in:2)
-- Linked from: [[Estrogen]], [[Progesterone]]
+### 2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-vitamin-d [stub] (out:0 in:2)
+- Linked from: [[Phosphate]], [[Vitamin D]]
 
-### 2019-04-27-jodellefit-jodellefit-stress-and-your-health [stub] (out:0 in:2)
-- Linked from: [[Cortisol]], [[Stress]]
+### 2016-12-16-food [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
-### 2019-07-18-one-radio-network-one-radio-network [stub] (out:0 in:2)
-- Linked from: [[Hypothyroidism]], [[Milk]]
+### 2017-05-19-ask-the-herb-doctor-endocrinology-part-3 [stub] (out:0 in:2)
+- Linked from: [[Sleep]], [[Sleep Restoration]]
 
-### 2019-07-18-one-radio-network-one-radio-network-milk [stub] (out:0 in:2)
-- Linked from: [[Anxiety]], [[Raw Milk]]
+### 2017-06-16-ask-the-herb-doctor-language-and-criticism-estrogen-part-1 [stub] (out:0 in:2)
+- Linked from: [[Estrogen]], [[Xenoestrogens]]
 
-### 2019-07-19-ask-the-herb-doctor-ask-the-herb-doctor-herbalist-sophie-lamb [stub] (out:0 in:2)
-- Linked from: [[Alcohol]], [[Beer]]
+### 2019-03-15-ask-the-herb-doctor-ask-the-herb-doctor-viruses [stub] (out:0 in:2)
+- Linked from: [[Grapefruit]], [[Oranges]]
 
-### 2019-08-20-one-radio-network-one-radio-network-vitamin-d-thyroid-evolving-consciously [stub] (out:0 in:2)
-- Linked from: [[Bone Broth]], [[Glycine]]
+### 2019-07-19-ask-the-herb-doctor-herbalist-sophie-lamb [stub] (out:0 in:2)
+- Linked from: [[Sleep]], [[Sleep Restoration]]
 
-### 2019-09-10-jodellefit-jodellefit-how-to-fix-your-digestion-poop [stub] (out:0 in:2)
-- Linked from: [[Carrot Salad]], [[Mushrooms]]
+### 2019-11-12-jodellefit-jodellefit-listener-q-a-calories-cortisol-cellulite-exercise-ephedra-more [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Intermittent Fasting]]
 
-### 2019-11-12-jodellefit-jodellefit-listener-qa-calories-cortisol-cellulite [stub] (out:0 in:2)
-- Linked from: [[Hypothyroidism]], [[Obesity]]
+### 2019-12-17-one-radio-network-one-radio-network-top-contrarian-on-health [stub] (out:0 in:2)
+- Linked from: [[Phosphate]], [[Randle Cycle]]
 
-### 2020-02-17-one-radio-network-one-radio-network-menopause-estrogen-thyroid-coronavirus-and-glaucoma [stub] (out:0 in:2)
-- Linked from: [[Cyproheptadine]], [[Depression]]
-
-### 2020-03-16-one-radio-network-one-radio-network-what-is-a-virus-anyway [stub] (out:0 in:2)
-- Linked from: [[Potatoes]], [[White Rice]]
+### 2020-02-21-ask-the-herb-doctor-ask-the-herb-doctor-vibrations-frequencies-part-2 [stub] (out:0 in:2)
+- Linked from: [[Vitamin E]], [[Vitamin K]]
 
 ### 2021-03-19-ask-the-herb-doctor-ask-the-herb-doctor-march-2021-kmud [stub] (out:0 in:2)
 - Linked from: [[Oysters]], [[Shellfish]]
 
-### 2022-11-01-ask-the-herb-doctor-ask-the-herb-doctor-november-2022-kmud [stub] (out:0 in:2)
-- Linked from: [[Oxidation]], [[Saturated Fat]]
+### 2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud [stub] (out:0 in:2)
+- Linked from: [[Phosphate]], [[Vitamin D]]
+
+### 2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022-kmud [stub] (out:0 in:2)
+- Linked from: [[Broda Barnes]], [[Soy]]
+
+### 2025-11-28-ask-the-herb-doctor-the-hormones-behind-inflammation [stub] (out:0 in:2)
+- Linked from: [[Bamboo Shoots]], [[Xenoestrogens]]
+
+### 38-in-defense-of-mexican-coke-the-authoritarian-metabolism-symbols-of-an-alien-sky-astrology [stub] (out:0 in:2)
+- Linked from: [[Mexican Coke]], [[Sucrose]]
+
+### 55-bioenergetic-nutrition-basics [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
 
 ### 80-world-war-3-heavy-metals-progesterone-for-hair-loss-t3-to-t4-thyroid-ratio-with-ray-peat [stub] (out:0 in:2)
 - Linked from: [[Grapes]], [[Oranges]]
 
-### altitude [stub] (out:0 in:2)
-- Linked from: [[carbon dioxide]], [[respiration]]
+### acetazolamide [stub] (out:0 in:2)
+- Linked from: [[Phosphate]], [[Sleep]]
 
-### ammonia [stub] (out:0 in:2)
-- Linked from: [[glycolysis]], [[oxidative metabolism]]
+### acetylcholine [stub] (out:0 in:2)
+- Linked from: [[Learned Helplessness]], [[Melatonin]]
 
-### apigenin [stub] (out:0 in:2)
-- Linked from: [[Grapefruit]], [[Guava]]
+### advanced-glycation-end-products [stub] (out:0 in:2)
+- Linked from: [[Randle Cycle]], [[The Anti-Stress Diet]]
 
-### arachidonic-acid [stub] (out:0 in:2)
-- Linked from: [[anti-inflammatory]], [[mitochondrial respiration]]
+### aging-eyes-infant-eyes-and-excitable-tissues [stub] (out:0 in:2)
+- Linked from: [[Age Pigment]], [[Melatonin]]
 
-### bile [stub] (out:0 in:2)
-- Linked from: [[detoxification]], [[Oats]]
+### allopregnenolone [stub] (out:0 in:2)
+- Linked from: [[Dopamine]], [[Prolactin]]
+
+### Antibiotics [stub] (out:0 in:2)
+- Linked from: [[Activated Charcoal]], [[Cascara Sagrada]]
+
+### beta-cells [stub] (out:0 in:2)
+- Linked from: [[Insulin]], [[Randle Cycle]]
+
+### brain-aging [stub] (out:0 in:2)
+- Linked from: [[DHEA]], [[Pregnenolone]]
+
+### bromocriptine [stub] (out:0 in:2)
+- Linked from: [[Dopamine]], [[Prolactin]]
 
 ### butyric-acid [stub] (out:0 in:2)
 - Linked from: [[Cocoa Butter]], [[Ghee]]
 
-### carrageenan [stub] (out:0 in:2)
-- Linked from: [[Cream]], [[Raw Milk]]
+### cardiolipin [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[Randle Cycle]]
 
-### carrots [stub] (out:0 in:2)
-- Linked from: [[Cascara Sagrada]], [[vegetables]]
+### Carotene [stub] (out:0 in:2)
+- Linked from: [[Broda Barnes]], [[Vitamin A]]
 
 ### casein [stub] (out:0 in:2)
-- Linked from: [[Ghee]], [[Protein]]
+- Linked from: [[Cheese]], [[Ghee]]
 
-### constipation [stub] (out:0 in:2)
-- Linked from: [[Cascara Sagrada]], [[Digestion]]
+### ceruloplasmin [stub] (out:0 in:2)
+- Linked from: [[Copper]], [[Iron]]
 
-### epigenetics [stub] (out:0 in:2)
-- Linked from: [[genetics]], [[lamarck]]
+### cod-liver-oil [stub] (out:0 in:2)
+- Linked from: [[Fish Oil]], [[Vitamin A]]
 
-### fluoride [stub] (out:0 in:2)
-- Linked from: [[Borax]], [[Tea]]
+### COX-2 [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Mead Acid]]
+
+### CRH [stub] (out:0 in:2)
+- Linked from: [[Cortisol]], [[Endotoxin]]
+
+### cynomel [stub] (out:0 in:2)
+- Linked from: [[Hypothyroid Recovery]], [[Temperature and Pulse Tracking]]
+
+### cyproheptadine [stub] (out:0 in:2)
+- Linked from: [[Histamine]], [[Sleep]]
+
+### cytochrome-c-oxidase [stub] (out:0 in:2)
+- Linked from: [[Copper]], [[Iron]]
+
+### cytokines [stub] (out:0 in:2)
+- Linked from: [[Aspirin]], [[Free Fatty Acids]]
+
+### deiodinase [stub] (out:0 in:2)
+- Linked from: [[Hypothyroid Recovery]], [[Iodine]]
+
+### detoxification [stub] (out:0 in:2)
+- Linked from: [[Bone Broth]], [[Oranges]]
+
+### diphenhydramine [stub] (out:0 in:2)
+- Linked from: [[Histamine]], [[Sleep]]
+
+### energy production [stub] (out:0 in:2)
+- Linked from: [[Chocolate]], [[Honey]]
+
+### epilepsy [stub] (out:0 in:2)
+- Linked from: [[Gelatin]], [[Magnesium]]
+
+### estrogen-and-brain-aging-in-men-and-women [stub] (out:0 in:2)
+- Linked from: [[Estrogen]], [[Progesterone]]
+
+### excitotoxicity [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[Linoleic Acid]]
+
+### exercise [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
+
+### fatigue-aging-and-recuperation [stub] (out:0 in:2)
+- Linked from: [[Aspirin]], [[Glycine]]
+
+### fertility [stub] (out:0 in:2)
+- Linked from: [[Aspirin]], [[Vitamin E]]
+
+### free-radicals [stub] (out:0 in:2)
+- Linked from: [[Cholesterol]], [[Free Radicals]]
 
 ### fruit juice [stub] (out:0 in:2)
 - Linked from: [[White Rice]], [[Whole Wheat]]
 
-### glutathione [stub] (out:0 in:2)
-- Linked from: [[Amino Acids]], [[Cysteine]]
+### generative-energy-34 [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Randle Cycle]]
 
-### ketogenic diet [stub] (out:0 in:2)
-- Linked from: [[Randle Cycle]], [[Warburg Effect]]
+### generative-energy-36 [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Carbon Dioxide]]
 
-### mercury [stub] (out:0 in:2)
-- Linked from: [[Copper]], [[Selenium]]
+### genistein [stub] (out:0 in:2)
+- Linked from: [[Glycine]], [[Xenoestrogens]]
 
-### monounsaturated-fats [stub] (out:0 in:2)
-- Linked from: [[anti-inflammatory]], [[oxidative stress]]
+### gluconeogenesis [stub] (out:0 in:2)
+- Linked from: [[Cortisol]], [[The Peatmaxxing Morning Routine]]
 
-### nad [stub] (out:0 in:2)
-- Linked from: [[glycolysis]], [[Niacinamide]]
+### glutamate [stub] (out:0 in:2)
+- Linked from: [[Collagen]], [[Free Fatty Acids]]
 
-### naringenin [stub] (out:0 in:2)
-- Linked from: [[breast cancer]], [[Grapefruit]]
+### glycemic-index [stub] (out:0 in:2)
+- Linked from: [[Carbohydrate Sources Ranked]], [[Starch]]
 
-### oxidative-phosphorylation [stub] (out:0 in:2)
-- Linked from: [[Bag Breathing]], [[Vaccine]]
+### goitrogens [stub] (out:0 in:2)
+- Linked from: [[Thyroid]], [[Vegetables Ranked]]
+
+### growth hormone [stub] (out:0 in:2)
+- Linked from: [[Cortisol]], [[Prolactin]]
+
+### growth-hormone-hormone-of-stress-aging-death [stub] (out:0 in:2)
+- Linked from: [[Intermittent Fasting]], [[Sleep]]
+
+### heart-failure [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[Randle Cycle]]
+
+### hepcidin [stub] (out:0 in:2)
+- Linked from: [[Copper]], [[Iron]]
+
+### hesperidin [stub] (out:0 in:2)
+- Linked from: [[Beverages Ranked]], [[Grapefruit]]
+
+### hops [stub] (out:0 in:2)
+- Linked from: [[Alcohol]], [[Beverages Ranked]]
+
+### hot-flashes-energy-and-aging [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Randle Cycle]]
+
+### insomnia-and-hyperactivity [stub] (out:0 in:2)
+- Linked from: [[Sleep]], [[Sleep Restoration]]
+
+### interleukin-6 [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Phosphate]]
+
+### Krebs-cycle [stub] (out:0 in:2)
+- Linked from: [[Glycine]], [[Randle Cycle]]
+
+### lactase [stub] (out:0 in:2)
+- Linked from: [[Milk]], [[Raw Milk]]
+
+### lactate-vs-co2-in-wounds-sickness-and-aging-the-other-approach-to-cancer [stub] (out:0 in:2)
+- Linked from: [[Intermittent Fasting]], [[Randle Cycle]]
+
+### malondialdehyde [stub] (out:0 in:2)
+- Linked from: [[Avocado]], [[Fish Oil]]
+
+### mast-cells [stub] (out:0 in:2)
+- Linked from: [[Eggs]], [[Histamine]]
+
+### meat-organ-meat [stub] (out:0 in:2)
+- Linked from: [[Liver]], [[Phosphate]]
+
+### meat-physiology-stress-and-degenerative-physiology [stub] (out:0 in:2)
+- Linked from: [[Dopamine]], [[Gelatin]]
+
+### melanin [stub] (out:0 in:2)
+- Linked from: [[Age Pigment]], [[Copper]]
+
+### methylation [stub] (out:0 in:2)
+- Linked from: [[Carbon Dioxide]], [[Vitamin B12]]
+
+### multiple-sclerosis-protein-fats-and-progesterone [stub] (out:0 in:2)
+- Linked from: [[Magnesium]], [[Vitamin E]]
+
+### myxedema [stub] (out:0 in:2)
+- Linked from: [[Broda Barnes]], [[Hypothyroid Recovery]]
+
+### nitric oxide [stub] (out:0 in:2)
+- Linked from: [[Cortisol]], [[Wine]]
+
+### obesity [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Hypothyroidism]]
+
+### origins-of-progesterone-therapy [stub] (out:0 in:2)
+- Linked from: [[Progesterone]], [[Vitamin E]]
+
+### osteoporosis-harmful-calcification-and-nerve-muscle-malfunctions [stub] (out:0 in:2)
+- Linked from: [[Copper]], [[Magnesium]]
+
+### Otto Warburg [stub] (out:0 in:2)
+- Linked from: [[Glucose]], [[Lactic Acid]]
 
 ### palmitic-acid [stub] (out:0 in:2)
 - Linked from: [[Cocoa Butter]], [[Ghee]]
 
-### pulse-rate [stub] (out:0 in:2)
-- Linked from: [[metabolic rate]], [[thyroid function]]
+### parathyroid-hormone-pth [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Phosphate]]
+
+### persorption [stub] (out:0 in:2)
+- Linked from: [[Banana]], [[Starch]]
+
+### PGE2 [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Aspirin]]
+
+### phosphate-activation-and-aging [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Phosphate]]
+
+### phospholipase [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[Linoleic Acid]]
+
+### phosphoric-acid [stub] (out:0 in:2)
+- Linked from: [[Beverages Ranked]], [[Phosphate]]
+
+### pituitary [stub] (out:0 in:2)
+- Linked from: [[Aspirin]], [[Prolactin]]
+
+### preventing-and-treating-cancer-with-progesterone [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Progesterone]]
+
+### protective-co2-and-aging [stub] (out:0 in:2)
+- Linked from: [[Carbon Dioxide]], [[Intermittent Fasting]]
+
+### protein-bound-iodine [stub] (out:0 in:2)
+- Linked from: [[Broda Barnes]], [[TSH]]
 
 ### radiation [stub] (out:0 in:2)
 - Linked from: [[Beef]], [[Lamb]]
 
-### Red-light [stub] (out:0 in:2)
-- Linked from: [[mitochondrial respiration]], [[oxygen consumption]]
+### reductive-stress [stub] (out:0 in:2)
+- Linked from: [[Alcohol]], [[Oranges]]
+
+### regeneration-and-degeneration-types-of-inflammation-change-with-aging [stub] (out:0 in:2)
+- Linked from: [[Mead Acid]], [[Randle Cycle]]
+
+### retinol [stub] (out:0 in:2)
+- Linked from: [[Liver]], [[Vitamin A]]
+
+### rosacea-inflammation-and-aging-the-inefficiency-of-stress [stub] (out:0 in:2)
+- Linked from: [[Glycine]], [[Histamine]]
 
 ### ruminant [stub] (out:0 in:2)
 - Linked from: [[Chicken]], [[Pork]]
 
-### stomach-acid [stub] (out:0 in:2)
-- Linked from: [[endotoxin absorption]], [[Papaya]]
+### salicylic-acid [stub] (out:0 in:2)
+- Linked from: [[Aspirin]], [[Magnesium]]
 
-### t4 [stub] (out:0 in:2)
-- Linked from: [[thyroid function]], [[Thyroid Supplement]]
+### salt-energy-metabolic-rate-and-longevity [stub] (out:0 in:2)
+- Linked from: [[Salt]], [[The Anti-Stress Diet]]
+
+### saturated fats [stub] (out:0 in:2)
+- Linked from: [[Alcohol]], [[Seeds]]
+
+### serotonin-effects-in-disease-aging-and-inflammation [stub] (out:0 in:2)
+- Linked from: [[Endotoxin]], [[Serotonin]]
+
+### shock [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[Randle Cycle]]
+
+### supplements [stub] (out:0 in:2)
+- Linked from: [[The Anti-Stress Diet]], [[The Peatmaxxing Cut]]
+
+### talking-with-ray-peat-generative-energy-19 [stub] (out:0 in:2)
+- Linked from: [[Aromatase]], [[Mushrooms]]
+
+### tannins [stub] (out:0 in:2)
+- Linked from: [[Grapes]], [[The Anti-Stress Diet]]
+
+### the-dire-effects-of-estrogen-pollution [stub] (out:0 in:2)
+- Linked from: [[Estrogen]], [[Xenoestrogens]]
+
+### the-edema-of-stress [stub] (out:0 in:2)
+- Linked from: [[Copper]], [[Salt]]
 
 ### theobromine [stub] (out:0 in:2)
 - Linked from: [[Chocolate]], [[Cocoa Butter]]
 
-### tsh [stub] (out:0 in:2)
-- Linked from: [[thyroid function]], [[Thyroid Supplement]]
+### thyroid function [stub] (out:0 in:2)
+- Linked from: [[Banana]], [[Chocolate]]
+
+### thyroid-glandular [stub] (out:0 in:2)
+- Linked from: [[Hypothyroid Recovery]], [[Temperature and Pulse Tracking]]
+
+### thyroid-hormone [stub] (out:0 in:2)
+- Linked from: [[Broccoli]], [[Kale]]
+
+### thyroxine [stub] (out:0 in:2)
+- Linked from: [[Free Fatty Acids]], [[TSH]]
+
+### tyrosine [stub] (out:0 in:2)
+- Linked from: [[Dopamine]], [[Hypothyroid Recovery]]
+
+### uncoupling-proteins [stub] (out:0 in:2)
+- Linked from: [[Calcium]], [[Milk]]
 
 ### vegetable-oils [stub] (out:0 in:2)
 - Linked from: [[Cocoa Butter]], [[Tallow]]
 
-### Vitamin B2 [stub] (out:0 in:2)
-- Linked from: [[B Vitamins]], [[Vitamin B1]]
+### vitamin-b6 [stub] (out:0 in:2)
+- Linked from: [[Prolactin]], [[Tryptophan]]
 
-### vitamins [stub] (out:0 in:2)
-- Linked from: [[Fatty Acids]], [[Fish Oil]]
+### vitamin-e-estrogen-antagonist-energy-promoter-and-anti-inflammatory [stub] (out:0 in:2)
+- Linked from: [[Mead Acid]], [[Vitamin E]]
 
-### wound-healing [stub] (out:0 in:2)
-- Linked from: [[fibrosis]], [[regeneration]]
+### vitamin-K2 [stub] (out:0 in:2)
+- Linked from: [[Eggs]], [[Ghee]]
 
-### 2001-01-02-politics-and-science-politics-and-science-suppression-of-cancer-treatments [stub] (out:0 in:1)
-- Linked from: [[Otto Warburg]]
+### Warburg effect [stub] (out:0 in:2)
+- Linked from: [[Broccoli]], [[Yogurt]]
 
-### 2008-07-21-politics-and-science-politics-and-science-july-2008 [stub] (out:0 in:1)
-- Linked from: [[Coconut Oil]]
+### yellow-fat-disease [stub] (out:0 in:2)
+- Linked from: [[Age Pigment]], [[Fish Oil]]
 
-### 2008-09-11-politics-and-science-politics-and-science-september-2008 [stub] (out:0 in:1)
-- Linked from: [[Vitamin A]]
+### "Diet General" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### 2008-09-11-politics-and-science-politics-science-thyroid-and-regeneration [stub] (out:0 in:1)
-- Linked from: [[Cholesterol]]
+### "diet-general" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### 2008-10-31-other-hope-for-health-hope-for-health-october-2008 [stub] (out:0 in:1)
-- Linked from: [[Orange Juice]]
+### "Endemic goiter in Austria. Is iodine deficiency the primary cause of goiter?" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### 2009-04-20-politics-and-science-politics-science-ionizing-radiation [stub] (out:0 in:1)
-- Linked from: [[Coffee]]
+### "Iodine Injections" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### 2009-09-01-ask-the-herb-doctor-ask-the-herb-doctor-september-2009 [stub] (out:0 in:1)
-- Linked from: [[Gelatin]]
+### "Iodine" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### 2010-04-26-politics-and-science-politics-and-science-digestion [stub] (out:0 in:1)
-- Linked from: [[Digestion]]
+### "Natural Estrogens" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### "Salt, energy, metabolic rate, and longevity" (newsletter) [stub] (out:0 in:1)
+- Linked from: [[The Peatmaxxing Cut]]
+
+### "The effects on the thyroid gland of soybeans administered experimentally in healthy subjects" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### "Thyroid Therapies, Confusion and Fraud" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### "Thyroid: Misconceptions" [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### #30-lsd-serotonin-and-hallucinations-pufa-and-lipofuscin-strategy-of-tension-william-blake [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### #36-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### #36：-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events [stub] (out:0 in:1)
+- Linked from: [[Magnesium]]
+
+### #61-bodybuilding-and-steroids-progesterone-for-men-basic-bioenergetic-therapies-with-ray-peat [stub] (out:0 in:1)
+- Linked from: [[Aromatase]]
+
+### #64-life-energy-estrogen-fibrosis-calcification-process-theology-altruism-with-ray-peat [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### #64： Life ｜ Energy ｜ Estrogen ｜ Fibrosis ｜ Calcification ｜ Process Theology ｜ Altruism with Ray Peat [stub] (out:0 in:1)
+- Linked from: [[Linoleic Acid]]
+
+### #85-protein-restriction-lidocaine-for-hair-loss-brain-size-intelligence-symptom-recognition [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### 1-25-dihydroxycholecalciferol [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### 10 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 100_Years_Cancer_Metabolism_Glucose_Therapy_Snippet_002 [stub] (out:0 in:1)
+- Linked from: [[Warburg Effect — Ray Peat Research Brief]]
+
+### 100_Years_Cancer_Metabolism_Oxidative_Protection_Snippet_003 [stub] (out:0 in:1)
+- Linked from: [[Warburg Effect — Ray Peat Research Brief]]
+
+### 100_Years_Cancer_Metabolism_Warburg_Metabolic_Engine_Snippet_001 [stub] (out:0 in:1)
+- Linked from: [[Warburg Effect — Ray Peat Research Brief]]
+
+### 100_Years_of_Cancer_Metabolism_Notes [stub] (out:0 in:1)
+- Linked from: [[Warburg Effect — Ray Peat Research Brief]]
+
+### 11 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 11e098 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 12 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 13 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 13e78c [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### 14 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 15 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 16 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 17 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 17c2da [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 18 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 19 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 20 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 2008-09-11-politics-and-science-thyroid-and-regeneration [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### 2009-10-01-ask-the-herb-doctor-ask-the-herb-doctor-food-additives [stub] (out:0 in:1)
+- Linked from: [[Olive Oil]]
+
+### 2010-07-16-ask-the-herb-doctor-altitude [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
 
 ### 2010-07-16-ask-the-herb-doctor-ask-the-herb-doctor-altitude [stub] (out:0 in:1)
-- Linked from: [[Oxidation]]
+- Linked from: [[Randle Cycle]]
 
-### 2010-09-01-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
+### 2011-04-15-ask-the-herb-doctor-ask-the-herb-doctor-fukushima-ii-serotonin [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
 
-### 2010-11-01-eastwest-healing-eastwest-healing-dangers-of-pufas [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
+### 2011-06-17-ask-the-herb-doctor-ask-the-herb-doctor-serotonin-endotoxins-and-stress [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
 
-### 2010-11-18-eastwest-healing-eastwest-healing-dangers-of-pufas [stub] (out:0 in:1)
-- Linked from: [[Saturated Fat]]
+### 2011-07-04-its-rainmaking-time-its-rainmaking-time-july-2011 [stub] (out:0 in:1)
+- Linked from: [[Coconut Oil]]
 
-### 2010-12-17-ask-the-herb-doctor-ask-the-herb-doctor-december-2010 [stub] (out:0 in:1)
-- Linked from: [[Gelatin]]
-
-### 2011-02-22-eastwest-healing-eastwest-healing [stub] (out:0 in:1)
-- Linked from: [[Hypothyroidism]]
-
-### 2011-03-18-ask-the-herb-doctor-ask-the-herb-doctor-fukujima-i [stub] (out:0 in:1)
+### 2012-01-22-politics-science-progesterone-part-1 [stub] (out:0 in:1)
 - Linked from: [[Progesterone]]
 
-### 2011-05-21-ask-the-herb-doctor-ask-the-herb-doctor-misconceptions-serotonin-and-melatonin [stub] (out:0 in:1)
-- Linked from: [[Serotonin]]
+### 2012-05-12-source-nutritional-show-source-nutritional-show-brain-and-tissue-l [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
 
-### 2011-07-12-eastwest-healing-eastwest-healing-questions-and-answers-i [stub] (out:0 in:1)
-- Linked from: [[Apple]]
-
-### 2011-07-15-ask-the-herb-doctor-ask-the-herb-doctor-hair-loss-and-inflammation [stub] (out:0 in:1)
-- Linked from: [[Coffee]]
-
-### 2011-12-16-ask-the-herb-doctor-ask-the-herb-doctor-water-retention-and-salt [stub] (out:0 in:1)
-- Linked from: [[Hypertension]]
-
-### 2011-eastwest-healing-eastwest-healing-inflammation-aging-and-disease [stub] (out:0 in:1)
-- Linked from: [[pregnancy]]
-
-### 2012-01-07-politics-and-science-politics-science-food-quality [stub] (out:0 in:1)
-- Linked from: [[Yogurt]]
-
-### 2012-01-22-politics-and-science-politics-and-science-progesterone-part-1 [stub] (out:0 in:1)
-- Linked from: [[Pregnenolone]]
-
-### 2012-01-29-politics-and-science-politics-and-science-progesterone-part-2 [stub] (out:0 in:1)
-- Linked from: [[Pregnenolone]]
-
-### 2012-01-29-politics-and-science-politics-science-progesterone-part-2 [stub] (out:0 in:1)
-- Linked from: [[Osteoporosis]]
-
-### 2012-02-22-ask-the-herb-doctor-ask-the-herb-doctor-two-hour-fundraiser [stub] (out:0 in:1)
-- Linked from: [[Digestion]]
-
-### 2012-02-22-politics-and-science-politics-science-two-hour-fundraiser-i [stub] (out:0 in:1)
-- Linked from: [[Fish Oil]]
-
-### 2012-05-18-ask-the-herb-doctor-ask-the-herb-doctor-autoimmune-and-movement-disorders [stub] (out:0 in:1)
-- Linked from: [[Alzheimer's Disease]]
-
-### 2012-05-18-ask-the-herb-doctor-ask-the-herb-doctor-genetics-x-environment [stub] (out:0 in:1)
-- Linked from: [[PUFA (Polyunsaturated Fatty Acids)]]
+### 2012-06-15-ask-the-herb-doctor-ask-the-herb-doctor-cellular-repair [stub] (out:0 in:1)
+- Linked from: [[Seed Oils]]
 
 ### 2012-07-20-ask-the-herb-doctor-ask-the-herb-doctor-blood-pressure-regulation-heart-failure-and-muscle-atrophy [stub] (out:0 in:1)
-- Linked from: [[Hypertension]]
-
-### 2012-08-17-ask-the-herb-doctor-ask-the-herb-doctor-hot-flashes-night-sweats [stub] (out:0 in:1)
-- Linked from: [[Heart Disease]]
-
-### 2012-09-21-ask-the-herb-doctor-ask-the-herb-doctor-september-2012 [stub] (out:0 in:1)
 - Linked from: [[Vitamin K]]
 
 ### 2012-11-16-ask-the-herb-doctor-ask-the-herb-doctor-energetic-interactions-of-ionizing-and-non-ionizing-radiatio [stub] (out:0 in:1)
 - Linked from: [[Chocolate]]
 
-### 2012-11-23-world-puja-world-puja-november-2012 [stub] (out:0 in:1)
-- Linked from: [[Vitamin A]]
-
 ### 2013-02-15-ask-the-herb-doctor-ask-the-herb-doctor-weight-gain [stub] (out:0 in:1)
-- Linked from: [[Obesity]]
+- Linked from: [[Intermittent Fasting]]
 
-### 2013-02-15-voice-of-america-voice-of-america-water [stub] (out:0 in:1)
-- Linked from: [[Edema]]
+### 2013-02-20-politics-and-science-politics-science-questions-and-answers-i [stub] (out:0 in:1)
+- Linked from: [[Ice Cream]]
 
-### 2013-03-15-ask-the-herb-doctor-ask-the-herb-doctor-palpitations-and-cardiac-events [stub] (out:0 in:1)
-- Linked from: [[Progesterone]]
-
-### 2013-04-20-ask-the-herb-doctor-ask-the-herb-doctor-hormone-replacement-therapy [stub] (out:0 in:1)
-- Linked from: [[Estrogen]]
-
-### 2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism [stub] (out:0 in:1)
-- Linked from: [[Lactic Acid]]
+### 2013-06-21-ask-the-herb-doctor-ask-the-herb-doctor [stub] (out:0 in:1)
+- Linked from: [[Linoleic Acid]]
 
 ### 2013-07-19-ask-the-herb-doctor-ask-the-herb-doctor-heart-iii [stub] (out:0 in:1)
-- Linked from: [[Beer]]
+- Linked from: [[Alcohol]]
 
-### 2013-09-09-voice-of-america-voice-of-america-water [stub] (out:0 in:1)
-- Linked from: [[Milk]]
+### 2013-07-19-ask-the-herb-doctor-heart-iii [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
 
-### 2013-09-20-ask-the-herb-doctor-ask-the-herb-doctor-learned-helplessness-nervous-system-and-thyroid-questionaire [stub] (out:0 in:1)
-- Linked from: [[Thyroid]]
+### 2013-08-16-ask-the-herb-doctor-ask-the-herb-doctor-environmental-enrichment-bad-science [stub] (out:0 in:1)
+- Linked from: [[Sucrose]]
 
-### 2013-11-15-ask-the-herb-doctor-ask-the-herb-doctor-hashimotos-antibodies-temperature-and-pulse [stub] (out:0 in:1)
-- Linked from: [[Broda Barnes]]
+### 2014-01-01-one-radio-network-one-radio-network-patrick-timpone-dr-peat-answers-questions-regarding-health-die [stub] (out:0 in:1)
+- Linked from: [[Bone Broth]]
 
-### 2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-january-2014 [stub] (out:0 in:1)
+### 2014-01-17-ask-the-herb-doctor-ask-the-herb-doctor-questions-and-answers [stub] (out:0 in:1)
 - Linked from: [[Vitamin K]]
-
-### 2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves [stub] (out:0 in:1)
-- Linked from: [[Niacinamide]]
-
-### 2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-nerve-protection [stub] (out:0 in:1)
-- Linked from: [[Insulin]]
-
-### 2014-05-16-ask-the-herb-doctor-ask-the-herb-doctor-may-2014 [stub] (out:0 in:1)
-- Linked from: [[Liver]]
-
-### 2014-06-02-its-rainmaking-time-it-s-rainmaking-time-energy-protective-materials [stub] (out:0 in:1)
-- Linked from: [[Potassium]]
-
-### 2014-06-20-ask-the-herb-doctor-ask-the-herb-doctor-vaccination-i [stub] (out:0 in:1)
-- Linked from: [[Pregnenolone]]
-
-### 2014-08-15-ask-the-herb-doctor-ask-the-herb-doctor-thinking-outside-the-box-new-cancer-treatments [stub] (out:0 in:1)
-- Linked from: [[Cancer]]
 
 ### 2014-09-19-ask-the-herb-doctor-ask-the-herb-doctor-field-biology [stub] (out:0 in:1)
 - Linked from: [[Lactic Acid]]
 
-### 2015-02-20-ask-the-herb-doctor-ask-the-herb-doctor-uses-of-urea [stub] (out:0 in:1)
-- Linked from: [[Saturated Fat]]
+### 2015-02-20-urea [stub] (out:0 in:1)
+- Linked from: [[The Anti-Stress Diet]]
 
-### 2015-03-01-politics-and-science-politics-science-biochemical-health [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
+### 2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-mitochondria-gaba-herbs-and-more [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
 
-### 2015-03-20-ask-the-herb-doctor-ask-the-herb-doctor-digestion-emotions-and-the-brain [stub] (out:0 in:1)
-- Linked from: [[starch]]
-
-### 2015-07-17-ask-the-herb-doctor-ask-the-herb-doctor-on-the-back-of-a-tiger [stub] (out:0 in:1)
-- Linked from: [[Metabolism]]
-
-### 2015-08-21-ask-the-herb-doctor-ask-the-herb-doctor-longevity-and-nootropics [stub] (out:0 in:1)
-- Linked from: [[Protein]]
-
-### 2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-hormones-and-more [stub] (out:0 in:1)
-- Linked from: [[Prolactin]]
-
-### 2016-02-19-ask-the-herb-doctor-ask-the-herb-doctor-iodine-supplement-reactions-hormones-and-more [stub] (out:0 in:1)
-- Linked from: [[Soy]]
-
-### 2016-04-15-ask-the-herb-doctor-ask-the-herb-doctor-april-2016 [stub] (out:0 in:1)
-- Linked from: [[Magnesium]]
-
-### 2016-05-20-ask-the-herb-doctor-ask-the-herb-doctor-exploring-alternatives [stub] (out:0 in:1)
-- Linked from: [[Anxiety]]
-
-### 2016-05-20-exploring-alternatives-exploring-alternatives-may-2016 [stub] (out:0 in:1)
-- Linked from: [[Otto Warburg]]
-
-### 2016-10-21-ask-the-herb-doctor-ask-the-herb-doctor-rheumatoid-arthritis [stub] (out:0 in:1)
-- Linked from: [[Osteoporosis]]
-
-### 2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2016 [stub] (out:0 in:1)
-- Linked from: [[Vitamin D]]
-
-### 2016-11-18-ask-the-herb-doctor-ask-the-herb-doctor-vitamin-d [stub] (out:0 in:1)
-- Linked from: [[Milk]]
+### 2016-07-15-ask-the-herb-doctor-ask-the-herb-doctor-the-metabolism-of-cancer [stub] (out:0 in:1)
+- Linked from: [[Lactic Acid]]
 
 ### 2017-01-20-ask-the-herb-doctor-ask-the-herb-doctor-the-precautionary-principle-part-1 [stub] (out:0 in:1)
-- Linked from: [[Progesterone]]
+- Linked from: [[DHEA]]
 
-### 2017-04-21-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-2 [stub] (out:0 in:1)
-- Linked from: [[Thyroid]]
+### 2017-03-17-ask-the-herb-doctor-ask-the-herb-doctor-endocrinology-part-1 [stub] (out:0 in:1)
+- Linked from: [[Dopamine]]
 
-### 2017-07-21-ask-the-herb-doctor-ask-the-herb-doctor-language-and-criticism-estrogen-part-2 [stub] (out:0 in:1)
-- Linked from: [[Estrogen]]
+### 2017-04-21-ask-the-herb-doctor-endocrinology-part-2 [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
 
-### 2018-01-19-ask-the-herb-doctor-ask-the-herb-doctor-female-hormones-progesterone [stub] (out:0 in:1)
-- Linked from: [[Progesterone]]
+### 2017-07-21-ask-the-herb-doctor-ask-the-herb-doctor [stub] (out:0 in:1)
+- Linked from: [[Linoleic Acid]]
+
+### 2017-07-21-ask-the-herb-doctor-language-and-criticism-estrogen-part-2 [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### 2018-03-16-ask-the-herb-doctor-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1 [stub] (out:0 in:1)
+- Linked from: [[Mushrooms]]
+
+### 2018-03-16-ask-the-herb-doctor-progesterone-vs-estrogen-listener-questions-part-1 [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
 
 ### 2018-06-15-ask-the-herb-doctor-ask-the-herb-doctor-positive-thinking-sleep-and-repair [stub] (out:0 in:1)
-- Linked from: [[Progesterone]]
+- Linked from: [[Prolactin]]
 
 ### 2018-09-21-ask-the-herb-doctor-ask-the-herb-doctor-evidence-based-medicine [stub] (out:0 in:1)
-- Linked from: [[Serotonin]]
+- Linked from: [[Endotoxin]]
 
-### 2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-nitric-oxide-research [stub] (out:0 in:1)
-- Linked from: [[Warburg Effect]]
+### 2018-12-21-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-2 [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
 
-### 2019-01-01-one-radio-network-one-radio-network-january-2019 [stub] (out:0 in:1)
-- Linked from: [[metabolic rate]]
+### 2019-04-27-jodellefit-stress-and-your-health [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
 
-### 2019-01-18-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer-part-3 [stub] (out:0 in:1)
-- Linked from: [[Alcohol]]
-
-### 2019-02-19-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar [stub] (out:0 in:1)
-- Linked from: [[Oranges]]
-
-### 2019-04-29-one-radio-network-one-radio-network-april-2019 [stub] (out:0 in:1)
-- Linked from: [[Gelatin]]
-
-### 2019-05-21-one-radio-network-one-radio-network-may-2019 [stub] (out:0 in:1)
-- Linked from: [[Vitamin A]]
+### 2019-05-17-ask-the-herb-doctor-pollution [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
 
 ### 2019-05-21-one-radio-network-one-radio-network-the-goods [stub] (out:0 in:1)
 - Linked from: [[Whole Wheat]]
 
-### 2019-06-01-jodellefit-jodellefit-cortisol-low-testosterone [stub] (out:0 in:1)
-- Linked from: [[Depression]]
+### 2019-06-01-other-jodellefit-jodellefit-cortisol-low-testosterone [stub] (out:0 in:1)
+- Linked from: [[Thyroid]]
 
-### 2019-07-18-one-radio-network-one-radio-network-thyroid-pufas-oj-and-sugar [stub] (out:0 in:1)
-- Linked from: [[Magnesium]]
+### 2019-07-19-ask-the-herb-doctor-ask-the-herb-doctor-herbalist-sophie-lamb [stub] (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
 
-### 2019-12-17-one-radio-network-one-radio-network-december-2019 [stub] (out:0 in:1)
-- Linked from: [[Vitamin D]]
+### 2019-07-22-butter-living-podcast-butter-living-podcast-a-casual-conversation-with-ray-peat [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
 
-### 2020-01-20-one-radio-network-one-radio-network-oxygen-saturation-lactic-acid-thyroid-vaccines-pufas [stub] (out:0 in:1)
-- Linked from: [[Lactic Acid]]
+### 2019-10-15-one-radio-network-one-radio-network-a-plethora-of-wide-ranging-questions [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
 
-### 2020-02-01-butter-living-podcast-butter-living-podcast-fertility-and-pregnancy [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
+### 2019-10-15-one-radio-network-one-radio-network-plethora-of-wide-ranging-questions [stub] (out:0 in:1)
+- Linked from: [[Dopamine]]
 
-### 2020-02-19-butter-living-podcast-butter-living-podcast-fertility-and-pregnancy [stub] (out:0 in:1)
-- Linked from: [[Insulin]]
+### 2019-10-18-ask-the-herb-doctor-ask-the-herb-doctor-brain-barriers [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
 
-### 2020-02-19-butter-living-podcast-butter-living-podcast-fertility-pregnancy-and-development [stub] (out:0 in:1)
-- Linked from: [[Soy]]
+### 2019-10-18-ask-the-herb-doctor-brain-barriers [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
 
-### 2020-03-24-ask-the-herb-doctor-ask-the-herb-doctor-coronavirus-immunity-vaccines-part-2 [stub] (out:0 in:1)
-- Linked from: [[Immune System]]
+### 2019-11-19-one-radio-network-one-radio-network-progesterone-estrogen-strokes-milk-sugars [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
 
-### 2020-07-17-jodellefit-jodellefit-insulin-resistance-vegans-and-iron-overload [stub] (out:0 in:1)
-- Linked from: [[Phosphate]]
+### 2020-02-17-one-radio-network-one-radio-network-menopause-estrogen-thyroid-coronavirus-and-glaucoma [stub] (out:0 in:1)
+- Linked from: [[Starch]]
 
-### 2021-01-15-ask-the-herb-doctor-ask-the-herb-doctor-january-2021-kmud [stub] (out:0 in:1)
+### 2020-07-17-ask-the-herb-doctor-ask-the-herb-doctor-july-2020-kmud [stub] (out:0 in:1)
+- Linked from: [[Linoleic Acid]]
+
+### 2020-09-18-ask-the-herb-doctor-ask-the-herb-doctor-september-2020-kmud [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### 2020-12-18-ask-the-herb-doctor-ask-the-herb-doctor-december-2020-kmud [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### 2021-06-18-ask-the-herb-doctor-ask-the-herb-doctor-june-2021 [stub] (out:0 in:1)
+- Linked from: [[Dopamine]]
+
+### 2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition [stub] (out:0 in:1)
 - Linked from: [[Randle Cycle]]
 
-### 2021-04-16-ask-the-herb-doctor-ask-the-herb-doctor-april-2021-kmud [stub] (out:0 in:1)
-- Linked from: [[Metabolism]]
-
-### 2021-08-01-ask-the-herb-doctor-ask-the-herb-doctor-august-2021-kmud [stub] (out:0 in:1)
-- Linked from: [[Coffee]]
-
-### 2021-08-20-ask-the-herb-doctor-ask-the-herb-doctor-august-2021 [stub] (out:0 in:1)
-- Linked from: [[Iron]]
-
-### 2021-09-01-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
-
-### 2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021 [stub] (out:0 in:1)
-- Linked from: [[Vitamin D]]
-
-### 2021-09-17-ask-the-herb-doctor-ask-the-herb-doctor-september-2021-kmud [stub] (out:0 in:1)
-- Linked from: [[calcification]]
-
-### 2022-01-21-ask-the-herb-doctor-ask-the-herb-doctor-january-2022 [stub] (out:0 in:1)
-- Linked from: [[Gelatin]]
-
-### 2022-01-21-ask-the-herb-doctor-ask-the-herb-doctor-january-2022-kmud [stub] (out:0 in:1)
-- Linked from: [[Aging]]
-
 ### 2022-02-18-ask-the-herb-doctor-ask-the-herb-doctor-february-2022-kmud [stub] (out:0 in:1)
-- Linked from: [[Glycine]]
+- Linked from: [[Aromatase]]
+
+### 2022-03-18-ask-the-herb-doctor-ask-the-herb-doctor-how-irradiated-cells-affect-other-living-cells-in-human-body [stub] (out:0 in:1)
+- Linked from: [[Honey]]
 
 ### 2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022 [stub] (out:0 in:1)
 - Linked from: [[Cream]]
 
-### 2022-06-17-ask-the-herb-doctor-ask-the-herb-doctor-june-2022-kmud [stub] (out:0 in:1)
-- Linked from: [[Soy]]
-
-### 2022-11-01-ask-the-herb-doctor-november-2022 [stub] (out:0 in:1)
-- Linked from: [[Fruit]]
-
-### 2022-11-18-ask-the-herb-doctor-ask-the-herb-doctor-november-2022 [stub] (out:0 in:1)
-- Linked from: [[Orange Juice]]
-
 ### 2025-11-28-ask-the-herb-doctor-acidity-x-alkalinity [stub] (out:0 in:1)
 - Linked from: [[Lactic Acid]]
 
-### 2025-11-28-ask-the-herb-doctor-ask-the-herb-doctor-june-2022 [stub] (out:0 in:1)
-- Linked from: [[Broda Barnes]]
+### 2025-11-28-ask-the-herb-doctor-february-2022 [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
 
 ### 2025-11-28-ask-the-herb-doctor-lipofuscin [stub] (out:0 in:1)
-- Linked from: [[Estrogen]]
+- Linked from: [[Vitamin E]]
 
-### 2025-11-28-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition [stub] (out:0 in:1)
-- Linked from: [[PUFA (Polyunsaturated Fatty Acids)]]
+### 2025-11-28-eastwest-healing-questions-and-answers-i [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
 
-### 2025-11-28-east-west-healing-east-west-healing-questions-and-answers-ii [stub] (out:0 in:1)
-- Linked from: [[Hans Selye]]
+### 21 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
 
-### 30-lsd-serotonin-and-hallucinations-pufa-and-lipofuscin-strategy-of-tension-william-blake [stub] (out:0 in:1)
-- Linked from: [[LSD]]
+### 22 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
 
-### 38-in-defense-of-mexican-coke-the-authoritarian-metabolism-symbols-of-an-alien-sky-astrology [stub] (out:0 in:1)
-- Linked from: [[Mexican Coke]]
+### 23 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 24 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 2422ff [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 25 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 25-hydroxycholesterol [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### 25-hydroxyvitamin-d [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### 26 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 27 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 28 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 29 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 30 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 31 [stub] (out:0 in:1)
+- Linked from: [[Nitric Oxide — Ray Peat Research Brief]]
+
+### 312699 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 340f50 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 36-co2-and-mineral-balance-thyroid-magnesium-calcium-in-health-and-disease-current-events [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### 3ac8c3 [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### 45e596 [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
 
 ### 47-the-power-elite-vaccines-hair-loss-ufos-surviving-the-great-reset-with-ray-peat-phd [stub] (out:0 in:1)
-- Linked from: [[Vaccine]]
+- Linked from: [[Intermittent Fasting]]
 
-### 53-what-is-inflammation-the-cia-s-finders-operation-using-progesterone-co2-and-stem-cells [stub] (out:0 in:1)
-- Linked from: [[Cyproheptadine]]
+### 4a04ce [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### 4fef7f [stub] (out:0 in:1)
+- Linked from: [[Fructose]]
+
+### 578906 [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### 58-bioenergetic-nutrition-continued-authoritarianism-intention-and-learning-with-ray-peat-phd [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
+
+### 58aec6 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 64-life-energy-estrogen-fibrosis-calcification-process-theology-altruism-with-ray-peat [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### 672bcb [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### 76-antistress-home-strategies [stub] (out:0 in:1)
+- Linked from: [[The Anti-Stress Diet]]
+
+### 7f9dc9 [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### 82-what-s-more-toxic-pufa-or-endotoxin-euphoria-addiction-meaningful-work-current-events [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### 85-protein-restriction-lidocaine-for-hair-loss-brain-size-intelligence-symptom-recognition [stub] (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
+
+### 9112ba [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### 938eff [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### 9b28bb [stub] (out:0 in:1)
+- Linked from: [[Fructose]]
+
+### a87926 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### absorption [stub] (out:0 in:1)
+- Linked from: [[Seeds]]
 
 ### acetaminophen [stub] (out:0 in:1)
-- Linked from: [[aspirin]]
+- Linked from: [[Aspirin]]
+
+### achilles-reflex [stub] (out:0 in:1)
+- Linked from: [[TSH]]
 
 ### acidosis [stub] (out:0 in:1)
 - Linked from: [[Baking Soda]]
 
-### adenosine [stub] (out:0 in:1)
-- Linked from: [[Tea]]
+### acne-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### acrolein [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
+
+### ACTH [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
+
+### adaptive-substance-creative-regeneration-mainstream-science-repression-and-creativity [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### adele-davis [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### adelle-davis [stub] (out:0 in:1)
+- Linked from: [[Milk]]
+
+### adipose-tissue [stub] (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
+
+### adrenal-glands [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### alanine [stub] (out:0 in:1)
+- Linked from: [[Glycine]]
+
+### albert-szent-gyorgyi [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
 
 ### alkalinity [stub] (out:0 in:1)
 - Linked from: [[Baking Soda]]
 
-### alkalosis [stub] (out:0 in:1)
-- Linked from: [[hyperventilation]]
+### alpha-iodohexadecanal [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### alpha-synuclein [stub] (out:0 in:1)
+- Linked from: [[Dopamine]]
+
+### ALT [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### altitude-and-mortality [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
 
 ### alzheimers [stub] (out:0 in:1)
 - Linked from: [[Glucose]]
 
+### alzheimers-disease [stub] (out:0 in:1)
+- Linked from: [[Free Fatty Acids]]
+
+### amylase [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### amyloid [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### anemia [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### anemia-of-chronic-disease-and-leukemia [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### aneuploidy [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
+
+### angiotensin [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### antibiotic [stub] (out:0 in:1)
+- Linked from: [[Carrot Salad]]
+
+### antidiuretic-hormone [stub] (out:0 in:1)
+- Linked from: [[Beverages Ranked]]
+
+### antioxidants [stub] (out:0 in:1)
+- Linked from: [[Grapes]]
+
+### anxiety [stub] (out:0 in:1)
+- Linked from: [[Magnesium]]
+
 ### arachidonic acid [stub] (out:0 in:1)
-- Linked from: [[aspirin]]
+- Linked from: [[Prolactin]]
 
-### association-induction hypothesis [stub] (out:0 in:1)
-- Linked from: [[Gilbert Ling]]
+### ask-the-herb-doctor/raw/2008-12-01-ask-the-herb-doctor-ask-the-herb-doctor-cholesterol-is-an-important-molecule [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
 
-### autoimmunity [stub] (out:0 in:1)
-- Linked from: [[Immune System]]
+### ask-the-herb-doctor/raw/2010-07-16-ask-the-herb-doctor-ask-the-herb-doctor-altitude [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
 
-### basal-ganglia [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+### ask-the-herb-doctor/raw/2010-09-17-ask-the-herb-doctor-ask-the-herb-doctor-sugar-i [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
 
-### beriberi [stub] (out:0 in:1)
-- Linked from: [[Vitamin B1]]
+### ask-the-herb-doctor/raw/2011-10-21-ask-the-herb-doctor-ask-the-herb-doctor-sugar-myths-ii [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ask-the-herb-doctor/raw/2011-11-18-ask-the-herb-doctor-ask-the-herb-doctor-energy-production-diabetes-and-saturated-fats [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ask-the-herb-doctor/raw/2014-02-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-i [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ask-the-herb-doctor/raw/2014-03-21-ask-the-herb-doctor-ask-the-herb-doctor-diabetes-ii-and-how-to-restore-and-protect-nerves [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ask-the-herb-doctor/raw/2018-11-16-ask-the-herb-doctor-ask-the-herb-doctor-skin-cancer [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ask-the-herb-doctor/raw/2021-11-19-ask-the-herb-doctor-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### aspirin-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### ATP [stub] (out:0 in:1)
+- Linked from: [[Magnesium]]
+
+### atp-production [stub] (out:0 in:1)
+- Linked from: [[Glucose]]
+
+### auto-brewery syndrome [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### autoimmune-diseases [stub] (out:0 in:1)
+- Linked from: [[Free Fatty Acids]]
+
+### autonomic-systems [stub] (out:0 in:1)
+- Linked from: [[Histamine]]
+
+### b631ac [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
+
+### benign-prostatic-hyperplasia [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### beta-carotene [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### beta-glucuronidase [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
+### bile [stub] (out:0 in:1)
+- Linked from: [[Oats]]
 
 ### bile-acids [stub] (out:0 in:1)
 - Linked from: [[Activated Charcoal]]
 
+### bile-salts [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
+
 ### bilirubin [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+- Linked from: [[Iron]]
 
-### biotin [stub] (out:0 in:1)
-- Linked from: [[Eggs]]
+### bioenergetics [stub] (out:0 in:1)
+- Linked from: [[Ice Cream]]
 
-### brazil nuts [stub] (out:0 in:1)
-- Linked from: [[Selenium]]
+### biohydrogenation [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
 
-### breast-tissue [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+### biskind [stub] (out:0 in:1)
+- Linked from: [[Liver]]
 
-### cardiovascular-disease [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+### bisphosphonates [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### Bjorkerud [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### blocking-tissue-destruction [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### blood-panel-analyzer [stub] (out:0 in:1)
+- Linked from: [[The Anti-Stress Diet]]
+
+### blood-sugar [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### blood-tests [stub] (out:0 in:1)
+- Linked from: [[TSH]]
+
+### bone-density-first-do-no-harm [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### bowel-toxins-accelerate-aging-process [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### breast-cancer-newsletter [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### brewer's yeast [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### brown-sequard [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### bse-mad-cow-scrapie-etc-stimulated-amyloid-degeneration-and-the-toxic-fats [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### buteyko-method [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### butter\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### cadmium [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### caffeine-a-vitamin-like-nutrient-or-adaptogen-questions-about-tea-and-coffee-cancer-and-other-degenerative-diseases-and-the-hormones [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### calcium-carbonate [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### calcium-citrate [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### calcium-overload [stub] (out:0 in:1)
+- Linked from: [[Glycine]]
+
+### calcium-phosphate-authoritarianism-eugenics-cia-spymaster-allen-dulles-with-ray-peat-ge-34 [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### calcium-phosphate-crystals [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### cannabinoid-receptor [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### carbamino-groups [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### carbon-monoxide [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### carbonic-anhydrase [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### carboniferous-period [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### carnitine [stub] (out:0 in:1)
+- Linked from: [[Coconut Oil]]
 
 ### carotenoids [stub] (out:0 in:1)
 - Linked from: [[Watermelon]]
 
-### cell biology [stub] (out:0 in:1)
-- Linked from: [[Gilbert Ling]]
+### carrots [stub] (out:0 in:1)
+- Linked from: [[Cascara Sagrada]]
 
-### ceruloplasmin [stub] (out:0 in:1)
-- Linked from: [[Copper]]
+### cell-division [stub] (out:0 in:1)
+- Linked from: [[Soy]]
 
-### chamomile [stub] (out:0 in:1)
-- Linked from: [[Tea]]
+### ceroid [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
 
 ### cherimoya [stub] (out:0 in:1)
 - Linked from: [[Guava]]
 
-### chronic-fatigue [stub] (out:0 in:1)
-- Linked from: [[lactic acid production]]
+### choline [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
 
-### coenzyme-Q10 [stub] (out:0 in:1)
-- Linked from: [[Inflammation]]
+### cholinesterase [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
 
-### conjugated-linoleic-acid [stub] (out:0 in:1)
-- Linked from: [[Ghee]]
+### co2-emails [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
 
-### cynoplus [stub] (out:0 in:1)
-- Linked from: [[pregnancy]]
+### coca-leaf [stub] (out:0 in:1)
+- Linked from: [[Beverages Ranked]]
 
-### deiodinase [stub] (out:0 in:1)
-- Linked from: [[Selenium]]
+### cocoa-butter\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
 
-### DHA [stub] (out:0 in:1)
-- Linked from: [[Lipid Peroxidation]]
+### coconut-oil-article [stub] (out:0 in:1)
+- Linked from: [[The Peatmaxxing Cut]]
+
+### coconut-oil-newsletter [stub] (out:0 in:1)
+- Linked from: [[Coconut Oil]]
+
+### coconut-oil\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### conalbumin [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
+
+### concerns-about-progesterone-cream-and-yam-extracts [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### constipation [stub] (out:0 in:1)
+- Linked from: [[Cascara Sagrada]]
+
+### copper-iud [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### CoQ10 [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### core-diet-protocol [stub] (out:0 in:1)
+- Linked from: [[Temperature and Pulse Tracking]]
+
+### cori-cycle [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### corpus-luteum [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
+### cyclic-AMP [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### d0a678 [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### david-brownstein [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### david-mccarron [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### deep-sleep [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### degenerative-diseases [stub] (out:0 in:1)
+- Linked from: [[Seeds]]
+
+### dehydroepiandrosterone-sulfate [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### delta-5-desaturase [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### delta-6-desaturase [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### denckla [stub] (out:0 in:1)
+- Linked from: [[Thyroid]]
+
+### dennis-burkitt [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### depression [stub] (out:0 in:1)
+- Linked from: [[Hypothyroidism]]
+
+### desiccated-thyroid-usp [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### dfa298 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### dichloroacetate [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### diethylstilbestrol [stub] (out:0 in:1)
+- Linked from: [[Beverages Ranked]]
+
+### dihydrotestosterone [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### dioxin [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### dolichols [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
 
 ### dysbiosis [stub] (out:0 in:1)
 - Linked from: [[Activated Charcoal]]
 
+### ea7342 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### eastwest-healing/raw/2010-11-18-eastwest-healing-eastwest-healing-the-science-behind-the-dangers-of-polyunsaturated-fats [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### eastwest-healing/raw/2011-04-27-eastwest-healing-eastwest-healing-glycemia-starch-and-sugar-in-context [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### eastwest-healing/raw/2013-07-17-eastwest-healing-eastwest-healing-energy-and-metabolism [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ecd504 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### eclampsia-in-the-real-organism [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### ed41f7 [stub] (out:0 in:1)
+- Linked from: [[Fructose]]
+
+### edema [stub] (out:0 in:1)
+- Linked from: [[Seeds]]
+
+### eggnog [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
+
+### eggs-email [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
+
+### eicosatrienoic-acid [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### elastin [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### email-on-salt [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### email-on-sodium [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### endocrine-disruptors [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### endometriosis [stub] (out:0 in:1)
+- Linked from: [[Aromatase]]
+
+### energy [stub] (out:0 in:1)
+- Linked from: [[Lamb]]
+
+### energy-structure-and-carbon-dioxide-a-realistic-view-of-the-organism [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
 ### enterohepatic circulation [stub] (out:0 in:1)
 - Linked from: [[Bamboo Shoots]]
 
-### excitotoxicity [stub] (out:0 in:1)
-- Linked from: [[Glutamate]]
+### eosinophilia-myalgia-syndrome [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
 
-### exercise-intolerance [stub] (out:0 in:1)
-- Linked from: [[lactic acid production]]
+### essential-fatty-acid [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
 
-### fasting [stub] (out:0 in:1)
-- Linked from: [[blood sugar]]
+### essential-fatty-acids [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
 
-### fibroblast [stub] (out:0 in:1)
-- Linked from: [[fibrosis]]
+### estriol-des-ddt-etc [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### estrogen-and-brain-aging-in-men-and-women-depression-energy-stress [stub] (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
+
+### estrogen-progesterone-and-cancer-conflicts-of-interest [stub] (out:0 in:1)
+- Linked from: [[Estrogen]]
+
+### etiocholanolone [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### eugen-steinach [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### f89333 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### fa2194 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### failures-of-immunity [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### fatty-acid-synthase [stub] (out:0 in:1)
+- Linked from: [[Calcium]]
+
+### fea1c0 [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### ferritin [stub] (out:0 in:1)
+- Linked from: [[Iron]]
+
+### ferrous-sulfate [stub] (out:0 in:1)
+- Linked from: [[Iron]]
 
 ### fibroblast-growth-factor-23 [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+- Linked from: [[Phosphate]]
+
+### fibromyalgia [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
+
+### fish [stub] (out:0 in:1)
+- Linked from: [[Shellfish]]
+
+### fish-oil\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
 
 ### flavonoids [stub] (out:0 in:1)
 - Linked from: [[Grapes]]
 
+### flaxseed [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
+
+### fluoride [stub] (out:0 in:1)
+- Linked from: [[Borax]]
+
+### FSH [stub] (out:0 in:1)
+- Linked from: [[TSH]]
+
+### gaba-receptor [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
 ### galactose [stub] (out:0 in:1)
 - Linked from: [[Ghee]]
 
-### generative-energy-55 [stub] (out:0 in:1)
-- Linked from: [[Diabetes]]
+### gary-null-thyroid-1996 [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
 
-### Gerald Pollack [stub] (out:0 in:1)
-- Linked from: [[Gilbert Ling]]
+### Generative Energy/#35： CO2, Ketosis, and Mitochondria ｜ PUFA, Sugar, Iron, and AGEs ｜ Progesterone and Cell Stability [utZ8DVDUWCbu [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
 
-### glucagon [stub] (out:0 in:1)
-- Linked from: [[Cream]]
+### Generative Energy/#55： Bioenergetic Nutrition Basics ｜ ＂The Ray Peat Diet＂ ｜ Appetite and Metabolism with Ray Peat [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
 
-### glucuronidation [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### generative-energy-26 [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
 
-### goitrogens [stub] (out:0 in:1)
-- Linked from: [[vegetables]]
-
-### growth hormone [stub] (out:0 in:1)
+### generative-energy-35-co2-ketosis-and-mitochondria [stub] (out:0 in:1)
 - Linked from: [[Randle Cycle]]
 
-### growth-hormone [stub] (out:0 in:1)
-- Linked from: [[growth]]
+### generative-energy-55 [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
 
-### gut health [stub] (out:0 in:1)
-- Linked from: [[endotoxin]]
+### generative-energy-64-life-energy-estrogen-fibrosis-calcification [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
 
-### gut-health [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### genes-carbon-dioxide-and-adaptation [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### george-burr [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### george-washington-crile [stub] (out:0 in:1)
+- Linked from: [[TSH]]
+
+### georgi-dinkov [stub] (out:0 in:1)
+- Linked from: [[Magnesium]]
+
+### ghee\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### Gilbert Ling [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### gilbert-ling [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### glial-cells [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### glomerulonephritis [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### glucuronic-acid [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
+### glucuronidation [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
+### GLUT5 [stub] (out:0 in:1)
+- Linked from: [[Insulin]]
+
+### glyphosate [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### goiter-belt [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
 ### gut-permeability [stub] (out:0 in:1)
 - Linked from: [[Activated Charcoal]]
 
+### guy-abraham [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### gynecomastia [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### haldane-bohr-effect [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### halibut-liver-oil [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### Hans Selye [stub] (out:0 in:1)
+- Linked from: [[Chocolate]]
+
+### Hartroft [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### Hayflick [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### HDL [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### headaches-and-migraines [stub] (out:0 in:1)
+- Linked from: [[Histamine]]
+
 ### heavy metals [stub] (out:0 in:1)
 - Linked from: [[Grapes]]
 
-### heavy-metals [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### heme [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
 
-### hesperidin [stub] (out:0 in:1)
-- Linked from: [[Grapefruit]]
+### heme-oxygenase [stub] (out:0 in:1)
+- Linked from: [[Iron]]
 
-### homocysteine [stub] (out:0 in:1)
-- Linked from: [[Methionine]]
+### hibernation [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
 
-### industrial-agriculture [stub] (out:0 in:1)
-- Linked from: [[precautionary principle]]
+### high-fructose-corn-syrup [stub] (out:0 in:1)
+- Linked from: [[Fructose]]
 
-### insulin-resistance [stub] (out:0 in:1)
-- Linked from: [[blood sugar]]
+### hmg-coa-reductase [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### hormonal-imprinting [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### hyperphosphatemia [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### hypophysectomy [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### immunity-hormones-and-yeast-infections [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### immunosuppression [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
+
+### infections [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### infertility [stub] (out:0 in:1)
+- Linked from: [[Hypothyroidism]]
+
+### intelligence-and-metabolism [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
 
 ### intestinal bacteria [stub] (out:0 in:1)
 - Linked from: [[Vitamin B12]]
 
-### Irritable bowel syndrome [stub] (out:0 in:1)
-- Linked from: [[endotoxin]]
+### intestine-allergy [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
 
-### kidney-stones [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+### iodide [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### lactase [stub] (out:0 in:1)
-- Linked from: [[Raw Milk]]
+### iodinated-casein [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### leaky gut [stub] (out:0 in:1)
-- Linked from: [[endotoxin]]
+### iodized-salt [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### lectins [stub] (out:0 in:1)
-- Linked from: [[Beans]]
+### iodolactones [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### licorice [stub] (out:0 in:1)
-- Linked from: [[Tea]]
+### iodolactones-iodoaldehydes [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
 
-### liver-cirrhosis [stub] (out:0 in:1)
-- Linked from: [[fibrosis]]
+### iron-cumulative-danger [stub] (out:0 in:1)
+- Linked from: [[Iron]]
 
-### liver-regeneration [stub] (out:0 in:1)
-- Linked from: [[regeneration]]
+### iron-s-dangers [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### iso-androsterone [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### james-mead [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### katharina-dalton [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
+### kelp [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### keratinization [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### ketogenic-diet [stub] (out:0 in:1)
+- Linked from: [[The Anti-Stress Diet]]
+
+### ketotifen [stub] (out:0 in:1)
+- Linked from: [[Histamine]]
+
+### l-dopa [stub] (out:0 in:1)
+- Linked from: [[Dopamine]]
+
+### lactate-paradox [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### lactate-vs-co2 [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### lactate-vs-co2-in-wounds-sickness-and-aging [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### lactic-acid-metabolism [stub] (out:0 in:1)
+- Linked from: [[Pregnenolone]]
+
+### lard\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### lecithin [stub] (out:0 in:1)
+- Linked from: [[Eggs]]
+
+### leonell-strong [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
+### leslie-cleland [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### leukoplakia [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### leukotriene-b4 [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### light [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
+
+### linolenic-acid [stub] (out:0 in:1)
+- Linked from: [[Linoleic Acid]]
+
+### liver-diseased [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### lobeline [stub] (out:0 in:1)
+- Linked from: [[Aromatase]]
+
+### lugols-solution [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### luteinizing-hormone [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
 
 ### lycopene [stub] (out:0 in:1)
 - Linked from: [[Watermelon]]
 
-### Mae-Wan Ho [stub] (out:0 in:1)
-- Linked from: [[Gilbert Ling]]
+### lysosomal-enzymes [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
 
-### mae-wan-ho [stub] (out:0 in:1)
-- Linked from: [[energy production]]
+### lysosomes [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
 
-### malondialdehyde [stub] (out:0 in:1)
-- Linked from: [[Avocado]]
+### macdonald [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### magnesium-email [stub] (out:0 in:1)
+- Linked from: [[Magnesium]]
 
 ### mangoes [stub] (out:0 in:1)
 - Linked from: [[Berries]]
 
-### matrix-gla-protein [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+### MAO-A [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
 
-### Mead acid [stub] (out:0 in:1)
-- Linked from: [[Avocado]]
+### masai [stub] (out:0 in:1)
+- Linked from: [[Milk]]
 
-### methylation [stub] (out:0 in:1)
-- Linked from: [[Vitamin B12]]
+### medroxyprogesterone-acetate [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
 
-### Multiple Sclerosis [stub] (out:0 in:1)
-- Linked from: [[endotoxin]]
+### membranes-plasma-membranes-and-surfaces [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
 
-### nadh [stub] (out:0 in:1)
-- Linked from: [[glycolysis]]
+### menopause-and-its-causes [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### metabolic-syndrome [stub] (out:0 in:1)
+- Linked from: [[Milk]]
+
+### metformin [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### methylglyoxal [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### mevalonate-pathway [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
+
+### microplastics [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### Migraine [stub] (out:0 in:1)
+- Linked from: [[Bag Breathing]]
+
+### mildred-burr [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### milk\ [stub] (out:0 in:1)
+- Linked from: [[Carbohydrate Sources Ranked]]
+
+### mitochondria-and-mortality-diet-exercise-and-medicine-damaging-or-repairing-respiratory-metabolism [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### mitochondrial-respiration [stub] (out:0 in:1)
+- Linked from: [[Seeds]]
+
+### mitonchondria-and-mortality [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### moles-dhea-etc. [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### moles-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### mortality-again [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### mucopolysaccharides [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### multiple-sclerosis [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### multiple-sclerosis-and-other-hormone-related-brain-syndromes-1993 [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### n-9-fatty-acids [stub] (out:0 in:1)
+- Linked from: [[Mead Acid]]
+
+### NAD [stub] (out:0 in:1)
+- Linked from: [[Niacinamide]]
+
+### NADH [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
+
+### natural-estrogens [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### natural-killer-cells [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
+
+### nature-throid [stub] (out:0 in:1)
+- Linked from: [[Hypothyroid Recovery]]
 
 ### nervous system [stub] (out:0 in:1)
 - Linked from: [[Vitamin B12]]
 
-### neurogenesis [stub] (out:0 in:1)
-- Linked from: [[regeneration]]
+### neuroprostanes [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
 
-### neuropathy [stub] (out:0 in:1)
-- Linked from: [[Vitamin B6]]
+### nf-kappab [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
 
-### omega-3 [stub] (out:0 in:1)
-- Linked from: [[fish]]
+### niacin [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
 
-### omega-6 [stub] (out:0 in:1)
-- Linked from: [[fish]]
+### nixtamalization [stub] (out:0 in:1)
+- Linked from: [[Starch]]
 
-### oxalate [stub] (out:0 in:1)
-- Linked from: [[Vitamin C]]
+### nutrition [stub] (out:0 in:1)
+- Linked from: [[Potatoes]]
+
+### octacosanol [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### oligodendrocytes [stub] (out:0 in:1)
+- Linked from: [[Pregnenolone]]
+
+### olive-oil\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### one-radio-network/raw/2019-12-17-one-radio-network-one-radio-network-top-contrarian-on-health [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### oranges\ [stub] (out:0 in:1)
+- Linked from: [[Carbohydrate Sources Ranked]]
+
+### osteonectin [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### osteopontin [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### otosclerosis [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
 
 ### oxalates [stub] (out:0 in:1)
-- Linked from: [[vegetables]]
+- Linked from: [[Vegetables Ranked]]
 
-### oxygen [stub] (out:0 in:1)
-- Linked from: [[Adrenaline]]
+### oxidative-phosphorylation [stub] (out:0 in:1)
+- Linked from: [[Bag Breathing]]
 
-### panic-attacks [stub] (out:0 in:1)
-- Linked from: [[hyperventilation]]
+### p450scc [stub] (out:0 in:1)
+- Linked from: [[Pregnenolone]]
+
+### p53 [stub] (out:0 in:1)
+- Linked from: [[Intermittent Fasting]]
+
+### P5P [stub] (out:0 in:1)
+- Linked from: [[Sleep Restoration]]
+
+### PAI-1 [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### palm-kernel-oil [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### parkinsons-disease [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### parmigiano-reggiano [stub] (out:0 in:1)
+- Linked from: [[Cheese]]
+
+### PARP [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### pasteur-effect [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
+
+### permissive-hypercapnia [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]
 
 ### pernicious anemia [stub] (out:0 in:1)
 - Linked from: [[Vitamin B12]]
 
-### persorption [stub] (out:0 in:1)
-- Linked from: [[Banana]]
+### pH [stub] (out:0 in:1)
+- Linked from: [[Mexican Coke]]
 
-### phase-i-detoxification [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### phosphate-food-additives [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
 
-### phase-ii-detoxification [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### phosphofructokinase [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### phylloquinone [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### phytate [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### phytic-acid [stub] (out:0 in:1)
+- Linked from: [[Vegetables Ranked]]
+
+### phytoestrogen [stub] (out:0 in:1)
+- Linked from: [[Protein Sources Ranked]]
+
+### phytohaemagglutinin [stub] (out:0 in:1)
+- Linked from: [[Protein Sources Ranked]]
 
 ### pineal-gland [stub] (out:0 in:1)
-- Linked from: [[calcification]]
+- Linked from: [[Melatonin]]
 
-### PMS [stub] (out:0 in:1)
-- Linked from: [[Vitamin B6]]
+### PKC [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
 
-### probiotics [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### platelet-aggregation [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
 
-### proline [stub] (out:0 in:1)
-- Linked from: [[Glycine]]
+### platelets [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
 
-### pulmonary-fibrosis [stub] (out:0 in:1)
-- Linked from: [[fibrosis]]
+### polyamines [stub] (out:0 in:1)
+- Linked from: [[Gelatin]]
 
-### pulse [stub] (out:0 in:1)
-- Linked from: [[oxygen consumption]]
+### polycyclic-aromatic-hydrocarbons [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
 
-### renin-angiotensin-aldosterone system [stub] (out:0 in:1)
-- Linked from: [[water]]
+### porphyrins [stub] (out:0 in:1)
+- Linked from: [[Age Pigment]]
 
-### resistant starch [stub] (out:0 in:1)
-- Linked from: [[starch]]
+### prednisone [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### preeclampsia [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### pregnenolone-emails [stub] (out:0 in:1)
+- Linked from: [[Pregnenolone]]
+
+### progesterone-summaries [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
+### progesterone-summaries-progesterone-supplementation-dosage-of-progesterone [stub] (out:0 in:1)
+- Linked from: [[Cortisol]]
+
+### prolactinoma [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### prostaglandin-e2 [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### protein-bound-iodine-test [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### protein-c [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### protein-kinase-b [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### protein-kinase-c [stub] (out:0 in:1)
+- Linked from: [[Insulin]]
+
+### protein-powders [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
+
+### protein-s [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### PTH [stub] (out:0 in:1)
+- Linked from: [[Cheese]]
+
+### pufa\ [stub] (out:0 in:1)
+- Linked from: [[Carbohydrate Sources Ranked]]
+
+### quercetin [stub] (out:0 in:1)
+- Linked from: [[Beverages Ranked]]
+
+### quinolinic-acid [stub] (out:0 in:1)
+- Linked from: [[Tryptophan]]
+
+### radiation-and-growth [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### raw-carrot [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### Ray Peat - Toxinless Forum/ask-the-herb-doctor/raw/2025-11-28-ask-the-herb-doctor-managing-hormones-and-cancer-treatment-with-nutrition [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle — Research Brief]]
+
+### ray-peat-articles/fats-and-degeneration [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### ray-peat-articles/sugar-issues [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### ray-peat-email-exchanges-cortisol [stub] (out:0 in:1)
+- Linked from: [[Cortisol]]
+
+### ray-peat-newsletters/biological-balance-and-addictions [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### ray-peat-newsletters/immunity-hormones-and-yeast-infections [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### ray-peat-patent-1986 [stub] (out:0 in:1)
+- Linked from: [[DHEA]]
+
+### reductive stress [stub] (out:0 in:1)
+- Linked from: [[Guava]]
+
+### regeneration [stub] (out:0 in:1)
+- Linked from: [[Honey]]
+
+### renin [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### rennet [stub] (out:0 in:1)
+- Linked from: [[Cheese]]
+
+### repairing-immunodeficiencies [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### resistance-of-the-heart [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### resistant-starch [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### respiration [stub] (out:0 in:1)
+- Linked from: [[Nuts]]
+
+### respiratory-quotient [stub] (out:0 in:1)
+- Linked from: [[Randle Cycle]]
+
+### retinoic-acid [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### retinyl-palmitate [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### reverse T3 [stub] (out:0 in:1)
+- Linked from: [[Cortisol]]
+
+### reverse-t3 [stub] (out:0 in:1)
+- Linked from: [[Thyroid]]
+
+### reye-syndrome [stub] (out:0 in:1)
+- Linked from: [[Aspirin]]
+
+### rhabdomyolysis [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
+
+### safe-supplements-with-ray-peat-generative-energy-31 [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### sales-pitch-for-linseed-oil [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
+
+### samburu [stub] (out:0 in:1)
+- Linked from: [[Milk]]
+
+### scleroderma [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
 
 ### seafood [stub] (out:0 in:1)
-- Linked from: [[Selenium]]
+- Linked from: [[Magnesium]]
 
-### sibo [stub] (out:0 in:1)
-- Linked from: [[detoxification]]
+### seasonal-affective-disorder [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
+
+### seed-oils\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### seizures [stub] (out:0 in:1)
+- Linked from: [[Melatonin]]
+
+### serum-osmolarity [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### sex-hormone-binding-globulin [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### sharks-salmon-and-osmotic-therapies [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### SIBO [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### siiteri [stub] (out:0 in:1)
+- Linked from: [[Testosterone]]
+
+### sleep-apnea [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### sodium thiosulfate [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### sodium-bicarbonate [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### sodium-potassium-atpase [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### somatostatin [stub] (out:0 in:1)
+- Linked from: [[TSH]]
+
+### sourdough [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### statins [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
 
 ### stearic acid [stub] (out:0 in:1)
 - Linked from: [[Chocolate]]
 
-### structured water [stub] (out:0 in:1)
-- Linked from: [[Gilbert Ling]]
+### steatitis [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
 
-### talking-with-ray-peat-generative-energy-19 [stub] (out:0 in:1)
-- Linked from: [[Mushrooms]]
+### stomach-acid [stub] (out:0 in:1)
+- Linked from: [[Papaya]]
 
-### tannins [stub] (out:0 in:1)
-- Linked from: [[Grapes]]
+### stress-and-water [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
 
-### thymus [stub] (out:0 in:1)
-- Linked from: [[Adrenaline]]
+### strontium-90 [stub] (out:0 in:1)
+- Linked from: [[Milk]]
+
+### sucrose\ [stub] (out:0 in:1)
+- Linked from: [[Carbohydrate Sources Ranked]]
+
+### superoxide-dismutase [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### supplements-email [stub] (out:0 in:1)
+- Linked from: [[Glycine]]
+
+### syntex [stub] (out:0 in:1)
+- Linked from: [[Pregnenolone]]
+
+### szent-gyorgyi [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
+### tallow\ [stub] (out:0 in:1)
+- Linked from: [[Dietary Fats Ranked]]
+
+### taurine [stub] (out:0 in:1)
+- Linked from: [[Glycine]]
+
+### temperature [stub] (out:0 in:1)
+- Linked from: [[Broda Barnes]]
+
+### the-bean-syndrome [stub] (out:0 in:1)
+- Linked from: [[Endotoxin]]
+
+### the-origins-of-authoritarianism-with-ray-peat-generative-energy-28 [stub] (out:0 in:1)
+- Linked from: [[Learned Helplessness]]
+
+### the-progesterone-deceptions [stub] (out:0 in:1)
+- Linked from: [[Progesterone]]
+
+### theophylline [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### thiamine [stub] (out:0 in:1)
+- Linked from: [[Insulin]]
+
+### three-mile-island [stub] (out:0 in:1)
+- Linked from: [[Milk]]
+
+### thyroid hormone [stub] (out:0 in:1)
+- Linked from: [[Oysters]]
+
+### Tom-Brewer [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### torpor [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### toxins [stub] (out:0 in:1)
+- Linked from: [[Ice Cream]]
 
 ### trans-fats [stub] (out:0 in:1)
 - Linked from: [[Tallow]]
 
+### transferrin [stub] (out:0 in:1)
+- Linked from: [[Iron]]
+
+### TRH [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### triiodothyronine [stub] (out:0 in:1)
+- Linked from: [[Alcohol]]
+
+### tumor [stub] (out:0 in:1)
+- Linked from: [[Soy]]
+
+### tumor-necrosis-factor [stub] (out:0 in:1)
+- Linked from: [[Glycine]]
+
+### tyramine [stub] (out:0 in:1)
+- Linked from: [[Cheese]]
+
+### tyrosinase [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### uffe-ravnskov [stub] (out:0 in:1)
+- Linked from: [[Cholesterol]]
+
+### unsaturated-vegetable-oils-toxic [stub] (out:0 in:1)
+- Linked from: [[Fish Oil]]
+
+### uremic-toxins [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
+
+### uric-acid [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### Valerian [stub] (out:0 in:1)
+- Linked from: [[Sleep]]
+
+### VEGF [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### Vitamin B1 [stub] (out:0 in:1)
+- Linked from: [[Lactic Acid]]
+
+### Vitamin B6 [stub] (out:0 in:1)
+- Linked from: [[Prolactin]]
+
+### vitamin-a-emails [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
+### vitamin-a-toxicity [stub] (out:0 in:1)
+- Linked from: [[Vitamin A]]
+
+### vitamin-b1 [stub] (out:0 in:1)
+- Linked from: [[Xenoestrogens]]
+
+### vitamin-d-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin D]]
+
+### vitamin-e-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin E]]
+
+### vitamin-k-email [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### vitiligo [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### volkheimer [stub] (out:0 in:1)
+- Linked from: [[Starch]]
+
+### Walter-Kempner [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### warfarin [stub] (out:0 in:1)
+- Linked from: [[Vitamin K]]
+
+### water-swelling-tension-pain-fatigue-aging [stub] (out:0 in:1)
+- Linked from: [[Salt]]
+
+### weight-loss-emails [stub] (out:0 in:1)
+- Linked from: [[Liver]]
+
 ### wheat [stub] (out:0 in:1)
 - Linked from: [[White Rice]]
 
-### willow bark [stub] (out:0 in:1)
-- Linked from: [[aspirin]]
+### william-brown-experiment [stub] (out:0 in:1)
+- Linked from: [[Phosphate]]
 
-### xenoestrogens [stub] (out:0 in:1)
-- Linked from: [[toxins]]
+### wilsons-disease [stub] (out:0 in:1)
+- Linked from: [[Copper]]
+
+### wolff-chaikoff-effect [stub] (out:0 in:1)
+- Linked from: [[Iodine]]
+
+### xanthine-oxidase [stub] (out:0 in:1)
+- Linked from: [[Coffee]]
+
+### yandell-henderson [stub] (out:0 in:1)
+- Linked from: [[Carbon Dioxide]]

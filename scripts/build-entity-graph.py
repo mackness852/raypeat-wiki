@@ -17,13 +17,15 @@ from collections import defaultdict
 from pathlib import Path
 
 # --- Configuration ---
-BASE = Path("/Users/charliedeist/Desktop/New Root Docs/Creative Intelligence Agency/wiki-projects/Ray Peat")
+# Paths are relative to the repository root; run this script from there:
+#     python scripts/build-entity-graph.py
+# File paths stored in the graph are therefore repo-relative and portable.
+BASE = Path(".")
 SCAN_DIRS = [
-    BASE / "app" / "public" / "wiki",
-    BASE / "vault",
+    BASE / "knowledge-base" / "wiki",
 ]
-OUTPUT_JSON = BASE / "plugin" / "references" / "entity-graph.json"
-OUTPUT_MD = BASE / "plugin" / "references" / "indexes" / "by-entity.md"
+OUTPUT_JSON = BASE / "references" / "entity-graph.json"
+OUTPUT_MD = BASE / "references" / "indexes" / "by-entity.md"
 
 # Wikilink pattern: [[target]] or [[target|display text]]
 WIKILINK_RE = re.compile(r"\[\[([^\]|]+?)(?:\|[^\]]+?)?\]\]")

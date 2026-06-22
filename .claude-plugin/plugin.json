@@ -1,0 +1,16 @@
+{
+  "name": "ask-ray-peat",
+  "version": "0.1.0",
+  "description": "Ask questions about metabolic and bioenergetic health and get answers grounded in Dr. Ray Peat's published writings and interviews. A single retrieval skill over a 1,000+ document knowledge base.",
+  "author": {
+    "name": "Creative Intelligence Agency",
+    "url": "https://creativeintel.agency"
+  },
+  "keywords": [
+    "ray-peat",
+    "bioenergetics",
+    "metabolism",
+    "thyroid",
+    "health"
+  ]
+}
